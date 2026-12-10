@@ -1334,5 +1334,17 @@
         }
       }
     }
+  ],
+  "reading_updates": [
+    {
+      "recorded_at": "2026-12-11T03:01:48+08:00",
+      "id": "YTR-20261211-01/B05",
+      "source_id": "R1vskiVDwl4",
+      "source": "https://www.ted.com/talks/celeste_headlee_10_ways_to_have_a_better_conversation?view=transcript",
+      "scope": "TED 发布者英文同集逐字稿 00:04–11:16（掌声），补读原缺的 07:17–11:16；音画未听审",
+      "prior_full_read_total": 11,
+      "updated_full_read_total": 12,
+      "metrics_changed": false
+    }
   ]
 }

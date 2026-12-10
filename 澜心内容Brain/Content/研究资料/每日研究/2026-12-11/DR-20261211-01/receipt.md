@@ -12,3 +12,9 @@
 规则为新版 Work 11 Prompt 1.1、日研后台 1.1、小红书专项 2.1 及 YouTube 专项 1.1。公开端仅收录研究判断、非敏感来源与公开计数。本轮没有定时任务、视频号采集、共创定题、稿件确认或发布。
 
 [当日索引](../index.json) · [清单](manifest.json) · [小红书报告](xiaohongshu.md) · [YouTube 报告](youtube.md) · [追加数据快照](snapshot.json)
+
+## 2026-12-11 同次归档补证
+
+本次 Work 在继承的远程 Chrome 新标签打开小红书官方发现页，页面仍显示「我」及登录后导航。现有 YouTube 原片页显示「Sign in」，该页可匿名读取公开元数据。通过授权的 GitHub 连接按已有归档固定提交回读当日索引、清单、快照、回执及两报告，并对照开工 main `d595a89cebd902e25eab29d9974493fa6fdcd1a1`。
+
+复核在北京时间约 02:58–03:02 完成。小红书抽查 CID01 作者正文，无实质新增。YouTube 复核 B05 的 [TED 发布者正式同集稿](https://www.ted.com/talks/celeste_headlee_10_ways_to_have_a_better_conversation?view=transcript)，读到 11:16 掌声，补齐原先未确认的 07:17–11:16。YouTube 文字完整核读由 11 增至 12，两端仍各 20 条有效，分级覆盖各 0/20。未补填原生计数或更改历史快照。沿用现有 RUN 与当日索引，补证提交 SHA 由当前会话回执提供。

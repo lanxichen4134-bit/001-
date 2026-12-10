@@ -5,11 +5,15 @@ repository: https://github.com/lanxichen4134-bit/001-.git
 branch: main
 remote: origin
 visibility: public
-stage: "两平台各20条手动链路已验，两个定时任务已启用，待首次实际触发"
+stage: "两平台各20条已归档，Work 云端复用与同日补证已核，独立日报待本轮取用"
 last_updated: "2026-12-11"
-last_execution: "云端小红书登录复用、Work 双平台归档、独立日报读回和两项调度已核验"
+last_execution: "Work 回读当日 DR-20261211-01，复用小红书登录，并补齐 YouTube B05 的发布者同集文字"
 last_remote_verification: "按 Work 归档提交 9b1126c4aed8c46bef8c019fd70bfa1cec21aa3a 读回当日索引、清单、两份报告及回执。"
 ---
+
+# 2026-12-11｜云端 Work 复核当日研究
+
+现有 [当日索引](../Content/研究资料/每日研究/2026-12-11/index.json)继续指向 DR-20261211-01。小红书官方新标签实测复用已有登录。两平台各 20 条有效。YouTube B05 补读 TED 同集文字至 11:16，完整核读由 11 增至 12，仍有 8 条仅核实质章节。原生指标沿用各次真实观察，缺同类基线，两端各 0/20 已分级。前台按同一索引读取研究结果。
 
 # 2026-12-11｜两平台日研与独立日报启用
 

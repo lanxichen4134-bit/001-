@@ -6,7 +6,7 @@
   "observed_at": "2026-12-11T01:23:32+08:00",
   "rule_ref": "246fe7896ef36618d694c8ec42a5b20c5ef21414",
   "environment": "ChatGPT Work 云端执行器／同一远程 Chrome／已授权 GitHub 连接",
-  "limits": "一次手动运行；小红书登录复用通过，专项评论未开启。YouTube 后段有验证提示，保留实质同集正文，计数和基线按实留缺。没有当期排序。",
+  "limits": "沿用当日手动运行及一次同集补证；小红书登录复用通过，专项评论未开启。YouTube 后段有验证提示，保留实质同集正文，计数和基线按实留缺。没有当期排序。",
   "receipt": "澜心内容Brain/Content/研究资料/每日研究/2026-12-11/DR-20261211-01/receipt.md",
   "artifacts": [
     "澜心内容Brain/Content/研究资料/每日研究/2026-12-11/DR-20261211-01/snapshot.json"
@@ -28,12 +28,12 @@
     "youtube": {
       "status": "partial",
       "report": "澜心内容Brain/Content/研究资料/每日研究/2026-12-11/DR-20261211-01/youtube.md",
-      "reason": "达到有效数量；部分候选只有完整关键章节，部分原生计数和可比基线缺失。",
+      "reason": "达到有效数量；2026-12-11 复核补齐 B05 TED 同集文字，仍有 8 条仅核实质章节，部分原生计数和可比基线缺失。",
       "discovered": 45,
       "discovered_unique": 43,
       "collected": 23,
       "deduplicated": 23,
-      "full_read": 11,
+      "full_read": 12,
       "effective": 20,
       "graded": 0,
       "gap": 0
@@ -1201,7 +1201,7 @@
       "format": "普通视频｜B",
       "topic": "关系",
       "source_url": "https://www.youtube.com/watch?v=R1vskiVDwl4",
-      "reading_scope": "英文同集 00:04 至 07:17 可确认正文，后段脚注可见，末段未确认",
+      "reading_scope": "TED 发布者英文同集逐字稿 00:04–11:16（掌声），补读原缺的 07:17–11:16；音画未听审",
       "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-11/DR-20261211-01/youtube.md#y05",
       "metrics": {
         "views": {
@@ -1237,7 +1237,7 @@
       },
       "performance": "有数据，未分级；当前可比样本不足",
       "ip_fit": "仅学习观察，把承认不知道或一次只做一件事放在真实关系场景",
-      "evidence_limit": "技巧不是人际安全或关系效果保证",
+      "evidence_limit": "TED 同讲者、同题、同场 TEDxCreativeCoast 正式逐字稿。已核文字首尾，未听审音画；讲者经验及引用的数字不能作临床或本地受众结论。",
       "reading_coverage": "section",
       "prior_discovery": false
     },
@@ -1949,5 +1949,11 @@
       "reading_coverage": "full",
       "prior_discovery": false
     }
-  ]
+  ],
+  "last_supplement": {
+    "recorded_at": "2026-12-11T03:01:48+08:00",
+    "candidate": "YTR-20261211-01/B05",
+    "source": "https://www.ted.com/talks/celeste_headlee_10_ways_to_have_a_better_conversation?view=transcript",
+    "scope": "TED 发布者英文同集逐字稿 00:04–11:16（掌声），补读原缺的 07:17–11:16；音画未听审"
+  }
 }
