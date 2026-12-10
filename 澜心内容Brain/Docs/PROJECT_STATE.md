@@ -15,6 +15,10 @@ last_remote_verification: "开工核对公开 001/main 与私库需求专题固�
 
 按最终确认的 15 项升级[后台](DAILY_RESEARCH_V1.0.md)、[单一 Work 任务](../Prompts/11_Work每日研究.md)及[Chat 独立日报和三轮共创](DAILY_CHAT_WORKFLOW_V1.0.md)，保留两平台各自的采集、评分和证据规定。新增 Project 11 阅读副本、[审查映射](DAILY_RESEARCH_AUDIT_2026-12-10.md)和[验收回执](DAILY_RESEARCH_ACCEPTANCE_2026-12-10.md)。当前有规则、公开源补查和历史样本验证，待同次真实 Work 产出直提、Chat 独立读回、本人确认及周取回。长期自动化等待验收。
 
+## 2026-12-10｜Work 单次手动试跑
+
+[当日索引](../Content/研究资料/每日研究/2026-12-10/index.json)登记 DR-20261210-01，状态 partial。小红书 0/0，站内登录阻断；YouTube 9/2，正文以发布者逐字稿与机构同集稿核对，音画未核。Chat 独立验收待执行。
+
 # 2026-11-23｜YouTube 选题实跑
 
 本批次登记 47 个视频 ID，深读 9 份同集文字，两个原片评论区去重分析 17 条主评。六题开发建议与首稿 C20261123-001 V01 见[审核入口](../Content/研究资料/YouTube国际研究/2026-11-23_拍摄优先级与审核交接.md)。状态 drafting，待本人试读、必要专业审校与 Chat 独立读回。

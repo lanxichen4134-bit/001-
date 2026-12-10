@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-10",
+  "run_id": "DR-20261210-01",
+  "status": "partial",
+  "observed_at": "2026-12-10T23:32:57+08:00",
+  "rule_ref": "5e8f99a7547c8568e94600885219a4ccde3d9bef",
+  "environment": "ChatGPT Work 云端 Linux 执行器及远程 Chrome，GitHub 已授权连接",
+  "limits": "单次手动试跑。小红书站内搜索登录阻断，专项评论未启动。YouTube 指标按网页原值，音画未核。时间为台账记录时间。",
+  "receipt": "澜心内容Brain/Content/研究资料/每日研究/2026-12-10/DR-20261210-01/receipt.md",
+  "platforms": {
+    "xiaohongshu": {
+      "status": "not_completed",
+      "collected": 0,
+      "effective": 0,
+      "report": "澜心内容Brain/Content/研究资料/每日研究/2026-12-10/DR-20261210-01/xiaohongshu.md",
+      "reason": "站内明确提示登录后查看搜索结果；公开检索未返回符合主题的原笔记。"
+    },
+    "youtube": {
+      "status": "partial",
+      "collected": 9,
+      "effective": 2,
+      "report": "澜心内容Brain/Content/研究资料/每日研究/2026-12-10/DR-20261210-01/youtube.md",
+      "reason": "正文达标两条；其余为发现、简介或范围外手术作品，未计有效。"
+    }
+  },
+  "candidates": [
+    {
+      "id": "YTR-20261210-01/A01",
+      "source_id": "7pQPmHSrX9A",
+      "platform": "youtube",
+      "title": "Stress Urinary Incontinence (SUI)",
+      "title_zh": "压力性尿失禁",
+      "author": "Nucleus Medical Media",
+      "published_at": "2021-09-07",
+      "observed_at": "2026-12-10T23:32:57+08:00",
+      "format": "A 普通短视频",
+      "topic": "盆底健康／咳嗽、喷嚏或运动时漏尿",
+      "source_url": "https://www.youtube.com/watch?v=7pQPmHSrX9A",
+      "reading_scope": "发布者原片说明栏完整英文逐字稿，1:37",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-10/DR-20261210-01/youtube.md#a01",
+      "metrics": {
+        "views": {
+          "value": 141346,
+          "source": "https://www.youtube.com/watch?v=7pQPmHSrX9A",
+          "observed_at": "2026-12-10T23:32:57+08:00",
+          "precision": "页面显示整数"
+        },
+        "likes": {
+          "value": 2943,
+          "source": "https://www.youtube.com/watch?v=7pQPmHSrX9A",
+          "observed_at": "2026-12-10T23:32:57+08:00",
+          "precision": "页面显示整数"
+        },
+        "comments": {
+          "value": 2,
+          "source": "https://www.youtube.com/watch?v=7pQPmHSrX9A",
+          "observed_at": "2026-12-10T23:32:57+08:00",
+          "precision": "页面显示整数"
+        },
+        "saves": {
+          "value": null,
+          "reason": "原生页面未显示或本轮未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "原生页面未显示或本轮未取得"
+        },
+        "retention": {
+          "value": null,
+          "reason": "原生页面未显示或本轮未取得"
+        }
+      },
+      "performance": "有原值，未分级；缺同频道同格式可比组",
+      "ip_fit": "可讨论共创；聚焦术语与场景沟通",
+      "evidence_limit": "原片页可定位，未完成音画听审；没有评论正文或本地观众需求证据"
+    },
+    {
+      "id": "YTR-20261210-01/A02",
+      "source_id": "5ovLROgbmUo",
+      "platform": "youtube",
+      "title": "The Knack Technique: How to Prevent Urinary Leakage | Brooks Rehabilitation",
+      "title_zh": "The Knack 技巧：如何预防漏尿",
+      "author": "Brooks Rehabilitation",
+      "published_at": "2021-05-21",
+      "observed_at": "2026-12-10T23:32:57+08:00",
+      "format": "A 普通短视频",
+      "topic": "盆底健康／咳嗽、喷嚏或运动时漏尿",
+      "source_url": "https://www.youtube.com/watch?v=5ovLROgbmUo",
+      "reading_scope": "发布机构官网同集完整英文逐字稿；嵌入原生 ID 核对，1:59",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-10/DR-20261210-01/youtube.md#a02",
+      "metrics": {
+        "views": {
+          "value": 8467,
+          "source": "https://www.youtube.com/watch?v=5ovLROgbmUo",
+          "observed_at": "2026-12-10T23:32:57+08:00",
+          "precision": "页面显示整数"
+        },
+        "likes": {
+          "value": null,
+          "reason": "原生页面未显示或本轮未取得"
+        },
+        "comments": {
+          "value": 2,
+          "source": "https://www.youtube.com/watch?v=5ovLROgbmUo",
+          "observed_at": "2026-12-10T23:32:57+08:00",
+          "precision": "页面显示整数"
+        },
+        "saves": {
+          "value": null,
+          "reason": "原生页面未显示或本轮未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "原生页面未显示或本轮未取得"
+        },
+        "retention": {
+          "value": null,
+          "reason": "原生页面未显示或本轮未取得"
+        }
+      },
+      "performance": "有原值，未分级；缺同频道同格式可比组",
+      "ip_fit": "仅学习观察；限时序表达，临床训练待核",
+      "evidence_limit": "原片页可定位，未完成音画听审；没有评论正文或本地观众需求证据"
+    }
+  ]
+}
