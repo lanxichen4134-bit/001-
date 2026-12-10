@@ -84,6 +84,9 @@ SPECS = {
         ('Content/研究资料/YouTube国际研究/README_YouTube国际优质内容研究总览.md', None),
         ('Prompts/10_YouTube首轮补证_Work交接.md', None),
     ],
+    '11_澜心每日内容研究与共创执行规范_V1.0.md': [
+        ('Docs/DAILY_CHAT_WORKFLOW_V1.0.md', None),
+    ],
 }
 STATES = {'raw_idea', 'discussing', 'idea_clear', 'structure_ready', 'drafting', 'approved', 'published', 'reviewed'}
 CHAIN = 'raw_idea → discussing → idea_clear → structure_ready → drafting → approved → published → reviewed'

@@ -7,7 +7,7 @@ source_branch: origin/main
 youtube_research_version: "1.1"
 source_files:
   - path: 澜心内容Brain/Docs/YOUTUBE_RESEARCH_V1.0.md
-    sha256: a4e254193611089a9aabb34efa3e21e3a8a274a39a5ceec61beae36a752a1bf3
+    sha256: f62f67d998f4fe0e28c61a77c0b7bccaf2aeb4e3c51e6f992d5f610ea1051b1b
   - path: 澜心内容Brain/Docs/YOUTUBE_RESEARCH_TEMPLATES_V1.0.md
     sha256: 5e5a712729842adbd6240fb0ca7a5c763db4bcd4f7662dc696d0ab90f7bf5877
   - path: 澜心内容Brain/Content/研究资料/YouTube国际研究/README_YouTube国际优质内容研究总览.md
@@ -86,6 +86,10 @@ YouTube 帮助理解国际表达、专业知识与课程结构；[小红书](htt
 延续现有双路线和评分。短视频先完整核读作者的开头、论证、例子、转折及结尾，再列观众证据和原创判断。正文可来自可核验的同集官方稿件；公开转载文字须另标层级、与原作对应证据及影音缺口。发布者提供的历史传播数据注明原样本与日期，不能填成当期公开平台数据。长课把理论框架、研究样本、讲者解释和对现有课程的用处分开。一堂课可派生多个独立问题，每题先与现有档案去重。
 
 要求完整阅读件时，先维护正式研究正文和单一 Content 主档。用同一批次与版本生成中文 Word，汇入拍摄理解和完整口播，目录与来源可点击。文档交付前实际渲染和检查。公开仓库保存可复核的生成依据与必要链接；受控阅读件按任务授权保存，实际上传、登录与跨端读回以各自回执为准。实例见[完整研究与执行报告 1.1](https://github.com/lanxichen4134-bit/001-/blob/main/%E6%BE%9C%E5%BF%83%E5%86%85%E5%AE%B9Brain/Content/%E7%A0%94%E7%A9%B6%E8%B5%84%E6%96%99/YouTube%E5%9B%BD%E9%99%85%E7%A0%94%E7%A9%B6/2026-11-13_%E5%AE%8C%E6%95%B4%E7%A0%94%E7%A9%B6%E4%B8%8E%E6%89%A7%E8%A1%8C%E6%8A%A5%E5%91%8A1.1.md)。
+
+## 日常对标入口｜2026-12-10
+
+[Work 日常任务](https://github.com/lanxichen4134-bit/001-/blob/main/%E6%BE%9C%E5%BF%83%E5%86%85%E5%AE%B9Brain/Prompts/11_Work%E6%AF%8F%E6%97%A5%E7%A0%94%E7%A9%B6.md)承接本期 YouTube 研究，按[后台标准](https://github.com/lanxichen4134-bit/001-/blob/main/%E6%BE%9C%E5%BF%83%E5%86%85%E5%AE%B9Brain/Docs/DAILY_RESEARCH_V1.0.md)计划每日 20 条有效作品。专项 A/B、原建议权重、短视频/Shorts/长课可比条件及来源与权限继续执行。日清单独立展示平台表现和 IP 匹配，只有本人给了第二轮目标才再筛选。日常归档由 Work 直接提交并远端读回。按需研究仍按当次任务授权与专项规则执行。
 
 # YouTube 中文报告与拍摄理解模板 1.0
 

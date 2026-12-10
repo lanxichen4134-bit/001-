@@ -52,6 +52,10 @@ flowchart TD
 
 交接与回执主规则见[一句话执行规范](ONE_SENTENCE_EXECUTION.md)，Work使用[执行入口](../Prompts/09_Work执行入口.md)。资料不可见时提供公开安全的必要摘录和索引；缺关键材料如实停依赖步骤。只有说明生成、实际发送、接收、结果返回和复核各自有证据，才可报告相应状态。
 
+## 每日对标和共创入口
+
+[每日后台规范](DAILY_RESEARCH_V1.0.md)承接小红书和 YouTube，当期目标为每日两端各 20 条有效候选。一个 Work 生产并直接提交和读回，Chat 按[独立日报规范](DAILY_CHAT_WORKFLOW_V1.0.md)给简表、详情和实际报告，第一轮分析、第二轮本人选题、第三轮选稿。Codex 负责按需维护。历史候选和本周待拍各自查询，对标学习及本人复盘仍用已有内容系统。配置和研究的实际状态见[验收](DAILY_RESEARCH_ACCEPTANCE_2026-12-10.md)。
+
 ## 外部资产
 
 小红书研究专项当前为V2.1：[研究后台](XIAOHONGSHU_TOPIC_RESEARCH_REFERENCE_V1.0.md)负责范围、搜索、B1/B2/B3、去重和停止；[模板说明](XIAOHONGSHU_RESEARCH_TEMPLATES_V2.1.md)管理04矩阵及05空白工作簿；[报告标准](RESEARCH_REPORT_STANDARD.md)把证据转成中文完整理由与Chat候选卡；[专项验收](XIAOHONGSHU_V2.1_ACCEPTANCE_2026-10-21.md)记录版本和实际测试。复用当前Docs、Prompts与Content，不建立第二套选题库。账号B只是可选执行环境，原始研究工作簿留受控位置。
