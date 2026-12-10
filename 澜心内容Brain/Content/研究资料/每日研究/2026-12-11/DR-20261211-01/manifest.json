@@ -1,0 +1,1953 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-11",
+  "run_id": "DR-20261211-01",
+  "status": "partial",
+  "observed_at": "2026-12-11T01:23:32+08:00",
+  "rule_ref": "246fe7896ef36618d694c8ec42a5b20c5ef21414",
+  "environment": "ChatGPT Work 云端执行器／同一远程 Chrome／已授权 GitHub 连接",
+  "limits": "一次手动运行；小红书登录复用通过，专项评论未开启。YouTube 后段有验证提示，保留实质同集正文，计数和基线按实留缺。没有当期排序。",
+  "receipt": "澜心内容Brain/Content/研究资料/每日研究/2026-12-11/DR-20261211-01/receipt.md",
+  "artifacts": [
+    "澜心内容Brain/Content/研究资料/每日研究/2026-12-11/DR-20261211-01/snapshot.json"
+  ],
+  "platforms": {
+    "xiaohongshu": {
+      "status": "complete",
+      "report": "澜心内容Brain/Content/研究资料/每日研究/2026-12-11/DR-20261211-01/xiaohongshu.md",
+      "reason": "达到有效数量，分级基线不足。",
+      "discovered": 145,
+      "discovered_unique": 143,
+      "collected": 104,
+      "deduplicated": 103,
+      "full_read": 20,
+      "effective": 20,
+      "graded": 0,
+      "gap": 0
+    },
+    "youtube": {
+      "status": "partial",
+      "report": "澜心内容Brain/Content/研究资料/每日研究/2026-12-11/DR-20261211-01/youtube.md",
+      "reason": "达到有效数量；部分候选只有完整关键章节，部分原生计数和可比基线缺失。",
+      "discovered": 45,
+      "discovered_unique": 43,
+      "collected": 23,
+      "deduplicated": 23,
+      "full_read": 11,
+      "effective": 20,
+      "graded": 0,
+      "gap": 0
+    }
+  },
+  "candidates": [
+    {
+      "id": "XHS-20261211-01/CID01",
+      "source_id": "6b1a64a7000000000f0331bf",
+      "platform": "xiaohongshu",
+      "title": "盆底功能，一张图走完",
+      "author": "Dr Wang",
+      "published_at": null,
+      "publication_display": "昨天 16:36",
+      "observed_at": "2026-12-11T01:23:32+08:00",
+      "format": "公开笔记｜作者文字",
+      "topic": "盆底",
+      "source_url": "https://www.xiaohongshu.com/explore/6b1a64a7000000000f0331bf",
+      "reading_scope": "原笔记内独立成篇的作者文字区（从首段至末段，配图细字/视频音画未作为证据）",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-11/DR-20261211-01/xiaohongshu.md#x01",
+      "metrics": {
+        "likes": {
+          "value": 1,
+          "display_raw": "1",
+          "source": "https://www.xiaohongshu.com/explore/6b1a64a7000000000f0331bf",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "saves": {
+          "value": 2,
+          "display_raw": "2",
+          "source": "https://www.xiaohongshu.com/explore/6b1a64a7000000000f0331bf",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "views": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        }
+      },
+      "performance": "有数据，未分级；可比条件不足",
+      "ip_fit": "仅学习观察，练习用生活动作描述发生情境",
+      "evidence_limit": "首轮访问样本今日重读，既往未入正式日池；临床判断及推荐顺序须核原指南"
+    },
+    {
+      "id": "XHS-20261211-01/CID02",
+      "source_id": "6b1a154c0000000029012e27",
+      "platform": "xiaohongshu",
+      "title": "产后盆底肌高张｜别再乱做凯格尔运动了‼️",
+      "author": "康复师飞燕",
+      "published_at": null,
+      "publication_display": "昨天 10:58",
+      "observed_at": "2026-12-11T01:23:32+08:00",
+      "format": "公开笔记｜作者文字",
+      "topic": "盆底",
+      "source_url": "https://www.xiaohongshu.com/explore/6b1a154c0000000029012e27",
+      "reading_scope": "原笔记内独立成篇的作者文字区（从首段至末段，配图细字/视频音画未作为证据）",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-11/DR-20261211-01/xiaohongshu.md#x02",
+      "metrics": {
+        "likes": {
+          "value": 4,
+          "display_raw": "4",
+          "source": "https://www.xiaohongshu.com/explore/6b1a154c0000000029012e27",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "saves": {
+          "value": 3,
+          "display_raw": "3",
+          "source": "https://www.xiaohongshu.com/explore/6b1a154c0000000029012e27",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "views": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        }
+      },
+      "performance": "有数据，未分级；可比条件不足",
+      "ip_fit": "仅学习观察，用问句区分能否用力与能否放松",
+      "evidence_limit": "症状不能用来自行分型，剂量与转诊时点待核"
+    },
+    {
+      "id": "XHS-20261211-01/CID03",
+      "source_id": "6b19fa5b0000000013008cdb",
+      "platform": "xiaohongshu",
+      "title": "盆底健康的4个误区，很多女性都不知道！",
+      "author": "寸脉针言",
+      "published_at": null,
+      "publication_display": "昨天 09:03",
+      "observed_at": "2026-12-11T01:23:32+08:00",
+      "format": "公开笔记｜作者文字",
+      "topic": "盆底",
+      "source_url": "https://www.xiaohongshu.com/explore/6b19fa5b0000000013008cdb",
+      "reading_scope": "原笔记内独立成篇的作者文字区（从首段至末段，配图细字/视频音画未作为证据）",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-11/DR-20261211-01/xiaohongshu.md#x03",
+      "metrics": {
+        "likes": {
+          "value": 7,
+          "display_raw": "7",
+          "source": "https://www.xiaohongshu.com/explore/6b19fa5b0000000013008cdb",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "saves": {
+          "value": 4,
+          "display_raw": "4",
+          "source": "https://www.xiaohongshu.com/explore/6b19fa5b0000000013008cdb",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "views": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        }
+      },
+      "performance": "有数据，未分级；可比条件不足",
+      "ip_fit": "仅学习观察，借鉴问答组织，中文短片只答其中一个问题",
+      "evidence_limit": "涉及医疗选择的结论需专业核验"
+    },
+    {
+      "id": "XHS-20261211-01/CID04",
+      "source_id": "6b137947000000000602554c",
+      "platform": "xiaohongshu",
+      "title": "阴道松弛，没有金标准",
+      "author": "Dr Wang",
+      "published_at": null,
+      "publication_display": "5天前",
+      "observed_at": "2026-12-11T01:23:32+08:00",
+      "format": "公开笔记｜作者文字",
+      "topic": "盆底",
+      "source_url": "https://www.xiaohongshu.com/explore/6b137947000000000602554c",
+      "reading_scope": "原笔记内独立成篇的作者文字区（从首段至末段，配图细字/视频音画未作为证据）",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-11/DR-20261211-01/xiaohongshu.md#x04",
+      "metrics": {
+        "likes": {
+          "value": 3,
+          "display_raw": "3",
+          "source": "https://www.xiaohongshu.com/explore/6b137947000000000602554c",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "saves": {
+          "value": 2,
+          "display_raw": "2",
+          "source": "https://www.xiaohongshu.com/explore/6b137947000000000602554c",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "views": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        }
+      },
+      "performance": "有数据，未分级；可比条件不足",
+      "ip_fit": "仅学习观察，从感受被承认切入，解释测量的用途",
+      "evidence_limit": "文献数字、分级和指南适用范围另核，勿拿身体评分制造焦虑"
+    },
+    {
+      "id": "XHS-20261211-01/CID05",
+      "source_id": "6b1075c7000000000201e400",
+      "platform": "xiaohongshu",
+      "title": "康复Debug｜盆底肌",
+      "author": "Crystal 物理治疗师",
+      "published_at": null,
+      "publication_display": "编辑于 7天前",
+      "observed_at": "2026-12-11T01:23:32+08:00",
+      "format": "公开笔记｜作者文字",
+      "topic": "盆底",
+      "source_url": "https://www.xiaohongshu.com/explore/6b1075c7000000000201e400",
+      "reading_scope": "原笔记内独立成篇的作者文字区（从首段至末段，配图细字/视频音画未作为证据）",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-11/DR-20261211-01/xiaohongshu.md#x05",
+      "metrics": {
+        "likes": {
+          "value": 6,
+          "display_raw": "6",
+          "source": "https://www.xiaohongshu.com/explore/6b1075c7000000000201e400",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "saves": {
+          "value": 3,
+          "display_raw": "3",
+          "source": "https://www.xiaohongshu.com/explore/6b1075c7000000000201e400",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "views": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        }
+      },
+      "performance": "有数据，未分级；可比条件不足",
+      "ip_fit": "仅学习观察，切换场景观察同一身体信号",
+      "evidence_limit": "疗效措辞与动作提示只作对照，个体方案待核"
+    },
+    {
+      "id": "XHS-20261211-01/CID06",
+      "source_id": "6b14b2d60000000028012df8",
+      "platform": "xiaohongshu",
+      "title": "别把更年期漏尿坠胀忍成习惯｜盆底日常维护",
+      "author": "寸脉针言",
+      "published_at": null,
+      "publication_display": "4天前",
+      "observed_at": "2026-12-11T01:23:32+08:00",
+      "format": "公开笔记｜作者文字",
+      "topic": "围绝经",
+      "source_url": "https://www.xiaohongshu.com/explore/6b14b2d60000000028012df8",
+      "reading_scope": "原笔记内独立成篇的作者文字区（从首段至末段，配图细字/视频音画未作为证据）",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-11/DR-20261211-01/xiaohongshu.md#x06",
+      "metrics": {
+        "likes": {
+          "value": 6,
+          "display_raw": "6",
+          "source": "https://www.xiaohongshu.com/explore/6b14b2d60000000028012df8",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "saves": {
+          "value": 4,
+          "display_raw": "4",
+          "source": "https://www.xiaohongshu.com/explore/6b14b2d60000000028012df8",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "views": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        }
+      },
+      "performance": "有数据，未分级；可比条件不足",
+      "ip_fit": "仅学习观察，按一项困扰和一个生活场景拆解",
+      "evidence_limit": "转诊警讯、练习和产品表述另作专业审校"
+    },
+    {
+      "id": "XHS-20261211-01/CID07",
+      "source_id": "6a194dc3000000003701e536",
+      "platform": "xiaohongshu",
+      "title": "更年期睡眠质量差？看看这5个原因",
+      "author": "妇产科刘泽群",
+      "published_at": null,
+      "publication_display": "05-29",
+      "observed_at": "2026-12-11T01:23:32+08:00",
+      "format": "公开笔记｜作者文字",
+      "topic": "围绝经",
+      "source_url": "https://www.xiaohongshu.com/explore/6a194dc3000000003701e536",
+      "reading_scope": "原笔记内独立成篇的作者文字区（从首段至末段，配图细字/视频音画未作为证据）",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-11/DR-20261211-01/xiaohongshu.md#x07",
+      "metrics": {
+        "likes": {
+          "value": 19,
+          "display_raw": "19",
+          "source": "https://www.xiaohongshu.com/explore/6a194dc3000000003701e536",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "saves": {
+          "value": 18,
+          "display_raw": "18",
+          "source": "https://www.xiaohongshu.com/explore/6a194dc3000000003701e536",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "views": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        }
+      },
+      "performance": "有数据，未分级；可比条件不足",
+      "ip_fit": "仅学习观察，以睡眠时间线开场，先问睡眠具体怎样改变",
+      "evidence_limit": "激素和褪黑素的直接因果写得偏满，仅学习结构"
+    },
+    {
+      "id": "XHS-20261211-01/CID08",
+      "source_id": "6b03d69d0000000023011dfc",
+      "platform": "xiaohongshu",
+      "title": "更年期出现这些信号立刻就医",
+      "author": "HER health",
+      "published_at": null,
+      "publication_display": "11-23",
+      "observed_at": "2026-12-11T01:23:32+08:00",
+      "format": "公开笔记｜作者文字",
+      "topic": "围绝经",
+      "source_url": "https://www.xiaohongshu.com/explore/6b03d69d0000000023011dfc",
+      "reading_scope": "原笔记内独立成篇的作者文字区（从首段至末段，配图细字/视频音画未作为证据）",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-11/DR-20261211-01/xiaohongshu.md#x08",
+      "metrics": {
+        "likes": {
+          "value": 13,
+          "display_raw": "13",
+          "source": "https://www.xiaohongshu.com/explore/6b03d69d0000000023011dfc",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "saves": {
+          "value": 16,
+          "display_raw": "16",
+          "source": "https://www.xiaohongshu.com/explore/6b03d69d0000000023011dfc",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "views": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        }
+      },
+      "performance": "有数据，未分级；可比条件不足",
+      "ip_fit": "仅学习观察，以就诊问题单代替症状自测",
+      "evidence_limit": "紧急症状与路径需按当地临床规范核验，勿沿用排序"
+    },
+    {
+      "id": "XHS-20261211-01/CID09",
+      "source_id": "697c494d000000000a031aa4",
+      "platform": "xiaohongshu",
+      "title": "这些症状不是“作”",
+      "author": "menoelle",
+      "published_at": null,
+      "publication_display": "01-30",
+      "observed_at": "2026-12-11T01:23:32+08:00",
+      "format": "公开笔记｜作者文字",
+      "topic": "围绝经",
+      "source_url": "https://www.xiaohongshu.com/explore/697c494d000000000a031aa4",
+      "reading_scope": "原笔记内独立成篇的作者文字区（从首段至末段，配图细字/视频音画未作为证据）",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-11/DR-20261211-01/xiaohongshu.md#x09",
+      "metrics": {
+        "likes": {
+          "value": 15,
+          "display_raw": "15",
+          "source": "https://www.xiaohongshu.com/explore/697c494d000000000a031aa4",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "saves": {
+          "value": 3,
+          "display_raw": "3",
+          "source": "https://www.xiaohongshu.com/explore/697c494d000000000a031aa4",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "comments": {
+          "value": 3,
+          "display_raw": "3",
+          "source": "https://www.xiaohongshu.com/explore/697c494d000000000a031aa4",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "views": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        }
+      },
+      "performance": "有数据，未分级；可比条件不足",
+      "ip_fit": "仅学习观察，练习用不责备的语言承认困扰",
+      "evidence_limit": "不跟随单一激素归因，仅供表达对照"
+    },
+    {
+      "id": "XHS-20261211-01/CID10",
+      "source_id": "68b6bd01000000001d01477d",
+      "platform": "xiaohongshu",
+      "title": "更年期综合症有哪些症状？六种常见表现速看",
+      "author": "妇产科姚医生",
+      "published_at": null,
+      "publication_display": "编辑于 2025-09-24",
+      "observed_at": "2026-12-11T01:23:32+08:00",
+      "format": "公开笔记｜作者文字",
+      "topic": "围绝经",
+      "source_url": "https://www.xiaohongshu.com/explore/68b6bd01000000001d01477d",
+      "reading_scope": "原笔记内独立成篇的作者文字区（从首段至末段，配图细字/视频音画未作为证据）",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-11/DR-20261211-01/xiaohongshu.md#x10",
+      "metrics": {
+        "likes": {
+          "value": 511,
+          "display_raw": "511",
+          "source": "https://www.xiaohongshu.com/explore/68b6bd01000000001d01477d",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "saves": {
+          "value": 276,
+          "display_raw": "276",
+          "source": "https://www.xiaohongshu.com/explore/68b6bd01000000001d01477d",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "comments": {
+          "value": 47,
+          "display_raw": "47",
+          "source": "https://www.xiaohongshu.com/explore/68b6bd01000000001d01477d",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "views": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        }
+      },
+      "performance": "有数据，未分级；可比条件不足",
+      "ip_fit": "仅学习观察，把排查角度改成家人如何倾听和记录",
+      "evidence_limit": "胸闷等不得笼统归为更年期，营养及医疗主张待核"
+    },
+    {
+      "id": "XHS-20261211-01/CID11",
+      "source_id": "6b17ef5a000000001b02a8de",
+      "platform": "xiaohongshu",
+      "title": "表达负面情绪，本质是一种”索取“的行为。",
+      "author": "黄执中",
+      "published_at": null,
+      "publication_display": "2天前",
+      "observed_at": "2026-12-11T01:23:32+08:00",
+      "format": "公开笔记｜作者文字",
+      "topic": "关系",
+      "source_url": "https://www.xiaohongshu.com/explore/6b17ef5a000000001b02a8de",
+      "reading_scope": "原笔记内独立成篇的作者文字区（从首段至末段，配图细字/视频音画未作为证据）",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-11/DR-20261211-01/xiaohongshu.md#x11",
+      "metrics": {
+        "likes": {
+          "value": 1304,
+          "display_raw": "1304",
+          "source": "https://www.xiaohongshu.com/explore/6b17ef5a000000001b02a8de",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "saves": {
+          "value": 807,
+          "display_raw": "807",
+          "source": "https://www.xiaohongshu.com/explore/6b17ef5a000000001b02a8de",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "comments": {
+          "value": 173,
+          "display_raw": "173",
+          "source": "https://www.xiaohongshu.com/explore/6b17ef5a000000001b02a8de",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "views": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        }
+      },
+      "performance": "有数据，未分级；可比条件不足",
+      "ip_fit": "仅学习观察，对话演出先问对方有没有余力倾听",
+      "evidence_limit": "索取作为作者修辞，不能定义所有情绪沟通"
+    },
+    {
+      "id": "XHS-20261211-01/CID12",
+      "source_id": "6aaf53f4000000000d025b8a",
+      "platform": "xiaohongshu",
+      "title": "如何向伴侣表达需求，又不把它变成控制",
+      "author": "亲密关系探索编辑部",
+      "published_at": null,
+      "publication_display": "09-20",
+      "observed_at": "2026-12-11T01:23:32+08:00",
+      "format": "公开笔记｜作者文字",
+      "topic": "关系",
+      "source_url": "https://www.xiaohongshu.com/explore/6aaf53f4000000000d025b8a",
+      "reading_scope": "原笔记内独立成篇的作者文字区（从首段至末段，配图细字/视频音画未作为证据）",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-11/DR-20261211-01/xiaohongshu.md#x12",
+      "metrics": {
+        "likes": {
+          "value": 62,
+          "display_raw": "62",
+          "source": "https://www.xiaohongshu.com/explore/6aaf53f4000000000d025b8a",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "saves": {
+          "value": 53,
+          "display_raw": "53",
+          "source": "https://www.xiaohongshu.com/explore/6aaf53f4000000000d025b8a",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "comments": {
+          "value": 2,
+          "display_raw": "2",
+          "source": "https://www.xiaohongshu.com/explore/6aaf53f4000000000d025b8a",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "views": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        }
+      },
+      "performance": "有数据，未分级；可比条件不足",
+      "ip_fit": "可讨论共创，同一件家务演出两种请求，留给对方拒绝空间",
+      "evidence_limit": "适用于可协商的普通关系，胁迫情形另论"
+    },
+    {
+      "id": "XHS-20261211-01/CID13",
+      "source_id": "6a8c56ef000000002202d1b3",
+      "platform": "xiaohongshu",
+      "title": "亲密关系中，如何“正确的”向伴侣提要求",
+      "author": "易尘",
+      "published_at": null,
+      "publication_display": "08-24",
+      "observed_at": "2026-12-11T01:23:32+08:00",
+      "format": "公开笔记｜作者文字",
+      "topic": "关系",
+      "source_url": "https://www.xiaohongshu.com/explore/6a8c56ef000000002202d1b3",
+      "reading_scope": "原笔记内独立成篇的作者文字区（从首段至末段，配图细字/视频音画未作为证据）",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-11/DR-20261211-01/xiaohongshu.md#x13",
+      "metrics": {
+        "likes": {
+          "value": 62,
+          "display_raw": "62",
+          "source": "https://www.xiaohongshu.com/explore/6a8c56ef000000002202d1b3",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "saves": {
+          "value": 104,
+          "display_raw": "104",
+          "source": "https://www.xiaohongshu.com/explore/6a8c56ef000000002202d1b3",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "comments": {
+          "value": 7,
+          "display_raw": "7",
+          "source": "https://www.xiaohongshu.com/explore/6a8c56ef000000002202d1b3",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "views": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        }
+      },
+      "performance": "有数据，未分级；可比条件不足",
+      "ip_fit": "可讨论共创，从读心期待切到具体请求",
+      "evidence_limit": "不转述咨询当事人，不保证会被接纳"
+    },
+    {
+      "id": "XHS-20261211-01/CID14",
+      "source_id": "6aabb9060000000011033612",
+      "platform": "xiaohongshu",
+      "title": "别再憋着不说啦！教你怎么向男朋友表达需",
+      "author": "小猪快乐生活",
+      "published_at": null,
+      "publication_display": "09-17",
+      "observed_at": "2026-12-11T01:23:32+08:00",
+      "format": "公开笔记｜作者文字",
+      "topic": "关系",
+      "source_url": "https://www.xiaohongshu.com/explore/6aabb9060000000011033612",
+      "reading_scope": "原笔记内独立成篇的作者文字区（从首段至末段，配图细字/视频音画未作为证据）",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-11/DR-20261211-01/xiaohongshu.md#x14",
+      "metrics": {
+        "likes": {
+          "value": 11,
+          "display_raw": "11",
+          "source": "https://www.xiaohongshu.com/explore/6aabb9060000000011033612",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "saves": {
+          "value": 5,
+          "display_raw": "5",
+          "source": "https://www.xiaohongshu.com/explore/6aabb9060000000011033612",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "views": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        }
+      },
+      "performance": "有数据，未分级；可比条件不足",
+      "ip_fit": "可讨论共创，改写一个新场景中的一句话",
+      "evidence_limit": "不沿袭取悦框架，保留双方选择"
+    },
+    {
+      "id": "XHS-20261211-01/CID15",
+      "source_id": "6ad0502d0000000018012493",
+      "platform": "xiaohongshu",
+      "title": "不会爱的人，很擅长「防御式倾听」",
+      "author": "OTR心理",
+      "published_at": null,
+      "publication_display": "10-15",
+      "observed_at": "2026-12-11T01:23:32+08:00",
+      "format": "公开笔记｜作者文字",
+      "topic": "关系",
+      "source_url": "https://www.xiaohongshu.com/explore/6ad0502d0000000018012493",
+      "reading_scope": "原笔记内独立成篇的作者文字区（从首段至末段，配图细字/视频音画未作为证据）",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-11/DR-20261211-01/xiaohongshu.md#x15",
+      "metrics": {
+        "likes": {
+          "value": 197,
+          "display_raw": "197",
+          "source": "https://www.xiaohongshu.com/explore/6ad0502d0000000018012493",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "saves": {
+          "value": 194,
+          "display_raw": "194",
+          "source": "https://www.xiaohongshu.com/explore/6ad0502d0000000018012493",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "comments": {
+          "value": 13,
+          "display_raw": "13",
+          "source": "https://www.xiaohongshu.com/explore/6ad0502d0000000018012493",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "views": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        }
+      },
+      "performance": "有数据，未分级；可比条件不足",
+      "ip_fit": "仅学习观察，演同一句话被不同方式接收",
+      "evidence_limit": "去掉不会爱的身份标签，勿远程判断伴侣心理"
+    },
+    {
+      "id": "XHS-20261211-01/CID16",
+      "source_id": "6af52d56000000002b03bed2",
+      "platform": "xiaohongshu",
+      "title": "如何接住伴侣的情绪？",
+      "author": "岳晓东讲心理",
+      "published_at": null,
+      "publication_display": "11-12",
+      "observed_at": "2026-12-11T01:23:32+08:00",
+      "format": "公开笔记｜作者文字",
+      "topic": "关系",
+      "source_url": "https://www.xiaohongshu.com/explore/6af52d56000000002b03bed2",
+      "reading_scope": "原笔记内独立成篇的作者文字区（从首段至末段，配图细字/视频音画未作为证据）",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-11/DR-20261211-01/xiaohongshu.md#x16",
+      "metrics": {
+        "likes": {
+          "value": 44,
+          "display_raw": "44",
+          "source": "https://www.xiaohongshu.com/explore/6af52d56000000002b03bed2",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "saves": {
+          "value": 36,
+          "display_raw": "36",
+          "source": "https://www.xiaohongshu.com/explore/6af52d56000000002b03bed2",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "views": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        }
+      },
+      "performance": "有数据，未分级；可比条件不足",
+      "ip_fit": "可讨论共创，把先问需要倾听还是帮忙演清楚",
+      "evidence_limit": "账号自述资质未独立复核，关系安全时才讨论"
+    },
+    {
+      "id": "XHS-20261211-01/CID17",
+      "source_id": "6ae9456400000000070035e9",
+      "platform": "xiaohongshu",
+      "title": "《非暴力沟通》：把难说的话说得更清楚",
+      "author": "湖畔笔记",
+      "published_at": null,
+      "publication_display": "11-03",
+      "observed_at": "2026-12-11T01:23:32+08:00",
+      "format": "公开笔记｜作者文字",
+      "topic": "关系",
+      "source_url": "https://www.xiaohongshu.com/explore/6ae9456400000000070035e9",
+      "reading_scope": "原笔记内独立成篇的作者文字区（从首段至末段，配图细字/视频音画未作为证据）",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-11/DR-20261211-01/xiaohongshu.md#x17",
+      "metrics": {
+        "likes": {
+          "value": 50,
+          "display_raw": "50",
+          "source": "https://www.xiaohongshu.com/explore/6ae9456400000000070035e9",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "saves": {
+          "value": 37,
+          "display_raw": "37",
+          "source": "https://www.xiaohongshu.com/explore/6ae9456400000000070035e9",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "comments": {
+          "value": 1,
+          "display_raw": "1",
+          "source": "https://www.xiaohongshu.com/explore/6ae9456400000000070035e9",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "views": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        }
+      },
+      "performance": "有数据，未分级；可比条件不足",
+      "ip_fit": "可讨论共创，用自编例子解释一项行动如何可核对",
+      "evidence_limit": "书中框架注明归属，避免复制范例"
+    },
+    {
+      "id": "XHS-20261211-01/CID18",
+      "source_id": "6abb712c000000001303dbda",
+      "platform": "xiaohongshu",
+      "title": "情侣沟通最高境界：听时不防御，说时不攻击",
+      "author": "阿陈｜心理学",
+      "published_at": null,
+      "publication_display": "10-01",
+      "observed_at": "2026-12-11T01:23:32+08:00",
+      "format": "公开笔记｜作者文字",
+      "topic": "关系",
+      "source_url": "https://www.xiaohongshu.com/explore/6abb712c000000001303dbda",
+      "reading_scope": "原笔记内独立成篇的作者文字区（从首段至末段，配图细字/视频音画未作为证据）",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-11/DR-20261211-01/xiaohongshu.md#x18",
+      "metrics": {
+        "likes": {
+          "value": 12,
+          "display_raw": "12",
+          "source": "https://www.xiaohongshu.com/explore/6abb712c000000001303dbda",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "saves": {
+          "value": 10,
+          "display_raw": "10",
+          "source": "https://www.xiaohongshu.com/explore/6abb712c000000001303dbda",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "comments": {
+          "value": 1,
+          "display_raw": "1",
+          "source": "https://www.xiaohongshu.com/explore/6abb712c000000001303dbda",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "views": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        }
+      },
+      "performance": "有数据，未分级；可比条件不足",
+      "ip_fit": "可讨论共创，把倾听与表达做成双角色演示",
+      "evidence_limit": "两个角色皆可学习，避免把责任单放给女性"
+    },
+    {
+      "id": "XHS-20261211-01/CID19",
+      "source_id": "6a963839000000002a02664e",
+      "platform": "xiaohongshu",
+      "title": "倾听的5个层次：你真的在听吗？",
+      "author": "MBC大脑年轻化",
+      "published_at": null,
+      "publication_display": "09-01",
+      "observed_at": "2026-12-11T01:23:32+08:00",
+      "format": "公开笔记｜作者文字",
+      "topic": "关系",
+      "source_url": "https://www.xiaohongshu.com/explore/6a963839000000002a02664e",
+      "reading_scope": "原笔记内独立成篇的作者文字区（从首段至末段，配图细字/视频音画未作为证据）",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-11/DR-20261211-01/xiaohongshu.md#x19",
+      "metrics": {
+        "likes": {
+          "value": 31,
+          "display_raw": "31",
+          "source": "https://www.xiaohongshu.com/explore/6a963839000000002a02664e",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "saves": {
+          "value": 26,
+          "display_raw": "26",
+          "source": "https://www.xiaohongshu.com/explore/6a963839000000002a02664e",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "views": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        }
+      },
+      "performance": "有数据，未分级；可比条件不足",
+      "ip_fit": "可讨论共创，用自编片段帮助观众观察自己何时没听进去",
+      "evidence_limit": "五级是作者讲解工具，未证实为普适量表，勿鼓励猜测他人"
+    },
+    {
+      "id": "XHS-20261211-01/CID20",
+      "source_id": "699f89f0000000001d011456",
+      "platform": "xiaohongshu",
+      "title": "如实接纳：当现实无法改变时，我们能做什么",
+      "author": "Alison Yu 心理频道",
+      "published_at": null,
+      "publication_display": "编辑于 05-07",
+      "observed_at": "2026-12-11T01:23:32+08:00",
+      "format": "公开笔记｜作者文字",
+      "topic": "成长",
+      "source_url": "https://www.xiaohongshu.com/explore/699f89f0000000001d011456",
+      "reading_scope": "原笔记内独立成篇的作者文字区（从首段至末段，配图细字/视频音画未作为证据）",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-11/DR-20261211-01/xiaohongshu.md#x20",
+      "metrics": {
+        "likes": {
+          "value": 5740,
+          "display_raw": "5740",
+          "source": "https://www.xiaohongshu.com/explore/699f89f0000000001d011456",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "saves": {
+          "value": 3107,
+          "display_raw": "3107",
+          "source": "https://www.xiaohongshu.com/explore/699f89f0000000001d011456",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "comments": {
+          "value": 195,
+          "display_raw": "195",
+          "source": "https://www.xiaohongshu.com/explore/699f89f0000000001d011456",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "views": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        }
+      },
+      "performance": "有数据，未分级；可比条件不足",
+      "ip_fit": "可讨论共创，用澜心自有获准经历或虚构日常例子讲可控行动",
+      "evidence_limit": "电影片段和原作者措辞不可直接搬用，接纳不等于忍受伤害"
+    },
+    {
+      "id": "YTR-20261211-01/A01",
+      "source_id": "YabF8X7fkeA",
+      "platform": "youtube",
+      "title": "How to Manage Urinary Incontinence | Brooks Rehabilitation",
+      "title_zh": "跑步漏尿时怎样理解选择",
+      "author": "Brooks Rehabilitation",
+      "published_at": "2021-03-10",
+      "observed_at": "2026-12-11T01:23:32+08:00",
+      "format": "普通视频｜A",
+      "topic": "盆底",
+      "source_url": "https://www.youtube.com/watch?v=YabF8X7fkeA",
+      "reading_scope": "官网嵌入同一原片 ID，英文逐字稿从物理治疗师自我介绍至结束",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-11/DR-20261211-01/youtube.md#y01",
+      "metrics": {
+        "views": {
+          "value": 248,
+          "display_raw": "248",
+          "source": "https://www.youtube.com/watch?v=YabF8X7fkeA",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "likes": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "comments": {
+          "value": 0,
+          "display_raw": "0",
+          "source": "https://www.youtube.com/watch?v=YabF8X7fkeA",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "saves": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "retention": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        }
+      },
+      "performance": "有数据，未分级；当前可比样本不足",
+      "ip_fit": "仅学习观察，把运动、饮水及触发场景记录清楚",
+      "evidence_limit": "介绍机构服务只属当地语境，评估不替换为网上自测",
+      "reading_coverage": "full",
+      "prior_discovery": false
+    },
+    {
+      "id": "YTR-20261211-01/A02",
+      "source_id": "_pXG815daDs",
+      "platform": "youtube",
+      "title": "Uterine Prolapse and Incontinence Treatment: Pessary Insertion",
+      "title_zh": "子宫托患者教育动画",
+      "author": "Nucleus Medical Media",
+      "published_at": "2021-05-25",
+      "observed_at": "2026-12-11T01:23:32+08:00",
+      "format": "普通视频｜A待核时长",
+      "topic": "盆底",
+      "source_url": "https://www.youtube.com/watch?v=_pXG815daDs",
+      "reading_scope": "取得发布方原片说明栏完整英文动画逐字稿，片号 ANW10005，来自本次网页索引",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-11/DR-20261211-01/youtube.md#y02",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "likes": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "comments": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "saves": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "retention": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        }
+      },
+      "performance": "待判断；当前可比样本不足",
+      "ip_fit": "仅学习观察，只学习怎样解释为什么要专业评估和随访",
+      "evidence_limit": "限制为就诊沟通，禁止转用器具自行操作说明",
+      "reading_coverage": "full",
+      "prior_discovery": false
+    },
+    {
+      "id": "YTR-20261211-01/A03",
+      "source_id": "yllVBY8-j_A",
+      "platform": "youtube",
+      "title": "Menstrual Cycle: A Brief Definition",
+      "title_zh": "月经周期简明解释",
+      "author": "Nucleus Medical Media",
+      "published_at": "2022-12-02",
+      "observed_at": "2026-12-11T01:23:32+08:00",
+      "format": "普通视频｜A待核时长",
+      "topic": "生殖",
+      "source_url": "https://www.youtube.com/watch?v=yllVBY8-j_A",
+      "reading_scope": "发布方说明栏完整英文动画逐字稿，片号 ANH14130S101",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-11/DR-20261211-01/youtube.md#y03",
+      "metrics": {
+        "views": {
+          "value": 168000,
+          "display_raw": "~168000",
+          "source": "https://www.youtube.com/watch?v=yllVBY8-j_A",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "网页约数"
+        },
+        "likes": {
+          "value": 1450,
+          "display_raw": "1450",
+          "source": "https://www.youtube.com/watch?v=yllVBY8-j_A",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "saves": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "retention": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        }
+      },
+      "performance": "有数据，未分级；当前可比样本不足",
+      "ip_fit": "仅学习观察，用短定义先接住普通观众的问题",
+      "evidence_limit": "常见周期不用于判断某个个体",
+      "reading_coverage": "full",
+      "prior_discovery": false
+    },
+    {
+      "id": "YTR-20261211-01/A04",
+      "source_id": "cSohjlYQI2A",
+      "platform": "youtube",
+      "title": "5 ways to listen better | Julian Treasure | TED",
+      "title_zh": "怎样更认真地倾听",
+      "author": "TED",
+      "published_at": null,
+      "observed_at": "2026-12-11T01:23:32+08:00",
+      "format": "普通视频｜A",
+      "topic": "关系",
+      "source_url": "https://www.youtube.com/watch?v=cSohjlYQI2A",
+      "reading_scope": "英文同集 00:03 至 07:30 掌声",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-11/DR-20261211-01/youtube.md#y04",
+      "metrics": {
+        "views": {
+          "value": 5200000,
+          "display_raw": "~5200000",
+          "source": "https://www.youtube.com/watch?v=cSohjlYQI2A",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "网页约数"
+        },
+        "likes": {
+          "value": 77504,
+          "display_raw": "77504",
+          "source": "https://www.youtube.com/watch?v=cSohjlYQI2A",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "saves": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "retention": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        }
+      },
+      "performance": "有数据，未分级；当前可比样本不足",
+      "ip_fit": "仅学习观察，用自录背景声呈现听见和听进去的差异",
+      "evidence_limit": "演讲内的比例与统计不可独立引用",
+      "reading_coverage": "full",
+      "prior_discovery": false
+    },
+    {
+      "id": "YTR-20261211-01/B05",
+      "source_id": "R1vskiVDwl4",
+      "platform": "youtube",
+      "title": "Celeste Headlee: 10 ways to have a better conversation | TED",
+      "title_zh": "如何把对话谈得更好",
+      "author": "TED",
+      "published_at": null,
+      "observed_at": "2026-12-11T01:23:32+08:00",
+      "format": "普通视频｜B",
+      "topic": "关系",
+      "source_url": "https://www.youtube.com/watch?v=R1vskiVDwl4",
+      "reading_scope": "英文同集 00:04 至 07:17 可确认正文，后段脚注可见，末段未确认",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-11/DR-20261211-01/youtube.md#y05",
+      "metrics": {
+        "views": {
+          "value": 16000000,
+          "display_raw": "~16000000",
+          "source": "https://www.youtube.com/watch?v=R1vskiVDwl4",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "网页约数"
+        },
+        "likes": {
+          "value": 414430,
+          "display_raw": "414430",
+          "source": "https://www.youtube.com/watch?v=R1vskiVDwl4",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "saves": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "retention": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        }
+      },
+      "performance": "有数据，未分级；当前可比样本不足",
+      "ip_fit": "仅学习观察，把承认不知道或一次只做一件事放在真实关系场景",
+      "evidence_limit": "技巧不是人际安全或关系效果保证",
+      "reading_coverage": "section",
+      "prior_discovery": false
+    },
+    {
+      "id": "YTR-20261211-01/B06",
+      "source_id": "JJZ8z_nTCZQ",
+      "platform": "youtube",
+      "title": "How menopause affects the brain | Lisa Mosconi",
+      "title_zh": "更年期如何影响大脑",
+      "author": "TED",
+      "published_at": null,
+      "observed_at": "2026-12-11T01:23:32+08:00",
+      "format": "普通视频｜B",
+      "topic": "围绝经",
+      "source_url": "https://www.youtube.com/watch?v=JJZ8z_nTCZQ",
+      "reading_scope": "英文同集 00:04 至 12:49 掌声，另核 09:58 脚注",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-11/DR-20261211-01/youtube.md#y06",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "likes": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "comments": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "saves": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "retention": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        }
+      },
+      "performance": "待判断；当前可比样本不足",
+      "ip_fit": "仅学习观察，讲清脑雾的真实感受与科研观察的不同层次",
+      "evidence_limit": "成像证据不能用于个人预测，治疗主张及现行指南另核",
+      "reading_coverage": "full",
+      "prior_discovery": false
+    },
+    {
+      "id": "YTR-20261211-01/B07",
+      "source_id": "sa0RUmGTCYY",
+      "platform": "youtube",
+      "title": "The secret to desire in a long-term relationship | Esther Perel | TED",
+      "title_zh": "长期关系里如何理解欲望",
+      "author": "TED",
+      "published_at": null,
+      "observed_at": "2026-12-11T01:23:32+08:00",
+      "format": "普通视频｜B",
+      "topic": "关系",
+      "source_url": "https://www.youtube.com/watch?v=sa0RUmGTCYY",
+      "reading_scope": "英文同集 00:05 至 14:08 及随后段落，末段未确认",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-11/DR-20261211-01/youtube.md#y07",
+      "metrics": {
+        "views": {
+          "value": 8700000,
+          "display_raw": "~8700000",
+          "source": "https://www.youtube.com/watch?v=sa0RUmGTCYY",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "网页约数"
+        },
+        "likes": {
+          "value": 161201,
+          "display_raw": "161201",
+          "source": "https://www.youtube.com/watch?v=sa0RUmGTCYY",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "saves": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "retention": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        }
+      },
+      "performance": "有数据，未分级；当前可比样本不足",
+      "ip_fit": "仅学习观察，用开放问题引出女性对靠近和空间的不同感受",
+      "evidence_limit": "临床观察非跨文化普遍规律，尊重同意与拒绝",
+      "reading_coverage": "section",
+      "prior_discovery": false
+    },
+    {
+      "id": "YTR-20261211-01/B08",
+      "source_id": "F2hc2FLOdhI",
+      "platform": "youtube",
+      "title": "How to practice emotional first aid | Guy Winch | TED",
+      "title_zh": "给情绪一点及时关照",
+      "author": "TED",
+      "published_at": null,
+      "observed_at": "2026-12-11T01:23:32+08:00",
+      "format": "普通视频｜B",
+      "topic": "成长",
+      "source_url": "https://www.youtube.com/watch?v=F2hc2FLOdhI",
+      "reading_scope": "同讲者同题 TED，英文 00:06 至 12:43 及后段脚注，不计后段为完整听审",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-11/DR-20261211-01/youtube.md#y08",
+      "metrics": {
+        "views": {
+          "value": 5500000,
+          "display_raw": "~5500000",
+          "source": "https://www.youtube.com/watch?v=F2hc2FLOdhI",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "网页约数"
+        },
+        "likes": {
+          "value": 201886,
+          "display_raw": "201886",
+          "source": "https://www.youtube.com/watch?v=F2hc2FLOdhI",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "saves": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "retention": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        }
+      },
+      "performance": "有数据，未分级；当前可比样本不足",
+      "ip_fit": "仅学习观察，借鉴不带羞耻的提问入口",
+      "evidence_limit": "心理健康与身体疾病数据另找原研究，不代替心理支持",
+      "reading_coverage": "section",
+      "prior_discovery": false
+    },
+    {
+      "id": "YTR-20261211-01/B09",
+      "source_id": "NDQ1Mi5I4rg",
+      "platform": "youtube",
+      "title": "The gift and power of emotional courage | Susan David",
+      "title_zh": "接纳情绪需要什么勇气",
+      "author": "TED",
+      "published_at": null,
+      "observed_at": "2026-12-11T01:23:32+08:00",
+      "format": "普通视频｜B",
+      "topic": "成长",
+      "source_url": "https://www.youtube.com/watch?v=NDQ1Mi5I4rg",
+      "reading_scope": "英文同集 00:04 至 16:31 掌声",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-11/DR-20261211-01/youtube.md#y09",
+      "metrics": {
+        "views": {
+          "value": 1900000,
+          "display_raw": "~1900000",
+          "source": "https://www.youtube.com/watch?v=NDQ1Mi5I4rg",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "网页约数"
+        },
+        "likes": {
+          "value": 39741,
+          "display_raw": "39741",
+          "source": "https://www.youtube.com/watch?v=NDQ1Mi5I4rg",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "saves": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "retention": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        }
+      },
+      "performance": "有数据，未分级；当前可比样本不足",
+      "ip_fit": "仅学习观察，用日常语言给情绪命名，然后问自己愿意怎么做",
+      "evidence_limit": "个人丧亲材料不移植，不给创伤自行治疗建议",
+      "reading_coverage": "full",
+      "prior_discovery": false
+    },
+    {
+      "id": "YTR-20261211-01/B10",
+      "source_id": "c0KYU2j0TM4",
+      "platform": "youtube",
+      "title": "The power of introverts | Susan Cain | TED",
+      "title_zh": "内向者的力量",
+      "author": "TED",
+      "published_at": null,
+      "observed_at": "2026-12-11T01:23:32+08:00",
+      "format": "普通视频｜B",
+      "topic": "成长",
+      "source_url": "https://www.youtube.com/watch?v=c0KYU2j0TM4",
+      "reading_scope": "英文同集 00:03 至 15:46，末段未确认",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-11/DR-20261211-01/youtube.md#y10",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "likes": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "comments": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "saves": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "retention": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        }
+      },
+      "performance": "待判断；当前可比样本不足",
+      "ip_fit": "仅学习观察，用自有故事解释某种倾向怎样在特定场景成为优势",
+      "evidence_limit": "不把性格定型为能力或团队角色",
+      "reading_coverage": "section",
+      "prior_discovery": false
+    },
+    {
+      "id": "YTR-20261211-01/B11",
+      "source_id": "iCvmsMzlF7o",
+      "platform": "youtube",
+      "title": "The Power of Vulnerability | Brené Brown | TED",
+      "title_zh": "脆弱与联结",
+      "author": "TED",
+      "published_at": null,
+      "observed_at": "2026-12-11T01:23:32+08:00",
+      "format": "普通视频｜B",
+      "topic": "成长",
+      "source_url": "https://www.youtube.com/watch?v=iCvmsMzlF7o",
+      "reading_scope": "英文同集 00:05 至 11:16，重点连接、羞耻与研究者反思",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-11/DR-20261211-01/youtube.md#y11",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "likes": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "comments": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "saves": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "retention": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        }
+      },
+      "performance": "待判断；当前可比样本不足",
+      "ip_fit": "仅学习观察，第一人称呈现观点如何被真实反馈改变",
+      "evidence_limit": "脆弱表达需看关系安全，访谈记叙不能代替研究证据",
+      "reading_coverage": "section",
+      "prior_discovery": false
+    },
+    {
+      "id": "YTR-20261211-01/B12",
+      "source_id": "psN1DORYYV0",
+      "platform": "youtube",
+      "title": "Listening to shame | Brené Brown | TED",
+      "title_zh": "如何谈论羞耻",
+      "author": "TED",
+      "published_at": null,
+      "observed_at": "2026-12-11T01:23:32+08:00",
+      "format": "普通视频｜B",
+      "topic": "成长",
+      "source_url": "https://www.youtube.com/watch?v=psN1DORYYV0",
+      "reading_scope": "英文同集核 00:05 至 05:44，中段另见至 15:59，结尾未锁定",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-11/DR-20261211-01/youtube.md#y12",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "likes": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "comments": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "saves": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "retention": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        }
+      },
+      "performance": "待判断；当前可比样本不足",
+      "ip_fit": "仅学习观察，只借鉴自我反思切入，内容用独立素材重写",
+      "evidence_limit": "与前一场演讲有关联，原生 ID 和论述用途各异",
+      "reading_coverage": "section",
+      "prior_discovery": false
+    },
+    {
+      "id": "YTR-20261113-01/B06",
+      "source_id": "SF9qq6vQ3Pg",
+      "platform": "youtube",
+      "title": "How couples can sustain a strong sexual connection for a lifetime | Emily Nagoski",
+      "title_zh": "如何维系长期关系里的亲密连接",
+      "author": "TED",
+      "published_at": null,
+      "observed_at": "2026-12-11T01:23:32+08:00",
+      "format": "普通视频｜B待核时长",
+      "topic": "关系",
+      "source_url": "https://www.youtube.com/watch?v=SF9qq6vQ3Pg",
+      "reading_scope": "英文同集 00:04 至 09:30 主体与文末参考注，末尾未确认；历史索引 B06 今日首次补本片正文",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-11/DR-20261211-01/youtube.md#y13",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "likes": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "comments": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "saves": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "retention": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        }
+      },
+      "performance": "待判断；当前可比样本不足",
+      "ip_fit": "仅学习观察，科普先从想不想、舒不舒服和能否说出来入手",
+      "evidence_limit": "不能把亲密当义务，不按频率给关系评分",
+      "reading_coverage": "section",
+      "prior_discovery": true
+    },
+    {
+      "id": "YTR-20261211-01/B14",
+      "source_id": "P2AUat93a8Q",
+      "platform": "youtube",
+      "title": "Rethinking infidelity ... a talk for anyone who has ever loved | Esther Perel | TED",
+      "title_zh": "如何重新理解背叛后的关系处境",
+      "author": "TED",
+      "published_at": null,
+      "observed_at": "2026-12-11T01:23:32+08:00",
+      "format": "普通视频｜B",
+      "topic": "关系",
+      "source_url": "https://www.youtube.com/watch?v=P2AUat93a8Q",
+      "reading_scope": "英文同集 00:04 至 21:10 掌声",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-11/DR-20261211-01/youtube.md#y14",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "likes": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "comments": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "saves": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "retention": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        }
+      },
+      "performance": "待判断；当前可比样本不足",
+      "ip_fit": "仅学习观察，研究叙事如何同时承认两方感受和后续选择",
+      "evidence_limit": "纯观察，勿游说修复或复用当事者个案",
+      "reading_coverage": "full",
+      "prior_discovery": false
+    },
+    {
+      "id": "YTR-20261211-01/B15",
+      "source_id": "D9Ihs241zeg",
+      "platform": "youtube",
+      "title": "Chimamanda Ngozi Adichie: The Danger of a Single Story | TED",
+      "title_zh": "单一叙事的危险",
+      "author": "TED",
+      "published_at": null,
+      "observed_at": "2026-12-11T01:23:32+08:00",
+      "format": "普通视频｜B",
+      "topic": "成长",
+      "source_url": "https://www.youtube.com/watch?v=D9Ihs241zeg",
+      "reading_scope": "英文同集 00:03 至 11:19，后段未确认",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-11/DR-20261211-01/youtube.md#y15",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "likes": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "comments": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "saves": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "retention": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        }
+      },
+      "performance": "待判断；当前可比样本不足",
+      "ip_fit": "仅学习观察，用本人的真实经历检视关于中年女性的单一标签",
+      "evidence_limit": "限叙事方法，保留文化及权力语境",
+      "reading_coverage": "section",
+      "prior_discovery": false
+    },
+    {
+      "id": "YTR-20261211-01/B16",
+      "source_id": "RcGyVTAoXEU",
+      "platform": "youtube",
+      "title": "How to Make Stress Your Friend | Kelly McGonigal | TED",
+      "title_zh": "重新看待压力反应",
+      "author": "TED",
+      "published_at": null,
+      "observed_at": "2026-12-11T01:23:32+08:00",
+      "format": "普通视频｜B",
+      "topic": "成长",
+      "source_url": "https://www.youtube.com/watch?v=RcGyVTAoXEU",
+      "reading_scope": "英文同集 00:04 至 11:19 主体并见脚注，末段未确认",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-11/DR-20261211-01/youtube.md#y16",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "likes": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "comments": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "saves": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "retention": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        }
+      },
+      "performance": "待判断；当前可比样本不足",
+      "ip_fit": "仅学习观察，保留从新理解回到可做一步的结构",
+      "evidence_limit": "观察关联不可改写为压力观决定死亡或个体健康",
+      "reading_coverage": "section",
+      "prior_discovery": false
+    },
+    {
+      "id": "YTR-20261211-01/B17",
+      "source_id": "ysRvYxznrq4",
+      "platform": "youtube",
+      "title": "Why can't we talk about periods? | Jen Gunter",
+      "title_zh": "为什么月经仍让人难以开口",
+      "author": "TED",
+      "published_at": null,
+      "observed_at": "2026-12-11T01:23:32+08:00",
+      "format": "普通视频｜B",
+      "topic": "生殖",
+      "source_url": "https://www.youtube.com/watch?v=ysRvYxznrq4",
+      "reading_scope": "英文同集 00:04 至 11:26 致谢与脚注",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-11/DR-20261211-01/youtube.md#y17",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "likes": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "comments": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "saves": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "retention": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        }
+      },
+      "performance": "待判断；当前可比样本不足",
+      "ip_fit": "仅学习观察，用正当名称和具体求助场景解释身体变化",
+      "evidence_limit": "经痛与异常出血医学材料和适用人群另核",
+      "reading_coverage": "full",
+      "prior_discovery": false
+    },
+    {
+      "id": "YTR-20261211-01/B18",
+      "source_id": "UQzvNIIMayo",
+      "platform": "youtube",
+      "title": "How to tame your wandering mind | Amishi Jha",
+      "title_zh": "如何理解走神与注意力",
+      "author": "TED",
+      "published_at": null,
+      "observed_at": "2026-12-11T01:23:32+08:00",
+      "format": "普通视频｜B",
+      "topic": "成长",
+      "source_url": "https://www.youtube.com/watch?v=UQzvNIIMayo",
+      "reading_scope": "英文同集 00:05 至 17:54 掌声",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-11/DR-20261211-01/youtube.md#y18",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "likes": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "comments": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "saves": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "retention": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        }
+      },
+      "performance": "待判断；当前可比样本不足",
+      "ip_fit": "仅学习观察，把体验后的观察与实验结果分别说明",
+      "evidence_limit": "实验人群和干预时长不任意外推",
+      "reading_coverage": "full",
+      "prior_discovery": false
+    },
+    {
+      "id": "YTR-20261211-01/B19",
+      "source_id": "fC9da6eqaqg",
+      "platform": "youtube",
+      "title": "Teach girls bravery, not perfection | Reshma Saujani",
+      "title_zh": "练习勇敢，放下完美要求",
+      "author": "TED",
+      "published_at": null,
+      "observed_at": "2026-12-11T01:23:32+08:00",
+      "format": "普通视频｜B",
+      "topic": "成长",
+      "source_url": "https://www.youtube.com/watch?v=fC9da6eqaqg",
+      "reading_scope": "英文同集 00:04 至 12:25 掌声并见脚注",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-11/DR-20261211-01/youtube.md#y19",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "likes": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "comments": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "saves": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "retention": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        }
+      },
+      "performance": "待判断；当前可比样本不足",
+      "ip_fit": "仅学习观察，用于女性领导力时，可取自己的可公开尝试重新讲述",
+      "evidence_limit": "不拿特定教育研究概括所有女性",
+      "reading_coverage": "full",
+      "prior_discovery": false
+    },
+    {
+      "id": "YTR-20261211-01/B20",
+      "source_id": "fLJsdqxnZb0",
+      "platform": "youtube",
+      "title": "The happy secret to better work | Shawn Achor",
+      "title_zh": "工作与幸福感可以如何理解",
+      "author": "TED",
+      "published_at": null,
+      "observed_at": "2026-12-11T01:23:32+08:00",
+      "format": "普通视频｜B",
+      "topic": "成长",
+      "source_url": "https://www.youtube.com/watch?v=fLJsdqxnZb0",
+      "reading_scope": "英文同集 00:03 至 12:03 掌声",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-11/DR-20261211-01/youtube.md#y20",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "likes": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "comments": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "saves": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "retention": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        }
+      },
+      "performance": "待判断；当前可比样本不足",
+      "ip_fit": "仅学习观察，只学幽默转到真实反思的表达",
+      "evidence_limit": "不传播未经原始核对的生产率数字或积极心态万能论",
+      "reading_coverage": "full",
+      "prior_discovery": false
+    }
+  ]
+}

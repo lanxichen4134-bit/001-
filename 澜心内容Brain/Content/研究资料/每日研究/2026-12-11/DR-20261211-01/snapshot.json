@@ -1,0 +1,1338 @@
+{
+  "run_id": "DR-20261211-01",
+  "recorded_at": "2026-12-11T01:23:32+08:00",
+  "time_basis": "精确为台账登记时间；浏览操作在回执两平台时间窗内，没有推填单条精确秒数",
+  "platforms": {
+    "xiaohongshu": {
+      "discovered": 145,
+      "discovered_unique": 143,
+      "collected": 104,
+      "deduplicated": 103,
+      "full_read": 20,
+      "effective": 20,
+      "graded": 0,
+      "gap": 0
+    },
+    "youtube": {
+      "discovered": 45,
+      "discovered_unique": 43,
+      "collected": 23,
+      "deduplicated": 23,
+      "full_read": 11,
+      "effective": 20,
+      "graded": 0,
+      "gap": 0
+    }
+  },
+  "observations": [
+    {
+      "id": "XHS-20261211-01/CID01",
+      "source_id": "6b1a64a7000000000f0331bf",
+      "metrics": {
+        "likes": {
+          "value": 1,
+          "display_raw": "1",
+          "source": "https://www.xiaohongshu.com/explore/6b1a64a7000000000f0331bf",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "saves": {
+          "value": 2,
+          "display_raw": "2",
+          "source": "https://www.xiaohongshu.com/explore/6b1a64a7000000000f0331bf",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "views": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        }
+      }
+    },
+    {
+      "id": "XHS-20261211-01/CID02",
+      "source_id": "6b1a154c0000000029012e27",
+      "metrics": {
+        "likes": {
+          "value": 4,
+          "display_raw": "4",
+          "source": "https://www.xiaohongshu.com/explore/6b1a154c0000000029012e27",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "saves": {
+          "value": 3,
+          "display_raw": "3",
+          "source": "https://www.xiaohongshu.com/explore/6b1a154c0000000029012e27",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "views": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        }
+      }
+    },
+    {
+      "id": "XHS-20261211-01/CID03",
+      "source_id": "6b19fa5b0000000013008cdb",
+      "metrics": {
+        "likes": {
+          "value": 7,
+          "display_raw": "7",
+          "source": "https://www.xiaohongshu.com/explore/6b19fa5b0000000013008cdb",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "saves": {
+          "value": 4,
+          "display_raw": "4",
+          "source": "https://www.xiaohongshu.com/explore/6b19fa5b0000000013008cdb",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "views": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        }
+      }
+    },
+    {
+      "id": "XHS-20261211-01/CID04",
+      "source_id": "6b137947000000000602554c",
+      "metrics": {
+        "likes": {
+          "value": 3,
+          "display_raw": "3",
+          "source": "https://www.xiaohongshu.com/explore/6b137947000000000602554c",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "saves": {
+          "value": 2,
+          "display_raw": "2",
+          "source": "https://www.xiaohongshu.com/explore/6b137947000000000602554c",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "views": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        }
+      }
+    },
+    {
+      "id": "XHS-20261211-01/CID05",
+      "source_id": "6b1075c7000000000201e400",
+      "metrics": {
+        "likes": {
+          "value": 6,
+          "display_raw": "6",
+          "source": "https://www.xiaohongshu.com/explore/6b1075c7000000000201e400",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "saves": {
+          "value": 3,
+          "display_raw": "3",
+          "source": "https://www.xiaohongshu.com/explore/6b1075c7000000000201e400",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "views": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        }
+      }
+    },
+    {
+      "id": "XHS-20261211-01/CID06",
+      "source_id": "6b14b2d60000000028012df8",
+      "metrics": {
+        "likes": {
+          "value": 6,
+          "display_raw": "6",
+          "source": "https://www.xiaohongshu.com/explore/6b14b2d60000000028012df8",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "saves": {
+          "value": 4,
+          "display_raw": "4",
+          "source": "https://www.xiaohongshu.com/explore/6b14b2d60000000028012df8",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "views": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        }
+      }
+    },
+    {
+      "id": "XHS-20261211-01/CID07",
+      "source_id": "6a194dc3000000003701e536",
+      "metrics": {
+        "likes": {
+          "value": 19,
+          "display_raw": "19",
+          "source": "https://www.xiaohongshu.com/explore/6a194dc3000000003701e536",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "saves": {
+          "value": 18,
+          "display_raw": "18",
+          "source": "https://www.xiaohongshu.com/explore/6a194dc3000000003701e536",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "views": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        }
+      }
+    },
+    {
+      "id": "XHS-20261211-01/CID08",
+      "source_id": "6b03d69d0000000023011dfc",
+      "metrics": {
+        "likes": {
+          "value": 13,
+          "display_raw": "13",
+          "source": "https://www.xiaohongshu.com/explore/6b03d69d0000000023011dfc",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "saves": {
+          "value": 16,
+          "display_raw": "16",
+          "source": "https://www.xiaohongshu.com/explore/6b03d69d0000000023011dfc",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "views": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        }
+      }
+    },
+    {
+      "id": "XHS-20261211-01/CID09",
+      "source_id": "697c494d000000000a031aa4",
+      "metrics": {
+        "likes": {
+          "value": 15,
+          "display_raw": "15",
+          "source": "https://www.xiaohongshu.com/explore/697c494d000000000a031aa4",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "saves": {
+          "value": 3,
+          "display_raw": "3",
+          "source": "https://www.xiaohongshu.com/explore/697c494d000000000a031aa4",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "comments": {
+          "value": 3,
+          "display_raw": "3",
+          "source": "https://www.xiaohongshu.com/explore/697c494d000000000a031aa4",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "views": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        }
+      }
+    },
+    {
+      "id": "XHS-20261211-01/CID10",
+      "source_id": "68b6bd01000000001d01477d",
+      "metrics": {
+        "likes": {
+          "value": 511,
+          "display_raw": "511",
+          "source": "https://www.xiaohongshu.com/explore/68b6bd01000000001d01477d",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "saves": {
+          "value": 276,
+          "display_raw": "276",
+          "source": "https://www.xiaohongshu.com/explore/68b6bd01000000001d01477d",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "comments": {
+          "value": 47,
+          "display_raw": "47",
+          "source": "https://www.xiaohongshu.com/explore/68b6bd01000000001d01477d",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "views": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        }
+      }
+    },
+    {
+      "id": "XHS-20261211-01/CID11",
+      "source_id": "6b17ef5a000000001b02a8de",
+      "metrics": {
+        "likes": {
+          "value": 1304,
+          "display_raw": "1304",
+          "source": "https://www.xiaohongshu.com/explore/6b17ef5a000000001b02a8de",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "saves": {
+          "value": 807,
+          "display_raw": "807",
+          "source": "https://www.xiaohongshu.com/explore/6b17ef5a000000001b02a8de",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "comments": {
+          "value": 173,
+          "display_raw": "173",
+          "source": "https://www.xiaohongshu.com/explore/6b17ef5a000000001b02a8de",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "views": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        }
+      }
+    },
+    {
+      "id": "XHS-20261211-01/CID12",
+      "source_id": "6aaf53f4000000000d025b8a",
+      "metrics": {
+        "likes": {
+          "value": 62,
+          "display_raw": "62",
+          "source": "https://www.xiaohongshu.com/explore/6aaf53f4000000000d025b8a",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "saves": {
+          "value": 53,
+          "display_raw": "53",
+          "source": "https://www.xiaohongshu.com/explore/6aaf53f4000000000d025b8a",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "comments": {
+          "value": 2,
+          "display_raw": "2",
+          "source": "https://www.xiaohongshu.com/explore/6aaf53f4000000000d025b8a",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "views": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        }
+      }
+    },
+    {
+      "id": "XHS-20261211-01/CID13",
+      "source_id": "6a8c56ef000000002202d1b3",
+      "metrics": {
+        "likes": {
+          "value": 62,
+          "display_raw": "62",
+          "source": "https://www.xiaohongshu.com/explore/6a8c56ef000000002202d1b3",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "saves": {
+          "value": 104,
+          "display_raw": "104",
+          "source": "https://www.xiaohongshu.com/explore/6a8c56ef000000002202d1b3",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "comments": {
+          "value": 7,
+          "display_raw": "7",
+          "source": "https://www.xiaohongshu.com/explore/6a8c56ef000000002202d1b3",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "views": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        }
+      }
+    },
+    {
+      "id": "XHS-20261211-01/CID14",
+      "source_id": "6aabb9060000000011033612",
+      "metrics": {
+        "likes": {
+          "value": 11,
+          "display_raw": "11",
+          "source": "https://www.xiaohongshu.com/explore/6aabb9060000000011033612",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "saves": {
+          "value": 5,
+          "display_raw": "5",
+          "source": "https://www.xiaohongshu.com/explore/6aabb9060000000011033612",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "views": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        }
+      }
+    },
+    {
+      "id": "XHS-20261211-01/CID15",
+      "source_id": "6ad0502d0000000018012493",
+      "metrics": {
+        "likes": {
+          "value": 197,
+          "display_raw": "197",
+          "source": "https://www.xiaohongshu.com/explore/6ad0502d0000000018012493",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "saves": {
+          "value": 194,
+          "display_raw": "194",
+          "source": "https://www.xiaohongshu.com/explore/6ad0502d0000000018012493",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "comments": {
+          "value": 13,
+          "display_raw": "13",
+          "source": "https://www.xiaohongshu.com/explore/6ad0502d0000000018012493",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "views": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        }
+      }
+    },
+    {
+      "id": "XHS-20261211-01/CID16",
+      "source_id": "6af52d56000000002b03bed2",
+      "metrics": {
+        "likes": {
+          "value": 44,
+          "display_raw": "44",
+          "source": "https://www.xiaohongshu.com/explore/6af52d56000000002b03bed2",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "saves": {
+          "value": 36,
+          "display_raw": "36",
+          "source": "https://www.xiaohongshu.com/explore/6af52d56000000002b03bed2",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "views": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        }
+      }
+    },
+    {
+      "id": "XHS-20261211-01/CID17",
+      "source_id": "6ae9456400000000070035e9",
+      "metrics": {
+        "likes": {
+          "value": 50,
+          "display_raw": "50",
+          "source": "https://www.xiaohongshu.com/explore/6ae9456400000000070035e9",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "saves": {
+          "value": 37,
+          "display_raw": "37",
+          "source": "https://www.xiaohongshu.com/explore/6ae9456400000000070035e9",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "comments": {
+          "value": 1,
+          "display_raw": "1",
+          "source": "https://www.xiaohongshu.com/explore/6ae9456400000000070035e9",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "views": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        }
+      }
+    },
+    {
+      "id": "XHS-20261211-01/CID18",
+      "source_id": "6abb712c000000001303dbda",
+      "metrics": {
+        "likes": {
+          "value": 12,
+          "display_raw": "12",
+          "source": "https://www.xiaohongshu.com/explore/6abb712c000000001303dbda",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "saves": {
+          "value": 10,
+          "display_raw": "10",
+          "source": "https://www.xiaohongshu.com/explore/6abb712c000000001303dbda",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "comments": {
+          "value": 1,
+          "display_raw": "1",
+          "source": "https://www.xiaohongshu.com/explore/6abb712c000000001303dbda",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "views": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        }
+      }
+    },
+    {
+      "id": "XHS-20261211-01/CID19",
+      "source_id": "6a963839000000002a02664e",
+      "metrics": {
+        "likes": {
+          "value": 31,
+          "display_raw": "31",
+          "source": "https://www.xiaohongshu.com/explore/6a963839000000002a02664e",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "saves": {
+          "value": 26,
+          "display_raw": "26",
+          "source": "https://www.xiaohongshu.com/explore/6a963839000000002a02664e",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "views": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        }
+      }
+    },
+    {
+      "id": "XHS-20261211-01/CID20",
+      "source_id": "699f89f0000000001d011456",
+      "metrics": {
+        "likes": {
+          "value": 5740,
+          "display_raw": "5740",
+          "source": "https://www.xiaohongshu.com/explore/699f89f0000000001d011456",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "saves": {
+          "value": 3107,
+          "display_raw": "3107",
+          "source": "https://www.xiaohongshu.com/explore/699f89f0000000001d011456",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "comments": {
+          "value": 195,
+          "display_raw": "195",
+          "source": "https://www.xiaohongshu.com/explore/699f89f0000000001d011456",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "views": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        }
+      }
+    },
+    {
+      "id": "YTR-20261211-01/A01",
+      "source_id": "YabF8X7fkeA",
+      "metrics": {
+        "views": {
+          "value": 248,
+          "display_raw": "248",
+          "source": "https://www.youtube.com/watch?v=YabF8X7fkeA",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "likes": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "comments": {
+          "value": 0,
+          "display_raw": "0",
+          "source": "https://www.youtube.com/watch?v=YabF8X7fkeA",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "saves": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "retention": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        }
+      }
+    },
+    {
+      "id": "YTR-20261211-01/A02",
+      "source_id": "_pXG815daDs",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "likes": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "comments": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "saves": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "retention": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        }
+      }
+    },
+    {
+      "id": "YTR-20261211-01/A03",
+      "source_id": "yllVBY8-j_A",
+      "metrics": {
+        "views": {
+          "value": 168000,
+          "display_raw": "~168000",
+          "source": "https://www.youtube.com/watch?v=yllVBY8-j_A",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "网页约数"
+        },
+        "likes": {
+          "value": 1450,
+          "display_raw": "1450",
+          "source": "https://www.youtube.com/watch?v=yllVBY8-j_A",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "saves": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "retention": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        }
+      }
+    },
+    {
+      "id": "YTR-20261211-01/A04",
+      "source_id": "cSohjlYQI2A",
+      "metrics": {
+        "views": {
+          "value": 5200000,
+          "display_raw": "~5200000",
+          "source": "https://www.youtube.com/watch?v=cSohjlYQI2A",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "网页约数"
+        },
+        "likes": {
+          "value": 77504,
+          "display_raw": "77504",
+          "source": "https://www.youtube.com/watch?v=cSohjlYQI2A",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "saves": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "retention": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        }
+      }
+    },
+    {
+      "id": "YTR-20261211-01/B05",
+      "source_id": "R1vskiVDwl4",
+      "metrics": {
+        "views": {
+          "value": 16000000,
+          "display_raw": "~16000000",
+          "source": "https://www.youtube.com/watch?v=R1vskiVDwl4",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "网页约数"
+        },
+        "likes": {
+          "value": 414430,
+          "display_raw": "414430",
+          "source": "https://www.youtube.com/watch?v=R1vskiVDwl4",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "saves": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "retention": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        }
+      }
+    },
+    {
+      "id": "YTR-20261211-01/B06",
+      "source_id": "JJZ8z_nTCZQ",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "likes": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "comments": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "saves": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "retention": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        }
+      }
+    },
+    {
+      "id": "YTR-20261211-01/B07",
+      "source_id": "sa0RUmGTCYY",
+      "metrics": {
+        "views": {
+          "value": 8700000,
+          "display_raw": "~8700000",
+          "source": "https://www.youtube.com/watch?v=sa0RUmGTCYY",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "网页约数"
+        },
+        "likes": {
+          "value": 161201,
+          "display_raw": "161201",
+          "source": "https://www.youtube.com/watch?v=sa0RUmGTCYY",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "saves": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "retention": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        }
+      }
+    },
+    {
+      "id": "YTR-20261211-01/B08",
+      "source_id": "F2hc2FLOdhI",
+      "metrics": {
+        "views": {
+          "value": 5500000,
+          "display_raw": "~5500000",
+          "source": "https://www.youtube.com/watch?v=F2hc2FLOdhI",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "网页约数"
+        },
+        "likes": {
+          "value": 201886,
+          "display_raw": "201886",
+          "source": "https://www.youtube.com/watch?v=F2hc2FLOdhI",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "saves": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "retention": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        }
+      }
+    },
+    {
+      "id": "YTR-20261211-01/B09",
+      "source_id": "NDQ1Mi5I4rg",
+      "metrics": {
+        "views": {
+          "value": 1900000,
+          "display_raw": "~1900000",
+          "source": "https://www.youtube.com/watch?v=NDQ1Mi5I4rg",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "网页约数"
+        },
+        "likes": {
+          "value": 39741,
+          "display_raw": "39741",
+          "source": "https://www.youtube.com/watch?v=NDQ1Mi5I4rg",
+          "observed_at": "2026-12-11T01:23:32+08:00",
+          "precision": "页面显示整数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "saves": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "retention": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        }
+      }
+    },
+    {
+      "id": "YTR-20261211-01/B10",
+      "source_id": "c0KYU2j0TM4",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "likes": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "comments": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "saves": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "retention": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        }
+      }
+    },
+    {
+      "id": "YTR-20261211-01/B11",
+      "source_id": "iCvmsMzlF7o",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "likes": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "comments": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "saves": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "retention": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        }
+      }
+    },
+    {
+      "id": "YTR-20261211-01/B12",
+      "source_id": "psN1DORYYV0",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "likes": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "comments": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "saves": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "retention": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        }
+      }
+    },
+    {
+      "id": "YTR-20261113-01/B06",
+      "source_id": "SF9qq6vQ3Pg",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "likes": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "comments": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "saves": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "retention": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        }
+      }
+    },
+    {
+      "id": "YTR-20261211-01/B14",
+      "source_id": "P2AUat93a8Q",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "likes": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "comments": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "saves": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "retention": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        }
+      }
+    },
+    {
+      "id": "YTR-20261211-01/B15",
+      "source_id": "D9Ihs241zeg",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "likes": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "comments": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "saves": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "retention": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        }
+      }
+    },
+    {
+      "id": "YTR-20261211-01/B16",
+      "source_id": "RcGyVTAoXEU",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "likes": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "comments": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "saves": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "retention": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        }
+      }
+    },
+    {
+      "id": "YTR-20261211-01/B17",
+      "source_id": "ysRvYxznrq4",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "likes": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "comments": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "saves": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "retention": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        }
+      }
+    },
+    {
+      "id": "YTR-20261211-01/B18",
+      "source_id": "UQzvNIIMayo",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "likes": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "comments": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "saves": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "retention": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        }
+      }
+    },
+    {
+      "id": "YTR-20261211-01/B19",
+      "source_id": "fC9da6eqaqg",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "likes": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "comments": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "saves": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "retention": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        }
+      }
+    },
+    {
+      "id": "YTR-20261211-01/B20",
+      "source_id": "fLJsdqxnZb0",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "likes": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "comments": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "saves": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        },
+        "retention": {
+          "value": null,
+          "reason": "公开页无数值或当次未取得"
+        }
+      }
+    }
+  ]
+}
