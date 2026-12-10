@@ -7,7 +7,7 @@ source_branch: origin/main
 youtube_research_version: "1.1"
 source_files:
   - path: 澜心内容Brain/Docs/YOUTUBE_RESEARCH_V1.0.md
-    sha256: f62f67d998f4fe0e28c61a77c0b7bccaf2aeb4e3c51e6f992d5f610ea1051b1b
+    sha256: e854acb4fa246f6f7d8e199995234d4c5bb974d5993debad9cd4bab31373cc5d
   - path: 澜心内容Brain/Docs/YOUTUBE_RESEARCH_TEMPLATES_V1.0.md
     sha256: 5e5a712729842adbd6240fb0ca7a5c763db4bcd4f7662dc696d0ab90f7bf5877
   - path: 澜心内容Brain/Content/研究资料/YouTube国际研究/README_YouTube国际优质内容研究总览.md
@@ -87,9 +87,9 @@ YouTube 帮助理解国际表达、专业知识与课程结构；[小红书](htt
 
 要求完整阅读件时，先维护正式研究正文和单一 Content 主档。用同一批次与版本生成中文 Word，汇入拍摄理解和完整口播，目录与来源可点击。文档交付前实际渲染和检查。公开仓库保存可复核的生成依据与必要链接；受控阅读件按任务授权保存，实际上传、登录与跨端读回以各自回执为准。实例见[完整研究与执行报告 1.1](https://github.com/lanxichen4134-bit/001-/blob/main/%E6%BE%9C%E5%BF%83%E5%86%85%E5%AE%B9Brain/Content/%E7%A0%94%E7%A9%B6%E8%B5%84%E6%96%99/YouTube%E5%9B%BD%E9%99%85%E7%A0%94%E7%A9%B6/2026-11-13_%E5%AE%8C%E6%95%B4%E7%A0%94%E7%A9%B6%E4%B8%8E%E6%89%A7%E8%A1%8C%E6%8A%A5%E5%91%8A1.1.md)。
 
-## 日常对标入口｜2026-12-10
+## 日常对标入口｜2026-12-11
 
-[Work 日常任务](https://github.com/lanxichen4134-bit/001-/blob/main/%E6%BE%9C%E5%BF%83%E5%86%85%E5%AE%B9Brain/Prompts/11_Work%E6%AF%8F%E6%97%A5%E7%A0%94%E7%A9%B6.md)承接本期 YouTube 研究，按[后台标准](https://github.com/lanxichen4134-bit/001-/blob/main/%E6%BE%9C%E5%BF%83%E5%86%85%E5%AE%B9Brain/Docs/DAILY_RESEARCH_V1.0.md)计划每日 20 条有效作品。专项 A/B、原建议权重、短视频/Shorts/长课可比条件及来源与权限继续执行。日清单独立展示平台表现和 IP 匹配，只有本人给了第二轮目标才再筛选。日常归档由 Work 直接提交并远端读回。按需研究仍按当次任务授权与专项规则执行。
+[Work 日常任务](https://github.com/lanxichen4134-bit/001-/blob/main/%E6%BE%9C%E5%BF%83%E5%86%85%E5%AE%B9Brain/Prompts/11_Work%E6%AF%8F%E6%97%A5%E7%A0%94%E7%A9%B6.md)承接本期 YouTube 研究，按[后台标准](https://github.com/lanxichen4134-bit/001-/blob/main/%E6%BE%9C%E5%BF%83%E5%86%85%E5%AE%B9Brain/Docs/DAILY_RESEARCH_V1.0.md)计划每日 20 条有效作品，以单一 Work 分批汇总。前文 8–12 条深读参考适用于专项首轮；日常工作量按有效率、实际访问与验收要求安排。专项 A/B、原建议权重、短视频/Shorts/长课可比条件及来源与权限继续执行。日清单独立展示平台表现和 IP 匹配，只有本人给了第二轮目标才再筛选。日常归档由 Work 直接提交并远端读回。按需研究仍按当次任务授权与专项规则执行。
 
 # YouTube 中文报告与拍摄理解模板 1.0
 

@@ -5,11 +5,19 @@ repository: https://github.com/lanxichen4134-bit/001-.git
 branch: main
 remote: origin
 visibility: public
-stage: "云端 Work 已实跑并直提，待小红书登录及普通 Chat 日报"
-last_updated: "2026-12-10"
-last_execution: "独立复核 Work 手动试跑，修正日索引校验并重建 06，关键部署验收待补"
+stage: "Project 日报入口已验，待云端小红书登录复验与两平台增量实跑"
+last_updated: "2026-12-11"
+last_execution: "上线复验已核对 11 号阅读包、日报入口和历史样本；修正日研与专项的批次边界"
 last_remote_verification: "读回实际 Work 提交 c2f445724bf1d82bc3d10552d0343421178785d6 的六个变化文件；部署记录以随后的远端提交核验为准。"
 ---
+
+# 2026-12-11｜日研上线阶段验收
+
+001 Project 已上传 11 号阅读包。从 Project 预览、下载后实测 SHA256 为 `ac6a706fcc58a18042ebab016ddbe2f953ef2730ffda33d1c2741c4b7045c11b`，与 GitHub 版本一致。普通日报 Chat 已独立读取 11 号资料和 DR-20261210-01 的两平台报告，呈现小红书 0 条及 YouTube 2 条真实候选，标记为历史试跑。
+
+[每日后台规范](DAILY_RESEARCH_V1.0.md)及 [Work 11](../Prompts/11_Work每日研究.md)已明确单一 Work 下的批量发现、分批核读、去重和报告。专项仍沿用原采样口径，日报继续独立评价表现、IP 及当期目标。
+
+云端 Work 已再次到达小红书登录门槛，并打开本人接管入口。待实测搜索、笔记、重启后的登录复用及新的两平台产量。06、10 已随正式源生成，线上版本另核。定时任务待关键能力通过，三轮共创和本人确认稿归档待实际交互验收。
 
 # 2026-12-10｜部署与自动化验收
 
