@@ -5,11 +5,17 @@ repository: https://github.com/lanxichen4134-bit/001-.git
 branch: main
 remote: origin
 visibility: public
-stage: "Project 日报入口已验，待云端小红书登录复验与两平台增量实跑"
+stage: "两平台各20条手动链路已验，两个定时任务已启用，待首次实际触发"
 last_updated: "2026-12-11"
-last_execution: "上线复验已核对 11 号阅读包、日报入口和历史样本；修正日研与专项的批次边界"
-last_remote_verification: "读回实际 Work 提交 c2f445724bf1d82bc3d10552d0343421178785d6 的六个变化文件；部署记录以随后的远端提交核验为准。"
+last_execution: "云端小红书登录复用、Work 双平台归档、独立日报读回和两项调度已核验"
+last_remote_verification: "按 Work 归档提交 9b1126c4aed8c46bef8c019fd70bfa1cec21aa3a 读回当日索引、清单、两份报告及回执。"
 ---
+
+# 2026-12-11｜两平台日研与独立日报启用
+
+新版 Work 在已获准云端浏览器新标签复用了小红书登录，首次手动日研两平台各20条有效候选、40个独立候选编号，并通过授权的 GitHub 连接直接归档。独立普通 Chat 已读回同一固定版本并生成一级简表和详情入口。完整研究状态为部分完成，YouTube 九条仅核到实质章节，两平台传播分级均缺可比基线。
+
+北京时间每天 03:00 的 Work 后台研究和 08:00 的 Chat 选题日报均已实际保存并启用，绑定各自经验证的现有会话。首次触发仍待实际发生。Project 的 00、08、10、11 四份资料已从项目回读并核对 SHA256；06 随本次状态生成。真实选题、确认稿与归档以本人后续操作为准。见[上线与阻塞修复验收报告](DAILY_RESEARCH_DEPLOYMENT_2026-12-11.md)。
 
 # 2026-12-11｜新版 Work 手动日研验收
 
