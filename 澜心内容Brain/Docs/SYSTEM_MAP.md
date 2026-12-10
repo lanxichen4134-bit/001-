@@ -54,7 +54,7 @@ flowchart TD
 
 ## 每日对标和共创入口
 
-[每日后台规范](DAILY_RESEARCH_V1.0.md)承接小红书和 YouTube，当期目标为每日两端各 20 条有效候选。一个 Work 生产并直接提交和读回，Chat 按[独立日报规范](DAILY_CHAT_WORKFLOW_V1.0.md)给简表、详情和实际报告，第一轮分析、第二轮本人选题、第三轮选稿。Codex 负责按需维护。历史候选和本周待拍各自查询，对标学习及本人复盘仍用已有内容系统。配置和研究的实际状态见[验收](DAILY_RESEARCH_ACCEPTANCE_2026-12-10.md)。
+[每日后台规范](DAILY_RESEARCH_V1.0.md)承接小红书和 YouTube，当期目标为每日两端各 20 条有效候选。一个 Work 生产并直接提交和读回，Chat 按[独立日报规范](DAILY_CHAT_WORKFLOW_V1.0.md)给简表、详情和实际报告，第一轮分析、第二轮本人选题、第三轮选稿。Codex 负责按需维护。历史候选和本周待拍各自查询，对标学习及本人复盘仍用已有内容系统。规则验收见[初次验收](DAILY_RESEARCH_ACCEPTANCE_2026-12-10.md)。Work 实跑、实际日报入口和自动化状态见[部署回执](DAILY_RESEARCH_DEPLOYMENT_2026-12-10.md)。
 
 ## 外部资产
 

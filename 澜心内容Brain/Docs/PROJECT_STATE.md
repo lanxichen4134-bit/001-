@@ -5,11 +5,15 @@ repository: https://github.com/lanxichen4134-bit/001-.git
 branch: main
 remote: origin
 visibility: public
-stage: "每日内容研究增量升级，待同次 Work 与 Chat 业务验收"
+stage: "云端 Work 已实跑并直提，待小红书登录及普通 Chat 日报"
 last_updated: "2026-12-10"
-last_execution: "两平台日研、三种独立判断、三轮共创、日清单和 Project 11 阅读副本"
-last_remote_verification: "开工核对公开 001/main 与私库需求专题固定版本。本轮提交以执行后的远端读回为准。"
+last_execution: "独立复核 Work 手动试跑，修正日索引校验并重建 06，关键部署验收待补"
+last_remote_verification: "读回实际 Work 提交 c2f445724bf1d82bc3d10552d0343421178785d6 的六个变化文件；部署记录以随后的远端提交核验为准。"
 ---
+
+# 2026-12-10｜部署与自动化验收
+
+云端 Work 的 [DR-20261210-01 真跑归档](../Content/研究资料/每日研究/2026-12-10/index.json)为 partial，YouTube 采集 9、有效 2，小红书登录阻断、有效 0。Work 直接提交并回读，Codex 独立核对提交、清单和两个报告，修复合法日报文件误判与 06 副本过期。普通 Chat 入口和 Project 11 在线上传待验；需要真实选稿、周取回及小红书采集后再启用长期任务。见[部署与自动化验收](DAILY_RESEARCH_DEPLOYMENT_2026-12-10.md)。
 
 # 2026-12-10｜每日内容研究后台增量
 

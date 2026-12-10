@@ -13,6 +13,8 @@ import sys
 from pathlib import Path
 from urllib.parse import quote, unquote, urlsplit
 
+from daily_research_check import ARCHIVE_ROOT, archive_files
+
 ROOT = Path(__file__).resolve().parents[2]
 BRAIN = ROOT / '澜心内容Brain'
 # Reviewed official baseline for the 2026-11-13 feedback and report upgrade.
@@ -227,16 +229,28 @@ def check():
         for path in files:
             rel = path.relative_to(ROOT).as_posix()
             expect(path.read_bytes() == git('show', f'{COMPACT_BASELINE}:{rel}'), f'legacy fact snapshot changed: {rel}')
+    # Open only the files registered by valid daily manifests; keep protecting
+    # the surrounding Content tree, including unregistered files in a run.
+    allowed_daily = set()
+    for index in sorted((ROOT / ARCHIVE_ROOT).glob("*/index.json")):
+        try:
+            allowed_daily.update(archive_files(index, ROOT))
+        except (OSError, ValueError, TypeError, KeyError) as error:
+            expect(False, f"invalid daily archive: {index.relative_to(ROOT)}: {error}")
     changed = changed_files()
     for name in changed:
         path = ROOT / name
-        expect(not protected(name) or name in APPROVED_PROTECTED_CHANGES, f'unexpected write in protected asset scope: {name}')
+        expect(not protected(name) or name in APPROVED_PROTECTED_CHANGES or name in allowed_daily,
+               f'unexpected write in protected asset scope: {name}')
         expect(path.exists(), f'unexpected deletion: {name}')
-        if not path.exists() or path.suffix != '.md':
+        if not path.exists():
             continue
-        text = path.read_text()
-        expect(not missing_links(path, text), f'broken local links: {name}: {missing_links(path, text)}')
-        expect(not private_markers(text), f'possible private material: {name}')
+        if path.suffix == '.md':
+            text = path.read_text()
+            expect(not missing_links(path, text), f'broken local links: {name}: {missing_links(path, text)}')
+            expect(not private_markers(text), f'possible private material: {name}')
+        elif name in allowed_daily and path.suffix == '.json':
+            expect(not private_markers(path.read_text()), f'possible private material: {name}')
     for folder in ('Content', 'Reviews', 'Inbox'):
         for path in (BRAIN / folder).rglob('*.md'):
             if path.name.startswith(('README', '_TEMPLATE')):

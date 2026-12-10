@@ -66,7 +66,7 @@ public_safety: public_safe
 
 - 公共安全路径为 **澜心内容Brain/Content/研究资料/每日研究/YYYY-MM-DD/index.json**。当日索引包含 date、latest_run，以及可选 latest_usable_run。指针为当天相对目录 DR-YYYYMMDD-NN/manifest.json。每天从实际运行后才生成记录。同一次有效提交更新本次成果和索引，旧运行和历史观察保留。
 - 运行清单使用 schema_version（1）、date（上海自然日）、run_id、status、observed_at（带时区）、rule_ref（所用规则 SHA）、environment、limits、receipt（仓库相对路径）、platforms（xiaohongshu 和 youtube）和 candidates（实际有效候选数组）。平台各含 status、collected、effective、report、reason。未运行的采集数用空值，零有效需结合状态与原因。报告或详情未生成不可给伪链接。
-- 候选行使用 id、source_id、platform、title、title_zh（适用时）、author、published_at（缺失注明）、observed_at、format、topic、source_url、reading_scope、detail、metrics、performance、ip_fit、evidence_limit。详情采用同仓真实文件相对路径及可选章节锚点。metrics 按指标对象保存。每项有 value、source、observed_at 或缺失的 reason，可另提供精度和衍生字段。performance 及 ip_fit 记录简短依据，详见条目。可使用[清单检查器](daily_research_check.py)核数量、状态和本地入口，源和远端仍须实际读回。
+- 候选行使用 id、source_id、platform、title、title_zh（适用时）、author、published_at（缺失注明）、observed_at、format、topic、source_url、reading_scope、detail、metrics、performance、ip_fit、evidence_limit。详情采用同仓真实文件相对路径及可选章节锚点。 同一运行另有独立快照或补充证据文件时，可用清单的 artifacts 记录这些仓库相对路径，供现有框架校验。metrics 按指标对象保存。每项有 value、source、observed_at 或缺失的 reason，可另提供精度和衍生字段。performance 及 ip_fit 记录简短依据，详见条目。可使用[清单检查器](daily_research_check.py)核数量、状态和本地入口，源和远端仍须实际读回。
 - 状态 complete 表示实际达到两端目标且产物齐备。partial 表示有可用成果而数量、数据或产物有缺口。not_completed 表示仍在做、未启动或合法受限后零有效。failed 表示执行失败无可用成果。平台逐一判定，有有效成果但有未完成平台时为 partial。两端均失败且无有效成果时，日运行标 failed。其他零有效情况标 not_completed。这些是研究执行状态。
 - Work 核父版本、权限、精确暂存及正常提交。非快进先重读，保留别的运行。GitHub 写入后按真实固定提交 SHA 读回入口、清单、报告和代表性详情，核内容与版本，回传实际 SHA 和链接。文件不可能预填自己的提交 SHA，后续回执若补写只能引用已经存在的成果提交。Chat 按固定版本读取索引、清单、报告和回执，核日期、范围、候选数和链接。时间到、只有个文件或 Work 自报成功均不能替代回读。
 

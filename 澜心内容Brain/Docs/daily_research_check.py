@@ -16,6 +16,7 @@ PLATFORMS = {
 }
 STATES = {"complete", "partial", "not_completed", "failed"}
 TARGET = 20
+ARCHIVE_ROOT = Path("澜心内容Brain/Content/研究资料/每日研究")
 CANDIDATE_TEXT = (
     "id", "source_id", "title", "author", "format", "topic", "reading_scope",
     "performance", "ip_fit", "evidence_limit",
@@ -138,6 +139,49 @@ def validate(data, root, expected_date=None):
     require(data.get("status") == overall_status(platforms, len(rows)),
             "overall status does not match the platform results")
     return counts
+
+
+def archive_files(index_path, root):
+    """Check a dated archive and return only the files registered by its manifests."""
+    day_dir = index_path.parent
+    require(not index_path.is_symlink() and not day_dir.is_symlink(),
+            "daily index and directory must belong to the archive")
+    date_text = day_dir.name
+    day = date.fromisoformat(date_text)
+    require(day.isoformat() == date_text, "invalid dated archive directory")
+    index = json.loads(index_path.read_text(encoding="utf-8"))
+    require(isinstance(index, dict) and index.get("date") == date_text,
+            "daily index date does not match its directory")
+    verified = {index_path.relative_to(root).as_posix()}
+    manifests = {}
+    for manifest_path in sorted(day_dir.glob("DR-*/manifest.json")):
+        run_dir = manifest_path.parent
+        require(not manifest_path.is_symlink() and run_dir.resolve() == run_dir,
+                "run directory and manifest must belong to the daily archive")
+        data = json.loads(manifest_path.read_text(encoding="utf-8"))
+        validate(data, root, day)
+        require(run_dir.name == data["run_id"], "run folder does not match manifest run ID")
+        manifests[manifest_path.relative_to(day_dir).as_posix()] = data["status"]
+        registered = [data["receipt"], *(p.get("report") for p in data["platforms"].values()),
+                      *(row["detail"] for row in data["candidates"])]
+        # A run may also register separate public snapshots or evidence files.
+        extras = data.get("artifacts", [])
+        require(isinstance(extras, list), "artifacts must be a list of repository paths")
+        for value in extras:
+            artifact(root, value, "registered supporting artifact")
+        verified.add(manifest_path.relative_to(root).as_posix())
+        for value in (path for path in registered + extras if path is not None):
+            file_path = (root / value.partition("#")[0]).resolve()
+            if file_path.is_relative_to(run_dir):
+                verified.add(file_path.relative_to(root).as_posix())
+
+    primary = index.get("latest_run")
+    usable = index.get("latest_usable_run")
+    require(isinstance(primary, str) and primary in manifests,
+            "latest_run must point to a checked manifest for the same day")
+    require(usable is None or (isinstance(usable, str) and manifests.get(usable) in {"partial", "complete"}),
+            "latest_usable_run must point to a checked manifest with usable results")
+    return verified
 
 
 def main():
