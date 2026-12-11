@@ -5,11 +5,15 @@ repository: https://github.com/lanxichen4134-bit/001-.git
 branch: main
 remote: origin
 visibility: public
-stage: "两平台各20条已归档，Work 云端复用与同日补证已核，独立日报待本轮取用"
-last_updated: "2026-12-11"
-last_execution: "Work 回读当日 DR-20261211-01，复用小红书登录，并补齐 YouTube B05 的发布者同集文字"
-last_remote_verification: "按 Work 归档提交 9b1126c4aed8c46bef8c019fd70bfa1cec21aa3a 读回当日索引、清单、两份报告及回执。"
+stage: "两平台日研和独立日报已启用，12 月 12 日两平台日研各 20 条已核"
+last_updated: "2026-12-12"
+last_execution: "Work 云端复用小红书登录，完成 12 月 12 日两平台候选与取证，YouTube 原生验证受限"
+last_remote_verification: "开工已读取正式 main 156d27c147b3fff086d6ebc36d4f127f0e34f804 并确认当日归档尚未建立。新日研版本以 Work 固定写入与回读回执为准。"
 ---
+
+# 2026-12-12｜Work 双平台日研
+
+[当日索引](../Content/研究资料/每日研究/2026-12-12/index.json)对应 DR-20261212-01。小红书、YouTube 各 20 条有效候选，完整文字核读分别为 20 与 5。小红书云端登录已复用。YouTube 原生播放器要求人机核验，采用正式同集文字，传播基线不足，两端均未分级。现有前台入口继续从当日索引读取。
 
 # 2026-12-11｜云端 Work 复核当日研究
 
