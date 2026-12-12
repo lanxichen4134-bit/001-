@@ -1,0 +1,1421 @@
+{
+  "date": "2026-12-13",
+  "run_id": "DR-20261213-01",
+  "recorded_at": "2026-12-13T03:15:05+08:00",
+  "time_basis": "台账登记时间，同一研究窗口的公开观察。",
+  "platforms": {
+    "xiaohongshu": {
+      "status": "complete",
+      "report": "澜心内容Brain/Content/研究资料/每日研究/2026-12-13/DR-20261213-01/xiaohongshu.md",
+      "reason": "20 条作者文字已核。可比基线缺失，原生字段部分缺值。",
+      "discovered": 109,
+      "discovered_unique": 109,
+      "access_attempts": 46,
+      "collected": 45,
+      "deduplicated": 45,
+      "full_read": 20,
+      "effective": 20,
+      "graded": 0,
+      "gap": 0,
+      "new_to_checked_archive": 20
+    },
+    "youtube": {
+      "status": "partial",
+      "report": "澜心内容Brain/Content/研究资料/每日研究/2026-12-13/DR-20261213-01/youtube.md",
+      "reason": "20 条有效，6 条完整文字。14 条只取得实质正文段，缺部分原生计数及全部可比基线。",
+      "discovered": 53,
+      "discovered_unique": 51,
+      "distinct_source_attempts": 23,
+      "collected": 22,
+      "deduplicated": 22,
+      "full_read": 6,
+      "effective": 20,
+      "graded": 0,
+      "gap": 0,
+      "new_to_checked_archive": 19,
+      "prior_id_observations": 1
+    }
+  },
+  "observations": [
+    {
+      "id": "XHS-20261213-01/CID01",
+      "platform": "xiaohongshu",
+      "source_id": "6a68751f000000000101ee59",
+      "metrics": {
+        "likes": {
+          "value": 162,
+          "display_raw": "162",
+          "source": "https://www.xiaohongshu.com/explore/6a68751f000000000101ee59",
+          "observed_at": "2026-12-13T03:15:05+08:00",
+          "precision": "原生页面显示整数；时间为台账登记时点"
+        },
+        "saves": {
+          "value": 130,
+          "display_raw": "130",
+          "source": "https://www.xiaohongshu.com/explore/6a68751f000000000101ee59",
+          "observed_at": "2026-12-13T03:15:05+08:00",
+          "precision": "原生页面显示整数；时间为台账登记时点"
+        },
+        "comments": {
+          "value": 3,
+          "display_raw": "3",
+          "source": "https://www.xiaohongshu.com/explore/6a68751f000000000101ee59",
+          "observed_at": "2026-12-13T03:15:05+08:00",
+          "precision": "原生页面显示整数；时间为台账登记时点"
+        },
+        "views": {
+          "value": null,
+          "reason": "本次详情页未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "本次详情页未取得"
+        }
+      },
+      "reading_scope": "原笔记作者文字首尾，配图细字及影音未用于结论",
+      "fully_read_text": true,
+      "previously_archived": false
+    },
+    {
+      "id": "XHS-20261213-01/CID02",
+      "platform": "xiaohongshu",
+      "source_id": "6af070fe000000001803a8b3",
+      "metrics": {
+        "likes": {
+          "value": 1126,
+          "display_raw": "1126",
+          "source": "https://www.xiaohongshu.com/explore/6af070fe000000001803a8b3",
+          "observed_at": "2026-12-13T03:15:05+08:00",
+          "precision": "原生页面显示整数；时间为台账登记时点"
+        },
+        "saves": {
+          "value": 1075,
+          "display_raw": "1075",
+          "source": "https://www.xiaohongshu.com/explore/6af070fe000000001803a8b3",
+          "observed_at": "2026-12-13T03:15:05+08:00",
+          "precision": "原生页面显示整数；时间为台账登记时点"
+        },
+        "comments": {
+          "value": 42,
+          "display_raw": "42",
+          "source": "https://www.xiaohongshu.com/explore/6af070fe000000001803a8b3",
+          "observed_at": "2026-12-13T03:15:05+08:00",
+          "precision": "原生页面显示整数；时间为台账登记时点"
+        },
+        "views": {
+          "value": null,
+          "reason": "本次详情页未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "本次详情页未取得"
+        }
+      },
+      "reading_scope": "原笔记作者文字首尾，配图细字及影音未用于结论",
+      "fully_read_text": true,
+      "previously_archived": false
+    },
+    {
+      "id": "XHS-20261213-01/CID03",
+      "platform": "xiaohongshu",
+      "source_id": "6ae32250000000001202d567",
+      "metrics": {
+        "likes": {
+          "value": 104,
+          "display_raw": "104",
+          "source": "https://www.xiaohongshu.com/explore/6ae32250000000001202d567",
+          "observed_at": "2026-12-13T03:15:05+08:00",
+          "precision": "原生页面显示整数；时间为台账登记时点"
+        },
+        "saves": {
+          "value": 116,
+          "display_raw": "116",
+          "source": "https://www.xiaohongshu.com/explore/6ae32250000000001202d567",
+          "observed_at": "2026-12-13T03:15:05+08:00",
+          "precision": "原生页面显示整数；时间为台账登记时点"
+        },
+        "comments": {
+          "value": null,
+          "reason": "公开控件无数字，无法判零"
+        },
+        "views": {
+          "value": null,
+          "reason": "本次详情页未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "本次详情页未取得"
+        }
+      },
+      "reading_scope": "原笔记作者文字首尾，配图细字及影音未用于结论",
+      "fully_read_text": true,
+      "previously_archived": false
+    },
+    {
+      "id": "XHS-20261213-01/CID04",
+      "platform": "xiaohongshu",
+      "source_id": "6a1630f2000000003502bf1b",
+      "metrics": {
+        "likes": {
+          "value": 45,
+          "display_raw": "45",
+          "source": "https://www.xiaohongshu.com/explore/6a1630f2000000003502bf1b",
+          "observed_at": "2026-12-13T03:15:05+08:00",
+          "precision": "原生页面显示整数；时间为台账登记时点"
+        },
+        "saves": {
+          "value": 65,
+          "display_raw": "65",
+          "source": "https://www.xiaohongshu.com/explore/6a1630f2000000003502bf1b",
+          "observed_at": "2026-12-13T03:15:05+08:00",
+          "precision": "原生页面显示整数；时间为台账登记时点"
+        },
+        "comments": {
+          "value": null,
+          "reason": "公开控件无数字，无法判零"
+        },
+        "views": {
+          "value": null,
+          "reason": "本次详情页未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "本次详情页未取得"
+        }
+      },
+      "reading_scope": "原笔记作者文字首尾，配图细字及影音未用于结论",
+      "fully_read_text": true,
+      "previously_archived": false
+    },
+    {
+      "id": "XHS-20261213-01/CID05",
+      "platform": "xiaohongshu",
+      "source_id": "6b1275700000000029012e49",
+      "metrics": {
+        "likes": {
+          "value": null,
+          "reason": "公开控件无数字，无法判零"
+        },
+        "saves": {
+          "value": null,
+          "reason": "公开控件无数字，无法判零"
+        },
+        "comments": {
+          "value": null,
+          "reason": "公开控件无数字，无法判零"
+        },
+        "views": {
+          "value": null,
+          "reason": "本次详情页未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "本次详情页未取得"
+        }
+      },
+      "reading_scope": "原笔记作者文字首尾，配图细字及影音未用于结论",
+      "fully_read_text": true,
+      "previously_archived": false
+    },
+    {
+      "id": "XHS-20261213-01/CID06",
+      "platform": "xiaohongshu",
+      "source_id": "6b068009000000002a01dd33",
+      "metrics": {
+        "likes": {
+          "value": 2,
+          "display_raw": "2",
+          "source": "https://www.xiaohongshu.com/explore/6b068009000000002a01dd33",
+          "observed_at": "2026-12-13T03:15:05+08:00",
+          "precision": "原生页面显示整数；时间为台账登记时点"
+        },
+        "saves": {
+          "value": 1,
+          "display_raw": "1",
+          "source": "https://www.xiaohongshu.com/explore/6b068009000000002a01dd33",
+          "observed_at": "2026-12-13T03:15:05+08:00",
+          "precision": "原生页面显示整数；时间为台账登记时点"
+        },
+        "comments": {
+          "value": null,
+          "reason": "公开控件无数字，无法判零"
+        },
+        "views": {
+          "value": null,
+          "reason": "本次详情页未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "本次详情页未取得"
+        }
+      },
+      "reading_scope": "原笔记作者文字首尾，配图细字及影音未用于结论",
+      "fully_read_text": true,
+      "previously_archived": false
+    },
+    {
+      "id": "XHS-20261213-01/CID07",
+      "platform": "xiaohongshu",
+      "source_id": "695e5291000000002203ad87",
+      "metrics": {
+        "likes": {
+          "value": 539,
+          "display_raw": "539",
+          "source": "https://www.xiaohongshu.com/explore/695e5291000000002203ad87",
+          "observed_at": "2026-12-13T03:15:05+08:00",
+          "precision": "原生页面显示整数；时间为台账登记时点"
+        },
+        "saves": {
+          "value": 808,
+          "display_raw": "808",
+          "source": "https://www.xiaohongshu.com/explore/695e5291000000002203ad87",
+          "observed_at": "2026-12-13T03:15:05+08:00",
+          "precision": "原生页面显示整数；时间为台账登记时点"
+        },
+        "comments": {
+          "value": 25,
+          "display_raw": "25",
+          "source": "https://www.xiaohongshu.com/explore/695e5291000000002203ad87",
+          "observed_at": "2026-12-13T03:15:05+08:00",
+          "precision": "原生页面显示整数；时间为台账登记时点"
+        },
+        "views": {
+          "value": null,
+          "reason": "本次详情页未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "本次详情页未取得"
+        }
+      },
+      "reading_scope": "原笔记作者文字首尾，配图细字及影音未用于结论",
+      "fully_read_text": true,
+      "previously_archived": false
+    },
+    {
+      "id": "XHS-20261213-01/CID08",
+      "platform": "xiaohongshu",
+      "source_id": "69bbf5b3000000001e00c44d",
+      "metrics": {
+        "likes": {
+          "value": 75,
+          "display_raw": "75",
+          "source": "https://www.xiaohongshu.com/explore/69bbf5b3000000001e00c44d",
+          "observed_at": "2026-12-13T03:15:05+08:00",
+          "precision": "原生页面显示整数；时间为台账登记时点"
+        },
+        "saves": {
+          "value": 53,
+          "display_raw": "53",
+          "source": "https://www.xiaohongshu.com/explore/69bbf5b3000000001e00c44d",
+          "observed_at": "2026-12-13T03:15:05+08:00",
+          "precision": "原生页面显示整数；时间为台账登记时点"
+        },
+        "comments": {
+          "value": 42,
+          "display_raw": "42",
+          "source": "https://www.xiaohongshu.com/explore/69bbf5b3000000001e00c44d",
+          "observed_at": "2026-12-13T03:15:05+08:00",
+          "precision": "原生页面显示整数；时间为台账登记时点"
+        },
+        "views": {
+          "value": null,
+          "reason": "本次详情页未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "本次详情页未取得"
+        }
+      },
+      "reading_scope": "原笔记作者文字首尾，配图细字及影音未用于结论",
+      "fully_read_text": true,
+      "previously_archived": false
+    },
+    {
+      "id": "XHS-20261213-01/CID09",
+      "platform": "xiaohongshu",
+      "source_id": "6b100281000000002900e3f2",
+      "metrics": {
+        "likes": {
+          "value": 13,
+          "display_raw": "13",
+          "source": "https://www.xiaohongshu.com/explore/6b100281000000002900e3f2",
+          "observed_at": "2026-12-13T03:15:05+08:00",
+          "precision": "原生页面显示整数；时间为台账登记时点"
+        },
+        "saves": {
+          "value": 12,
+          "display_raw": "12",
+          "source": "https://www.xiaohongshu.com/explore/6b100281000000002900e3f2",
+          "observed_at": "2026-12-13T03:15:05+08:00",
+          "precision": "原生页面显示整数；时间为台账登记时点"
+        },
+        "comments": {
+          "value": null,
+          "reason": "公开控件无数字，无法判零"
+        },
+        "views": {
+          "value": null,
+          "reason": "本次详情页未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "本次详情页未取得"
+        }
+      },
+      "reading_scope": "原笔记作者文字首尾，配图细字及影音未用于结论",
+      "fully_read_text": true,
+      "previously_archived": false
+    },
+    {
+      "id": "XHS-20261213-01/CID10",
+      "platform": "xiaohongshu",
+      "source_id": "6aae935d000000000d025a3e",
+      "metrics": {
+        "likes": {
+          "value": 416,
+          "display_raw": "416",
+          "source": "https://www.xiaohongshu.com/explore/6aae935d000000000d025a3e",
+          "observed_at": "2026-12-13T03:15:05+08:00",
+          "precision": "原生页面显示整数；时间为台账登记时点"
+        },
+        "saves": {
+          "value": 354,
+          "display_raw": "354",
+          "source": "https://www.xiaohongshu.com/explore/6aae935d000000000d025a3e",
+          "observed_at": "2026-12-13T03:15:05+08:00",
+          "precision": "原生页面显示整数；时间为台账登记时点"
+        },
+        "comments": {
+          "value": 96,
+          "display_raw": "96",
+          "source": "https://www.xiaohongshu.com/explore/6aae935d000000000d025a3e",
+          "observed_at": "2026-12-13T03:15:05+08:00",
+          "precision": "原生页面显示整数；时间为台账登记时点"
+        },
+        "views": {
+          "value": null,
+          "reason": "本次详情页未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "本次详情页未取得"
+        }
+      },
+      "reading_scope": "原笔记作者文字首尾，配图细字及影音未用于结论",
+      "fully_read_text": true,
+      "previously_archived": false
+    },
+    {
+      "id": "XHS-20261213-01/CID11",
+      "platform": "xiaohongshu",
+      "source_id": "6b093be3000000002b001d67",
+      "metrics": {
+        "likes": {
+          "value": 1400,
+          "display_raw": "1400",
+          "source": "https://www.xiaohongshu.com/explore/6b093be3000000002b001d67",
+          "observed_at": "2026-12-13T03:15:05+08:00",
+          "precision": "原生页面显示整数；时间为台账登记时点"
+        },
+        "saves": {
+          "value": 795,
+          "display_raw": "795",
+          "source": "https://www.xiaohongshu.com/explore/6b093be3000000002b001d67",
+          "observed_at": "2026-12-13T03:15:05+08:00",
+          "precision": "原生页面显示整数；时间为台账登记时点"
+        },
+        "comments": {
+          "value": 16,
+          "display_raw": "16",
+          "source": "https://www.xiaohongshu.com/explore/6b093be3000000002b001d67",
+          "observed_at": "2026-12-13T03:15:05+08:00",
+          "precision": "原生页面显示整数；时间为台账登记时点"
+        },
+        "views": {
+          "value": null,
+          "reason": "本次详情页未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "本次详情页未取得"
+        }
+      },
+      "reading_scope": "原笔记作者文字首尾，配图细字及影音未用于结论",
+      "fully_read_text": true,
+      "previously_archived": false
+    },
+    {
+      "id": "XHS-20261213-01/CID12",
+      "platform": "xiaohongshu",
+      "source_id": "6b019216000000002a02dd5a",
+      "metrics": {
+        "likes": {
+          "value": 6814,
+          "display_raw": "6814",
+          "source": "https://www.xiaohongshu.com/explore/6b019216000000002a02dd5a",
+          "observed_at": "2026-12-13T03:15:05+08:00",
+          "precision": "原生页面显示整数；时间为台账登记时点"
+        },
+        "saves": {
+          "value": 4218,
+          "display_raw": "4218",
+          "source": "https://www.xiaohongshu.com/explore/6b019216000000002a02dd5a",
+          "observed_at": "2026-12-13T03:15:05+08:00",
+          "precision": "原生页面显示整数；时间为台账登记时点"
+        },
+        "comments": {
+          "value": 729,
+          "display_raw": "729",
+          "source": "https://www.xiaohongshu.com/explore/6b019216000000002a02dd5a",
+          "observed_at": "2026-12-13T03:15:05+08:00",
+          "precision": "原生页面显示整数；时间为台账登记时点"
+        },
+        "views": {
+          "value": null,
+          "reason": "本次详情页未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "本次详情页未取得"
+        }
+      },
+      "reading_scope": "原笔记作者文字首尾，配图细字及影音未用于结论",
+      "fully_read_text": true,
+      "previously_archived": false
+    },
+    {
+      "id": "XHS-20261213-01/CID13",
+      "platform": "xiaohongshu",
+      "source_id": "6abd518a000000001a020750",
+      "metrics": {
+        "likes": {
+          "value": null,
+          "reason": "公开控件无数字，无法判零"
+        },
+        "saves": {
+          "value": null,
+          "reason": "公开控件无数字，无法判零"
+        },
+        "comments": {
+          "value": null,
+          "reason": "公开控件无数字，无法判零"
+        },
+        "views": {
+          "value": null,
+          "reason": "本次详情页未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "本次详情页未取得"
+        }
+      },
+      "reading_scope": "原笔记作者文字首尾，配图细字及影音未用于结论",
+      "fully_read_text": true,
+      "previously_archived": false
+    },
+    {
+      "id": "XHS-20261213-01/CID14",
+      "platform": "xiaohongshu",
+      "source_id": "6aa92a3f000000002900f094",
+      "metrics": {
+        "likes": {
+          "value": 78,
+          "display_raw": "78",
+          "source": "https://www.xiaohongshu.com/explore/6aa92a3f000000002900f094",
+          "observed_at": "2026-12-13T03:15:05+08:00",
+          "precision": "原生页面显示整数；时间为台账登记时点"
+        },
+        "saves": {
+          "value": 71,
+          "display_raw": "71",
+          "source": "https://www.xiaohongshu.com/explore/6aa92a3f000000002900f094",
+          "observed_at": "2026-12-13T03:15:05+08:00",
+          "precision": "原生页面显示整数；时间为台账登记时点"
+        },
+        "comments": {
+          "value": 4,
+          "display_raw": "4",
+          "source": "https://www.xiaohongshu.com/explore/6aa92a3f000000002900f094",
+          "observed_at": "2026-12-13T03:15:05+08:00",
+          "precision": "原生页面显示整数；时间为台账登记时点"
+        },
+        "views": {
+          "value": null,
+          "reason": "本次详情页未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "本次详情页未取得"
+        }
+      },
+      "reading_scope": "原笔记作者文字首尾，配图细字及影音未用于结论",
+      "fully_read_text": true,
+      "previously_archived": false
+    },
+    {
+      "id": "XHS-20261213-01/CID15",
+      "platform": "xiaohongshu",
+      "source_id": "6a195574000000000802615f",
+      "metrics": {
+        "likes": {
+          "value": 215,
+          "display_raw": "215",
+          "source": "https://www.xiaohongshu.com/explore/6a195574000000000802615f",
+          "observed_at": "2026-12-13T03:15:05+08:00",
+          "precision": "原生页面显示整数；时间为台账登记时点"
+        },
+        "saves": {
+          "value": 289,
+          "display_raw": "289",
+          "source": "https://www.xiaohongshu.com/explore/6a195574000000000802615f",
+          "observed_at": "2026-12-13T03:15:05+08:00",
+          "precision": "原生页面显示整数；时间为台账登记时点"
+        },
+        "comments": {
+          "value": null,
+          "reason": "公开控件无数字，无法判零"
+        },
+        "views": {
+          "value": null,
+          "reason": "本次详情页未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "本次详情页未取得"
+        }
+      },
+      "reading_scope": "原笔记作者文字首尾，配图细字及影音未用于结论",
+      "fully_read_text": true,
+      "previously_archived": false
+    },
+    {
+      "id": "XHS-20261213-01/CID16",
+      "platform": "xiaohongshu",
+      "source_id": "6b041c46000000001b01e3d8",
+      "metrics": {
+        "likes": {
+          "value": 2,
+          "display_raw": "2",
+          "source": "https://www.xiaohongshu.com/explore/6b041c46000000001b01e3d8",
+          "observed_at": "2026-12-13T03:15:05+08:00",
+          "precision": "原生页面显示整数；时间为台账登记时点"
+        },
+        "saves": {
+          "value": 1,
+          "display_raw": "1",
+          "source": "https://www.xiaohongshu.com/explore/6b041c46000000001b01e3d8",
+          "observed_at": "2026-12-13T03:15:05+08:00",
+          "precision": "原生页面显示整数；时间为台账登记时点"
+        },
+        "comments": {
+          "value": null,
+          "reason": "公开控件无数字，无法判零"
+        },
+        "views": {
+          "value": null,
+          "reason": "本次详情页未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "本次详情页未取得"
+        }
+      },
+      "reading_scope": "原笔记作者文字首尾，配图细字及影音未用于结论",
+      "fully_read_text": true,
+      "previously_archived": false
+    },
+    {
+      "id": "XHS-20261213-01/CID17",
+      "platform": "xiaohongshu",
+      "source_id": "6b083b59000000001803a845",
+      "metrics": {
+        "likes": {
+          "value": 1,
+          "display_raw": "1",
+          "source": "https://www.xiaohongshu.com/explore/6b083b59000000001803a845",
+          "observed_at": "2026-12-13T03:15:05+08:00",
+          "precision": "原生页面显示整数；时间为台账登记时点"
+        },
+        "saves": {
+          "value": 3,
+          "display_raw": "3",
+          "source": "https://www.xiaohongshu.com/explore/6b083b59000000001803a845",
+          "observed_at": "2026-12-13T03:15:05+08:00",
+          "precision": "原生页面显示整数；时间为台账登记时点"
+        },
+        "comments": {
+          "value": null,
+          "reason": "公开控件无数字，无法判零"
+        },
+        "views": {
+          "value": null,
+          "reason": "本次详情页未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "本次详情页未取得"
+        }
+      },
+      "reading_scope": "原笔记作者文字首尾，配图细字及影音未用于结论",
+      "fully_read_text": true,
+      "previously_archived": false
+    },
+    {
+      "id": "XHS-20261213-01/CID18",
+      "platform": "xiaohongshu",
+      "source_id": "6b1be273000000000901e051",
+      "metrics": {
+        "likes": {
+          "value": 186,
+          "display_raw": "186",
+          "source": "https://www.xiaohongshu.com/explore/6b1be273000000000901e051",
+          "observed_at": "2026-12-13T03:15:05+08:00",
+          "precision": "原生页面显示整数；时间为台账登记时点"
+        },
+        "saves": {
+          "value": 115,
+          "display_raw": "115",
+          "source": "https://www.xiaohongshu.com/explore/6b1be273000000000901e051",
+          "observed_at": "2026-12-13T03:15:05+08:00",
+          "precision": "原生页面显示整数；时间为台账登记时点"
+        },
+        "comments": {
+          "value": 8,
+          "display_raw": "8",
+          "source": "https://www.xiaohongshu.com/explore/6b1be273000000000901e051",
+          "observed_at": "2026-12-13T03:15:05+08:00",
+          "precision": "原生页面显示整数；时间为台账登记时点"
+        },
+        "views": {
+          "value": null,
+          "reason": "本次详情页未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "本次详情页未取得"
+        }
+      },
+      "reading_scope": "原笔记作者文字首尾，配图细字及影音未用于结论",
+      "fully_read_text": true,
+      "previously_archived": false
+    },
+    {
+      "id": "XHS-20261213-01/CID19",
+      "platform": "xiaohongshu",
+      "source_id": "6a85909a000000002102017c",
+      "metrics": {
+        "likes": {
+          "value": 279,
+          "display_raw": "279",
+          "source": "https://www.xiaohongshu.com/explore/6a85909a000000002102017c",
+          "observed_at": "2026-12-13T03:15:05+08:00",
+          "precision": "原生页面显示整数；时间为台账登记时点"
+        },
+        "saves": {
+          "value": 88,
+          "display_raw": "88",
+          "source": "https://www.xiaohongshu.com/explore/6a85909a000000002102017c",
+          "observed_at": "2026-12-13T03:15:05+08:00",
+          "precision": "原生页面显示整数；时间为台账登记时点"
+        },
+        "comments": {
+          "value": 13,
+          "display_raw": "13",
+          "source": "https://www.xiaohongshu.com/explore/6a85909a000000002102017c",
+          "observed_at": "2026-12-13T03:15:05+08:00",
+          "precision": "原生页面显示整数；时间为台账登记时点"
+        },
+        "views": {
+          "value": null,
+          "reason": "本次详情页未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "本次详情页未取得"
+        }
+      },
+      "reading_scope": "原笔记作者文字首尾，配图细字及影音未用于结论",
+      "fully_read_text": true,
+      "previously_archived": false
+    },
+    {
+      "id": "XHS-20261213-01/CID20",
+      "platform": "xiaohongshu",
+      "source_id": "69cfa6dd000000002100699c",
+      "metrics": {
+        "likes": {
+          "value": 629,
+          "display_raw": "629",
+          "source": "https://www.xiaohongshu.com/explore/69cfa6dd000000002100699c",
+          "observed_at": "2026-12-13T03:15:05+08:00",
+          "precision": "原生页面显示整数；时间为台账登记时点"
+        },
+        "saves": {
+          "value": 348,
+          "display_raw": "348",
+          "source": "https://www.xiaohongshu.com/explore/69cfa6dd000000002100699c",
+          "observed_at": "2026-12-13T03:15:05+08:00",
+          "precision": "原生页面显示整数；时间为台账登记时点"
+        },
+        "comments": {
+          "value": 15,
+          "display_raw": "15",
+          "source": "https://www.xiaohongshu.com/explore/69cfa6dd000000002100699c",
+          "observed_at": "2026-12-13T03:15:05+08:00",
+          "precision": "原生页面显示整数；时间为台账登记时点"
+        },
+        "views": {
+          "value": null,
+          "reason": "本次详情页未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "本次详情页未取得"
+        }
+      },
+      "reading_scope": "原笔记作者文字首尾，配图细字及影音未用于结论",
+      "fully_read_text": true,
+      "previously_archived": false
+    },
+    {
+      "id": "YTR-20261210-01/A01",
+      "platform": "youtube",
+      "source_id": "7pQPmHSrX9A",
+      "metrics": {
+        "views": {
+          "value": 141378,
+          "display_raw": "141378",
+          "source": "https://www.youtube.com/watch?v=7pQPmHSrX9A",
+          "observed_at": "2026-12-13T03:15:05+08:00",
+          "precision": "原生页面显示整数；时间为台账登记时点"
+        },
+        "likes": {
+          "value": 2944,
+          "display_raw": "2944",
+          "source": "https://www.youtube.com/watch?v=7pQPmHSrX9A",
+          "observed_at": "2026-12-13T03:15:05+08:00",
+          "precision": "原生页面显示整数；时间为台账登记时点"
+        },
+        "comments": {
+          "value": 52,
+          "display_raw": "52",
+          "source": "https://www.youtube.com/watch?v=7pQPmHSrX9A",
+          "observed_at": "2026-12-13T03:15:05+08:00",
+          "precision": "原生页面显示整数；时间为台账登记时点"
+        },
+        "saves": {
+          "value": null,
+          "reason": "本次未核得该原生数字"
+        },
+        "shares": {
+          "value": null,
+          "reason": "本次未核得该原生数字"
+        }
+      },
+      "reading_scope": "原片说明栏标记 MEDICAL ANIMATION TRANSCRIPT，编号 ANH00021。英语旁白首尾完整，未听审音画",
+      "fully_read_text": true,
+      "previously_archived": true
+    },
+    {
+      "id": "YTR-20261213-01/02",
+      "platform": "youtube",
+      "source_id": "8viFSWE_t9Q",
+      "metrics": {
+        "views": {
+          "value": 18986405,
+          "display_raw": "18986405",
+          "source": "https://www.youtube.com/watch?v=8viFSWE_t9Q",
+          "observed_at": "2026-12-13T03:15:05+08:00",
+          "precision": "原生页面显示整数；时间为台账登记时点"
+        },
+        "likes": {
+          "value": 69852,
+          "display_raw": "69852",
+          "source": "https://www.youtube.com/watch?v=8viFSWE_t9Q",
+          "observed_at": "2026-12-13T03:15:05+08:00",
+          "precision": "原生页面显示整数；时间为台账登记时点"
+        },
+        "comments": {
+          "value": null,
+          "reason": "本次未核得该原生数字"
+        },
+        "saves": {
+          "value": null,
+          "reason": "本次未核得该原生数字"
+        },
+        "shares": {
+          "value": null,
+          "reason": "本次未核得该原生数字"
+        }
+      },
+      "reading_scope": "原片说明栏英语 Transcript，编号 ANH13117，从定义至结尾内容，音画未听审",
+      "fully_read_text": true,
+      "previously_archived": false
+    },
+    {
+      "id": "YTR-20261213-01/03",
+      "platform": "youtube",
+      "source_id": "kSUOL9Sa-Cs",
+      "metrics": {
+        "views": {
+          "value": 48283,
+          "display_raw": "48283",
+          "source": "https://www.youtube.com/watch?v=kSUOL9Sa-Cs",
+          "observed_at": "2026-12-13T03:15:05+08:00",
+          "precision": "原生页面显示整数；时间为台账登记时点"
+        },
+        "likes": {
+          "value": 739,
+          "display_raw": "739",
+          "source": "https://www.youtube.com/watch?v=kSUOL9Sa-Cs",
+          "observed_at": "2026-12-13T03:15:05+08:00",
+          "precision": "原生页面显示整数；时间为台账登记时点"
+        },
+        "comments": {
+          "value": null,
+          "reason": "本次未核得该原生数字"
+        },
+        "saves": {
+          "value": null,
+          "reason": "本次未核得该原生数字"
+        },
+        "shares": {
+          "value": null,
+          "reason": "本次未核得该原生数字"
+        }
+      },
+      "reading_scope": "原片说明栏英语动画逐字稿 ANH26283，起首定义至末句转介。音画未听审",
+      "fully_read_text": true,
+      "previously_archived": false
+    },
+    {
+      "id": "YTR-20261213-01/A04",
+      "platform": "youtube",
+      "source_id": "3KRhhxVfGH0",
+      "metrics": {
+        "views": {
+          "value": 526345,
+          "display_raw": "526345",
+          "source": "https://www.youtube.com/watch?v=3KRhhxVfGH0",
+          "observed_at": "2026-12-13T03:15:05+08:00",
+          "precision": "原生页面显示整数；时间为台账登记时点"
+        },
+        "likes": {
+          "value": 2789,
+          "display_raw": "2789",
+          "source": "https://www.youtube.com/watch?v=3KRhhxVfGH0",
+          "observed_at": "2026-12-13T03:15:05+08:00",
+          "precision": "原生页面显示整数；时间为台账登记时点"
+        },
+        "comments": {
+          "value": null,
+          "reason": "本次未核得该原生数字"
+        },
+        "saves": {
+          "value": null,
+          "reason": "本次未核得该原生数字"
+        },
+        "shares": {
+          "value": null,
+          "reason": "本次未核得该原生数字"
+        }
+      },
+      "reading_scope": "原片英语逐字稿 00:05 至 01:45 起的最后一段，并对照发布者展开说明。音画未听审",
+      "fully_read_text": true,
+      "previously_archived": false
+    },
+    {
+      "id": "YTR-20261213-01/A05",
+      "platform": "youtube",
+      "source_id": "9XoI5jF1qoA",
+      "metrics": {
+        "views": {
+          "value": 659333,
+          "display_raw": "659333",
+          "source": "https://www.youtube.com/watch?v=9XoI5jF1qoA",
+          "observed_at": "2026-12-13T03:15:05+08:00",
+          "precision": "原生页面显示整数；时间为台账登记时点"
+        },
+        "likes": {
+          "value": 4533,
+          "display_raw": "4533",
+          "source": "https://www.youtube.com/watch?v=9XoI5jF1qoA",
+          "observed_at": "2026-12-13T03:15:05+08:00",
+          "precision": "原生页面显示整数；时间为台账登记时点"
+        },
+        "comments": {
+          "value": null,
+          "reason": "本次未核得该原生数字"
+        },
+        "saves": {
+          "value": null,
+          "reason": "本次未核得该原生数字"
+        },
+        "shares": {
+          "value": null,
+          "reason": "本次未核得该原生数字"
+        }
+      },
+      "reading_scope": "原片英语逐字稿 00:03 至 02:48 起的末段，并与作者展开文字核对首尾。音画未听审",
+      "fully_read_text": true,
+      "previously_archived": false
+    },
+    {
+      "id": "YTR-20261213-01/A06",
+      "platform": "youtube",
+      "source_id": "DoRRmaMGdiI",
+      "metrics": {
+        "views": {
+          "value": 2229877,
+          "display_raw": "2229877",
+          "source": "https://www.youtube.com/watch?v=DoRRmaMGdiI",
+          "observed_at": "2026-12-13T03:15:05+08:00",
+          "precision": "原生页面显示整数；时间为台账登记时点"
+        },
+        "likes": {
+          "value": 19919,
+          "display_raw": "19919",
+          "source": "https://www.youtube.com/watch?v=DoRRmaMGdiI",
+          "observed_at": "2026-12-13T03:15:05+08:00",
+          "precision": "原生页面显示整数；时间为台账登记时点"
+        },
+        "comments": {
+          "value": null,
+          "reason": "本次未核得该原生数字"
+        },
+        "saves": {
+          "value": null,
+          "reason": "本次未核得该原生数字"
+        },
+        "shares": {
+          "value": null,
+          "reason": "本次未核得该原生数字"
+        }
+      },
+      "reading_scope": "原片逐字稿面板西语，实际读到 00:14–04:25 起各段，截止 04:33 前；轨道生成方式未核",
+      "fully_read_text": false,
+      "previously_archived": false
+    },
+    {
+      "id": "YTR-20261213-01/B07",
+      "platform": "youtube",
+      "source_id": "mXuLtIUtwFs",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "本次获取发布者同集正文，未获该候选原生实时计数"
+        },
+        "likes": {
+          "value": null,
+          "reason": "本次获取发布者同集正文，未获该候选原生实时计数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "本次获取发布者同集正文，未获该候选原生实时计数"
+        },
+        "saves": {
+          "value": null,
+          "reason": "本次获取发布者同集正文，未获该候选原生实时计数"
+        },
+        "shares": {
+          "value": null,
+          "reason": "本次获取发布者同集正文，未获该候选原生实时计数"
+        }
+      },
+      "reading_scope": "TED 英文 01:14、02:16、02:32、04:01 起的正文段，未核整场",
+      "fully_read_text": false,
+      "previously_archived": false
+    },
+    {
+      "id": "YTR-20261213-01/A08",
+      "platform": "youtube",
+      "source_id": "cheqkrcHkrI",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "本次获取发布者同集正文，未获该候选原生实时计数"
+        },
+        "likes": {
+          "value": null,
+          "reason": "本次获取发布者同集正文，未获该候选原生实时计数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "本次获取发布者同集正文，未获该候选原生实时计数"
+        },
+        "saves": {
+          "value": null,
+          "reason": "本次获取发布者同集正文，未获该候选原生实时计数"
+        },
+        "shares": {
+          "value": null,
+          "reason": "本次获取发布者同集正文，未获该候选原生实时计数"
+        }
+      },
+      "reading_scope": "TED 英文 00:16–03:09 前的四段，未核后半",
+      "fully_read_text": false,
+      "previously_archived": false
+    },
+    {
+      "id": "YTR-20261213-01/B09",
+      "platform": "youtube",
+      "source_id": "-k0p-DYYZKU",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "本次获取发布者同集正文，未获该候选原生实时计数"
+        },
+        "likes": {
+          "value": null,
+          "reason": "本次获取发布者同集正文，未获该候选原生实时计数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "本次获取发布者同集正文，未获该候选原生实时计数"
+        },
+        "saves": {
+          "value": null,
+          "reason": "本次获取发布者同集正文，未获该候选原生实时计数"
+        },
+        "shares": {
+          "value": null,
+          "reason": "本次获取发布者同集正文，未获该候选原生实时计数"
+        }
+      },
+      "reading_scope": "TED 英文 01:13–04:07 前，四段正文；未核末段",
+      "fully_read_text": false,
+      "previously_archived": false
+    },
+    {
+      "id": "YTR-20261213-01/B10",
+      "platform": "youtube",
+      "source_id": "QleRgTBMX88",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "本次获取发布者同集正文，未获该候选原生实时计数"
+        },
+        "likes": {
+          "value": null,
+          "reason": "本次获取发布者同集正文，未获该候选原生实时计数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "本次获取发布者同集正文，未获该候选原生实时计数"
+        },
+        "saves": {
+          "value": null,
+          "reason": "本次获取发布者同集正文，未获该候选原生实时计数"
+        },
+        "shares": {
+          "value": null,
+          "reason": "本次获取发布者同集正文，未获该候选原生实时计数"
+        }
+      },
+      "reading_scope": "TED 英文 02:29–05:52 前的四段，未核全篇",
+      "fully_read_text": false,
+      "previously_archived": false
+    },
+    {
+      "id": "YTR-20261213-01/A11",
+      "platform": "youtube",
+      "source_id": "iE9HMudybyc",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "本次获取发布者同集正文，未获该候选原生实时计数"
+        },
+        "likes": {
+          "value": null,
+          "reason": "本次获取发布者同集正文，未获该候选原生实时计数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "本次获取发布者同集正文，未获该候选原生实时计数"
+        },
+        "saves": {
+          "value": null,
+          "reason": "本次获取发布者同集正文，未获该候选原生实时计数"
+        },
+        "shares": {
+          "value": null,
+          "reason": "本次获取发布者同集正文，未获该候选原生实时计数"
+        }
+      },
+      "reading_scope": "TED 英文同集逐字稿 00:05–03:10 掌声，全文",
+      "fully_read_text": true,
+      "previously_archived": false
+    },
+    {
+      "id": "YTR-20261213-01/B12",
+      "platform": "youtube",
+      "source_id": "_wMTKRixZIE",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "本次获取发布者同集正文，未获该候选原生实时计数"
+        },
+        "likes": {
+          "value": null,
+          "reason": "本次获取发布者同集正文，未获该候选原生实时计数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "本次获取发布者同集正文，未获该候选原生实时计数"
+        },
+        "saves": {
+          "value": null,
+          "reason": "本次获取发布者同集正文，未获该候选原生实时计数"
+        },
+        "shares": {
+          "value": null,
+          "reason": "本次获取发布者同集正文，未获该候选原生实时计数"
+        }
+      },
+      "reading_scope": "TED 英文 01:01–04:12 前四段，未核全篇",
+      "fully_read_text": false,
+      "previously_archived": false
+    },
+    {
+      "id": "YTR-20261213-01/13",
+      "platform": "youtube",
+      "source_id": "HILY0wWBlBM",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "本次获取发布者同集正文，未获该候选原生实时计数"
+        },
+        "likes": {
+          "value": null,
+          "reason": "本次获取发布者同集正文，未获该候选原生实时计数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "本次获取发布者同集正文，未获该候选原生实时计数"
+        },
+        "saves": {
+          "value": null,
+          "reason": "本次获取发布者同集正文，未获该候选原生实时计数"
+        },
+        "shares": {
+          "value": null,
+          "reason": "本次获取发布者同集正文，未获该候选原生实时计数"
+        }
+      },
+      "reading_scope": "TED 英文同场稿两个已确认段群，读到开场的情境模型、成人教育框架及结束致谢。页面时间标记显示 00:00，首段转写有未读部分",
+      "fully_read_text": false,
+      "previously_archived": false
+    },
+    {
+      "id": "YTR-20261213-01/A14",
+      "platform": "youtube",
+      "source_id": "NCJTV5KaJJc",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "本次获取发布者同集正文，未获该候选原生实时计数"
+        },
+        "likes": {
+          "value": null,
+          "reason": "本次获取发布者同集正文，未获该候选原生实时计数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "本次获取发布者同集正文，未获该候选原生实时计数"
+        },
+        "saves": {
+          "value": null,
+          "reason": "本次获取发布者同集正文，未获该候选原生实时计数"
+        },
+        "shares": {
+          "value": null,
+          "reason": "本次获取发布者同集正文，未获该候选原生实时计数"
+        }
+      },
+      "reading_scope": "TED 英文 01:45–03:56 前四个正文段，未核全篇",
+      "fully_read_text": false,
+      "previously_archived": false
+    },
+    {
+      "id": "YTR-20261213-01/A15",
+      "platform": "youtube",
+      "source_id": "aUYSDEYdmzw",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "本次获取发布者同集正文，未获该候选原生实时计数"
+        },
+        "likes": {
+          "value": null,
+          "reason": "本次获取发布者同集正文，未获该候选原生实时计数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "本次获取发布者同集正文，未获该候选原生实时计数"
+        },
+        "saves": {
+          "value": null,
+          "reason": "本次获取发布者同集正文，未获该候选原生实时计数"
+        },
+        "shares": {
+          "value": null,
+          "reason": "本次获取发布者同集正文，未获该候选原生实时计数"
+        }
+      },
+      "reading_scope": "TED 英文 02:41–05:22 前和 05:22、06:21、07:22、08:38 起的正文。未完整核读首尾",
+      "fully_read_text": false,
+      "previously_archived": false
+    },
+    {
+      "id": "YTR-20261213-01/A16",
+      "platform": "youtube",
+      "source_id": "H14bBuluwB8",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "本次获取发布者同集正文，未获该候选原生实时计数"
+        },
+        "likes": {
+          "value": null,
+          "reason": "本次获取发布者同集正文，未获该候选原生实时计数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "本次获取发布者同集正文，未获该候选原生实时计数"
+        },
+        "saves": {
+          "value": null,
+          "reason": "本次获取发布者同集正文，未获该候选原生实时计数"
+        },
+        "shares": {
+          "value": null,
+          "reason": "本次获取发布者同集正文，未获该候选原生实时计数"
+        }
+      },
+      "reading_scope": "TED 英文 01:08–04:00 前四段正文，未核全篇",
+      "fully_read_text": false,
+      "previously_archived": false
+    },
+    {
+      "id": "YTR-20261213-01/17",
+      "platform": "youtube",
+      "source_id": "WfjzkO6_DEI",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "本次获取发布者同集正文，未获该候选原生实时计数"
+        },
+        "likes": {
+          "value": null,
+          "reason": "本次获取发布者同集正文，未获该候选原生实时计数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "本次获取发布者同集正文，未获该候选原生实时计数"
+        },
+        "saves": {
+          "value": null,
+          "reason": "本次获取发布者同集正文，未获该候选原生实时计数"
+        },
+        "shares": {
+          "value": null,
+          "reason": "本次获取发布者同集正文，未获该候选原生实时计数"
+        }
+      },
+      "reading_scope": "TED 英文 01:10、01:57、01:59、03:05 起的相邻正文段，未核后半",
+      "fully_read_text": false,
+      "previously_archived": false
+    },
+    {
+      "id": "YTR-20261213-01/A18",
+      "platform": "youtube",
+      "source_id": "5ifMRNag2XU",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "本次获取发布者同集正文，未获该候选原生实时计数"
+        },
+        "likes": {
+          "value": null,
+          "reason": "本次获取发布者同集正文，未获该候选原生实时计数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "本次获取发布者同集正文，未获该候选原生实时计数"
+        },
+        "saves": {
+          "value": null,
+          "reason": "本次获取发布者同集正文，未获该候选原生实时计数"
+        },
+        "shares": {
+          "value": null,
+          "reason": "本次获取发布者同集正文，未获该候选原生实时计数"
+        }
+      },
+      "reading_scope": "TED 英文 02:11–04:22 前的正文与转场，未核首尾",
+      "fully_read_text": false,
+      "previously_archived": false
+    },
+    {
+      "id": "YTR-20261213-01/19",
+      "platform": "youtube",
+      "source_id": "IHyR7p6_hn0",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "本次获取发布者同集正文，未获该候选原生实时计数"
+        },
+        "likes": {
+          "value": null,
+          "reason": "本次获取发布者同集正文，未获该候选原生实时计数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "本次获取发布者同集正文，未获该候选原生实时计数"
+        },
+        "saves": {
+          "value": null,
+          "reason": "本次获取发布者同集正文，未获该候选原生实时计数"
+        },
+        "shares": {
+          "value": null,
+          "reason": "本次获取发布者同集正文，未获该候选原生实时计数"
+        }
+      },
+      "reading_scope": "TED 英文 01:21、02:02、02:03、02:49 起的相邻正文段，未核后半",
+      "fully_read_text": false,
+      "previously_archived": false
+    },
+    {
+      "id": "YTR-20261213-01/20",
+      "platform": "youtube",
+      "source_id": "qxmEpmCtM3o",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "本次获取发布者同集正文，未获该候选原生实时计数"
+        },
+        "likes": {
+          "value": null,
+          "reason": "本次获取发布者同集正文，未获该候选原生实时计数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "本次获取发布者同集正文，未获该候选原生实时计数"
+        },
+        "saves": {
+          "value": null,
+          "reason": "本次获取发布者同集正文，未获该候选原生实时计数"
+        },
+        "shares": {
+          "value": null,
+          "reason": "本次获取发布者同集正文，未获该候选原生实时计数"
+        }
+      },
+      "reading_scope": "TED 英文 01:45–02:44 前的回顾与转折段，未核全篇",
+      "fully_read_text": false,
+      "previously_archived": false
+    }
+  ]
+}
