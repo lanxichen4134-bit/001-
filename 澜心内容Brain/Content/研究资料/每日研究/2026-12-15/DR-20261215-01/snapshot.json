@@ -1,0 +1,1171 @@
+{
+  "date": "2026-12-15",
+  "run_id": "DR-20261215-01",
+  "status": "partial",
+  "source_manifest": "澜心内容Brain/Content/研究资料/每日研究/2026-12-15/DR-20261215-01/manifest.json",
+  "stage": {
+    "xiaohongshu": {
+      "status": "partial",
+      "report": "澜心内容Brain/Content/研究资料/每日研究/2026-12-15/DR-20261215-01/xiaohongshu.md",
+      "reason": "详情操作间歇性超时，多条停在标题或加载占位。共 3 条入池，差 17 条。",
+      "discovered": 57,
+      "discovered_unique": null,
+      "access_attempts": null,
+      "collected": 12,
+      "deduplicated": 12,
+      "full_read": 3,
+      "effective": 3,
+      "graded": 0,
+      "gap": 17,
+      "new_to_checked_archive": 3,
+      "section_read_n": 0
+    },
+    "youtube": {
+      "status": "partial",
+      "report": "澜心内容Brain/Content/研究资料/每日研究/2026-12-15/DR-20261215-01/youtube.md",
+      "reason": "发布者同集文稿达到 20 条，仍有 12 条为片段。20 条缺实时原生计数。",
+      "discovered": 92,
+      "discovered_unique": 82,
+      "collected": 20,
+      "deduplicated": 20,
+      "full_read": 8,
+      "effective": 20,
+      "graded": 0,
+      "gap": 0,
+      "new_to_checked_archive": 20,
+      "section_read_n": 12,
+      "indexed_metric_rows": 18
+    }
+  },
+  "goal": null,
+  "goal_state": "当期目标尚未进入后台任务，不进行筛选或排序。",
+  "candidates": [
+    {
+      "id": "XHS-20261215-01/CID01",
+      "platform": "xiaohongshu",
+      "title": "骨质疏松必练！4个动作防摔倒",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-15/DR-20261215-01/xiaohongshu.md#x1",
+      "source": "https://www.xiaohongshu.com/explore/6a780e660000000029030514",
+      "evidence": "https://www.xiaohongshu.com/explore/6a780e660000000029030514",
+      "fully_read_text": true,
+      "observed_at": "2026-12-15T03:12:39+08:00",
+      "original_metrics": {
+        "likes": {
+          "value": 79,
+          "source": "https://www.xiaohongshu.com/explore/6a780e660000000029030514",
+          "observed_at": "2026-12-15T03:12:39+08:00",
+          "precision": "详情页公开显示整数"
+        },
+        "saves": {
+          "value": 164,
+          "source": "https://www.xiaohongshu.com/explore/6a780e660000000029030514",
+          "observed_at": "2026-12-15T03:12:39+08:00",
+          "precision": "详情页公开显示整数"
+        },
+        "comments": {
+          "value": 5,
+          "source": "https://www.xiaohongshu.com/explore/6a780e660000000029030514",
+          "observed_at": "2026-12-15T03:12:39+08:00",
+          "precision": "详情页公开显示整数"
+        },
+        "views": {
+          "value": null,
+          "reason": "详情页未取得确切数字"
+        },
+        "shares": {
+          "value": null,
+          "reason": "详情页未取得确切数字"
+        }
+      },
+      "baseline": null,
+      "performance": "有原生公开计数，未分级。缺同账号、同形式和近发布年龄的可比数据。",
+      "ip_fit": "中高相关。只学习清单和生活场景表达，训练禁忌、人群适用与疗效需独立审阅。"
+    },
+    {
+      "id": "XHS-20261215-01/CID02",
+      "platform": "xiaohongshu",
+      "title": "吵架后不冷战的7个沟通步骤🫂",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-15/DR-20261215-01/xiaohongshu.md#x2",
+      "source": "https://www.xiaohongshu.com/explore/6a646846000000001303fe4e",
+      "evidence": "https://www.xiaohongshu.com/explore/6a646846000000001303fe4e",
+      "fully_read_text": true,
+      "observed_at": "2026-12-15T03:18:44+08:00",
+      "original_metrics": {
+        "likes": {
+          "value": 7,
+          "source": "https://www.xiaohongshu.com/explore/6a646846000000001303fe4e",
+          "observed_at": "2026-12-15T03:18:44+08:00",
+          "precision": "详情页公开显示整数"
+        },
+        "saves": {
+          "value": 9,
+          "source": "https://www.xiaohongshu.com/explore/6a646846000000001303fe4e",
+          "observed_at": "2026-12-15T03:18:44+08:00",
+          "precision": "详情页公开显示整数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "详情页未取得确切数字"
+        },
+        "views": {
+          "value": null,
+          "reason": "详情页未取得确切数字"
+        },
+        "shares": {
+          "value": null,
+          "reason": "详情页未取得确切数字"
+        }
+      },
+      "baseline": null,
+      "performance": "有原生公开计数，未分级。缺同账号、同形式和近发布年龄的可比数据。",
+      "ip_fit": "高相关。标题列七步，文字实读只记录正文实际展开的步骤。"
+    },
+    {
+      "id": "XHS-20261215-01/CID03",
+      "platform": "xiaohongshu",
+      "title": "恋爱必修课：正确的和好流程",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-15/DR-20261215-01/xiaohongshu.md#x3",
+      "source": "https://www.xiaohongshu.com/explore/6ad20f0c000000001b02ee23",
+      "evidence": "https://www.xiaohongshu.com/explore/6ad20f0c000000001b02ee23",
+      "fully_read_text": true,
+      "observed_at": "2026-12-15T03:19:32+08:00",
+      "original_metrics": {
+        "likes": {
+          "value": 10,
+          "source": "https://www.xiaohongshu.com/explore/6ad20f0c000000001b02ee23",
+          "observed_at": "2026-12-15T03:19:32+08:00",
+          "precision": "详情页公开显示整数"
+        },
+        "saves": {
+          "value": 9,
+          "source": "https://www.xiaohongshu.com/explore/6ad20f0c000000001b02ee23",
+          "observed_at": "2026-12-15T03:19:32+08:00",
+          "precision": "详情页公开显示整数"
+        },
+        "comments": {
+          "value": 2,
+          "source": "https://www.xiaohongshu.com/explore/6ad20f0c000000001b02ee23",
+          "observed_at": "2026-12-15T03:19:32+08:00",
+          "precision": "详情页公开显示整数"
+        },
+        "views": {
+          "value": null,
+          "reason": "详情页未取得确切数字"
+        },
+        "shares": {
+          "value": null,
+          "reason": "详情页未取得确切数字"
+        }
+      },
+      "baseline": null,
+      "performance": "有原生公开计数，未分级。缺同账号、同形式和近发布年龄的可比数据。",
+      "ip_fit": "高相关。学习分步骤示范，接触及和好决定以双方自愿为前提。"
+    },
+    {
+      "id": "YTR-20261215-01/A01",
+      "platform": "youtube",
+      "title": "Obstetrics and Gynecology – Overactive Bladder: By Shawna Johnston M.D. & Emily Stern M.D.",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-15/DR-20261215-01/youtube.md#y1",
+      "source": "https://www.youtube.com/watch?v=Y_ZJSJDuSrc",
+      "evidence": "https://medskl.com/MedsklCnt/Docs/OBGYN/OBGYN%20-%20Overactive%20Bladder%20-%20WB%20Animation%20Transcript%20-%20Shawna%20Johnston%20and%20Emily%20Stern.pdf",
+      "fully_read_text": true,
+      "observed_at": "2026-12-15T03:23:45+08:00",
+      "original_metrics": {
+        "views": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "likes": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "saves": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "impressions": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "retention": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        }
+      },
+      "indexed_observations": {
+        "source": "https://www.youtube.com/watch?v=Y_ZJSJDuSrc",
+        "retrieved_at": "2026-12-15T03:23:45+08:00",
+        "index_crawl_age": "yesterday",
+        "views_raw": "2819",
+        "likes_raw": "37",
+        "precision": "来源于 YouTube 作品索引缓存，原生观察确切时刻未知"
+      },
+      "baseline": null,
+      "performance": "待判断。没有实时原生观测和同频道、同形式、相近年龄窗口的可比基线。",
+      "ip_fit": "高相关，学习如何同时问三个维度的日常影响。"
+    },
+    {
+      "id": "YTR-20261215-01/A02",
+      "platform": "youtube",
+      "title": "Obstetrics and Gynecology – Stress Urinary Incontinence: By Shawna Johnston M.D. & Emily Stern M.D.",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-15/DR-20261215-01/youtube.md#y2",
+      "source": "https://www.youtube.com/watch?v=Ir3jC980DCk",
+      "evidence": "https://medskl.com/MedsklCnt/Docs/OBGYN/OBGYN%20-%20Stress%20Urinary%20Incontinence%20-%20WB%20Animation%20Transcript%20-%20Shawna%20Johnston%20and%20Emily%20Stern.pdf",
+      "fully_read_text": true,
+      "observed_at": "2026-12-15T03:23:45+08:00",
+      "original_metrics": {
+        "views": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "likes": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "saves": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "impressions": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "retention": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        }
+      },
+      "indexed_observations": {
+        "source": "https://www.youtube.com/watch?v=Ir3jC980DCk",
+        "retrieved_at": "2026-12-15T03:23:45+08:00",
+        "index_crawl_age": "2 days ago",
+        "views_raw": "31690",
+        "likes_raw": "297",
+        "precision": "来源于 YouTube 作品索引缓存，原生观察确切时刻未知"
+      },
+      "baseline": null,
+      "performance": "待判断。没有实时原生观测和同频道、同形式、相近年龄窗口的可比基线。",
+      "ip_fit": "高相关，学习如何让日常触发场景与咨询问题衔接。"
+    },
+    {
+      "id": "YTR-20261215-01/A03",
+      "platform": "youtube",
+      "title": "Obstetrics and Gynecology – Dysmenorrhea: By Paul Davies M.D.",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-15/DR-20261215-01/youtube.md#y3",
+      "source": "https://www.youtube.com/watch?v=3LHture06tI",
+      "evidence": "https://medskl.com/MedsklCnt/Docs/OBGYN/OBGYN%20-%20Dysmenorrhea%20-%20WB%20Animation%20Transcript%20-%20Paul%20Davies.pdf",
+      "fully_read_text": true,
+      "observed_at": "2026-12-15T03:23:45+08:00",
+      "original_metrics": {
+        "views": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "likes": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "saves": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "impressions": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "retention": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        }
+      },
+      "indexed_observations": {
+        "source": "https://www.youtube.com/watch?v=3LHture06tI",
+        "retrieved_at": "2026-12-15T03:23:45+08:00",
+        "index_crawl_age": "2 days ago",
+        "views_raw": "100631",
+        "likes_raw": "1000",
+        "precision": "来源于 YouTube 作品索引缓存，原生观察确切时刻未知"
+      },
+      "baseline": null,
+      "performance": "待判断。没有实时原生观测和同频道、同形式、相近年龄窗口的可比基线。",
+      "ip_fit": "高相关，限于如何解释不同情形，勿用于个体自查。"
+    },
+    {
+      "id": "YTR-20261215-01/A04",
+      "platform": "youtube",
+      "title": "Obstetrics and Gynecology – Abnormal Vaginal Bleeding: By Kate Pulman M.D.",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-15/DR-20261215-01/youtube.md#y4",
+      "source": "https://www.youtube.com/watch?v=p0qQiYXg7sA",
+      "evidence": "https://medskl.com/MedsklCnt/Docs/OBGYN/OBGYN%20-%20Abnormal%20Vaginal%20Bleeding%20-%20WB%20Animation%20Transcript%20-%20Kate%20Pulman.pdf",
+      "fully_read_text": true,
+      "observed_at": "2026-12-15T03:23:45+08:00",
+      "original_metrics": {
+        "views": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "likes": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "saves": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "impressions": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "retention": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        }
+      },
+      "indexed_observations": {
+        "source": "https://www.youtube.com/watch?v=p0qQiYXg7sA",
+        "retrieved_at": "2026-12-15T03:23:45+08:00",
+        "index_crawl_age": "2 days ago",
+        "views_raw": "252235",
+        "likes_raw": "1200",
+        "precision": "来源于 YouTube 作品索引缓存，原生观察确切时刻未知"
+      },
+      "baseline": null,
+      "performance": "待判断。没有实时原生观测和同频道、同形式、相近年龄窗口的可比基线。",
+      "ip_fit": "高相关，学习如何把阶段与症状表达分开。"
+    },
+    {
+      "id": "YTR-20261215-01/A05",
+      "platform": "youtube",
+      "title": "Obstetrics and Gynecology – Secondary Amenorrhea: By Paul Davies M.D.",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-15/DR-20261215-01/youtube.md#y5",
+      "source": "https://www.youtube.com/watch?v=qLXCACgAyOU",
+      "evidence": "https://medskl.com/MedsklCnt/Docs/OBGYN/OBGYN%20-%20Secondary%20Amenorrhea%20-%20WB%20Animation%20Transcript%20-%20Paul%20Davies.pdf",
+      "fully_read_text": true,
+      "observed_at": "2026-12-15T03:23:45+08:00",
+      "original_metrics": {
+        "views": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "likes": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "saves": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "impressions": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "retention": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        }
+      },
+      "indexed_observations": {
+        "source": "https://www.youtube.com/watch?v=qLXCACgAyOU",
+        "retrieved_at": "2026-12-15T03:23:45+08:00",
+        "index_crawl_age": "yesterday",
+        "views_raw": "55994",
+        "likes_raw": "603",
+        "precision": "来源于 YouTube 作品索引缓存，原生观察确切时刻未知"
+      },
+      "baseline": null,
+      "performance": "待判断。没有实时原生观测和同频道、同形式、相近年龄窗口的可比基线。",
+      "ip_fit": "中高相关，阶段与表述结构可学，检测和病因不可照搬。"
+    },
+    {
+      "id": "YTR-20261215-01/A06",
+      "platform": "youtube",
+      "title": "Obstetrics and Gynecology – Pelvic Pain: By Leslie Po M.D.",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-15/DR-20261215-01/youtube.md#y6",
+      "source": "https://www.youtube.com/watch?v=SCgLamlP4Sw",
+      "evidence": "https://medskl.com/MedsklCnt/Docs/OBGYN/OBGYN%20-%20Pelvic%20Pain%20-%20WB%20Animation%20Transcript%20-%20Leslie%20Po.pdf",
+      "fully_read_text": true,
+      "observed_at": "2026-12-15T03:23:45+08:00",
+      "original_metrics": {
+        "views": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "likes": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "saves": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "impressions": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "retention": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        }
+      },
+      "indexed_observations": {
+        "source": "https://www.youtube.com/watch?v=SCgLamlP4Sw",
+        "retrieved_at": "2026-12-15T03:23:45+08:00",
+        "index_crawl_age": "today",
+        "views_raw": "65739",
+        "likes_raw": "568",
+        "precision": "来源于 YouTube 作品索引缓存，原生观察确切时刻未知"
+      },
+      "baseline": null,
+      "performance": "待判断。没有实时原生观测和同频道、同形式、相近年龄窗口的可比基线。",
+      "ip_fit": "中高相关，学习如何分层表达，医疗处置属于专业场景。"
+    },
+    {
+      "id": "YTR-20261215-01/U07",
+      "platform": "youtube",
+      "title": "The benefits of a good night's sleep - Shai Marcu",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-15/DR-20261215-01/youtube.md#y7",
+      "source": "https://www.youtube.com/watch?v=gedoSfZvBgE",
+      "evidence": "https://www.ted.com/talks/shai_marcu_the_benefits_of_a_good_night_s_sleep?view=transcript",
+      "fully_read_text": false,
+      "observed_at": "2026-12-15T03:23:45+08:00",
+      "original_metrics": {
+        "views": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "likes": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "saves": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "impressions": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "retention": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        }
+      },
+      "indexed_observations": {
+        "source": "https://www.youtube.com/watch?v=gedoSfZvBgE",
+        "retrieved_at": "2026-12-15T03:23:45+08:00",
+        "index_crawl_age": "last week",
+        "views_raw": "7526303",
+        "likes_raw": "208000",
+        "precision": "来源于 YouTube 作品索引缓存，原生观察确切时刻未知"
+      },
+      "baseline": null,
+      "performance": "待判断。没有实时原生观测和同频道、同形式、相近年龄窗口的可比基线。",
+      "ip_fit": "中高相关，可学场景开头、回扣主题的结构；勿用作失眠处方。"
+    },
+    {
+      "id": "YTR-20261215-01/U08",
+      "platform": "youtube",
+      "title": "What makes muscles grow? - Jeffrey Siegel",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-15/DR-20261215-01/youtube.md#y8",
+      "source": "https://www.youtube.com/watch?v=2tM1LFFxeKg",
+      "evidence": "https://www.ted.com/talks/jeffrey_siegel_what_makes_muscles_grow?view=transcript",
+      "fully_read_text": true,
+      "observed_at": "2026-12-15T03:23:45+08:00",
+      "original_metrics": {
+        "views": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "likes": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "saves": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "impressions": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "retention": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        }
+      },
+      "indexed_observations": {
+        "source": "https://www.youtube.com/watch?v=2tM1LFFxeKg",
+        "retrieved_at": "2026-12-15T03:23:45+08:00",
+        "index_crawl_age": "today",
+        "views_raw": "23825693",
+        "likes_raw": "549000",
+        "precision": "来源于 YouTube 作品索引缓存，原生观察确切时刻未知"
+      },
+      "baseline": null,
+      "performance": "待判断。没有实时原生观测和同频道、同形式、相近年龄窗口的可比基线。",
+      "ip_fit": "高相关。只采用器材与场景的表达逻辑，不以损伤作为运动目标。"
+    },
+    {
+      "id": "YTR-20261215-01/U09",
+      "platform": "youtube",
+      "title": "How playing sports benefits your body ... and your brain - Leah Lagos and Jaspal Ricky Singh",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-15/DR-20261215-01/youtube.md#y9",
+      "source": "https://www.youtube.com/watch?v=hmFQqjMF_f0",
+      "evidence": "https://www.ted.com/talks/leah_lagos_and_jaspal_ricky_singh_how_playing_sports_benefits_your_body_and_your_brain?view=transcript",
+      "fully_read_text": true,
+      "observed_at": "2026-12-15T03:23:45+08:00",
+      "original_metrics": {
+        "views": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "likes": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "saves": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "impressions": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "retention": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        }
+      },
+      "indexed_observations": {
+        "source": "https://www.youtube.com/watch?v=hmFQqjMF_f0",
+        "retrieved_at": "2026-12-15T03:23:45+08:00",
+        "index_crawl_age": "today",
+        "views_raw": "2962239",
+        "likes_raw": "30000",
+        "precision": "来源于 YouTube 作品索引缓存，原生观察确切时刻未知"
+      },
+      "baseline": null,
+      "performance": "待判断。没有实时原生观测和同频道、同形式、相近年龄窗口的可比基线。",
+      "ip_fit": "中高相关。可学同伴支持与持续训练的故事结构；学生样本限该情境。"
+    },
+    {
+      "id": "YTR-20261215-01/U10",
+      "platform": "youtube",
+      "title": "How some friendships last — and others don’t - Iseult Gillespie",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-15/DR-20261215-01/youtube.md#y10",
+      "source": "https://www.youtube.com/watch?v=kOVdiDUlNsg",
+      "evidence": "https://www.ted.com/talks/iseult_gillespie_how_some_friendships_last_and_others_don_t?view=transcript",
+      "fully_read_text": false,
+      "observed_at": "2026-12-15T03:23:45+08:00",
+      "original_metrics": {
+        "views": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "likes": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "saves": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "impressions": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "retention": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        }
+      },
+      "indexed_observations": {
+        "source": "https://www.youtube.com/watch?v=kOVdiDUlNsg",
+        "retrieved_at": "2026-12-15T03:23:45+08:00",
+        "index_crawl_age": "2 days ago",
+        "views_raw": "1884031",
+        "likes_raw": "53000",
+        "precision": "来源于 YouTube 作品索引缓存，原生观察确切时刻未知"
+      },
+      "baseline": null,
+      "performance": "待判断。没有实时原生观测和同频道、同形式、相近年龄窗口的可比基线。",
+      "ip_fit": "高相关。可以观察如何降低与同伴交往的第一步门槛。"
+    },
+    {
+      "id": "YTR-20261215-01/U11",
+      "platform": "youtube",
+      "title": "What makes a friendship last? | Am I Normal? with Mona Chalabi",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-15/DR-20261215-01/youtube.md#y11",
+      "source": "https://www.youtube.com/watch?v=fD27hWT4ix0",
+      "evidence": "https://www.ted.com/talks/mona_chalabi_what_makes_a_friendship_last?view=transcript",
+      "fully_read_text": false,
+      "observed_at": "2026-12-15T03:23:45+08:00",
+      "original_metrics": {
+        "views": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "likes": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "saves": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "impressions": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "retention": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        }
+      },
+      "indexed_observations": {
+        "source": "https://www.youtube.com/watch?v=fD27hWT4ix0",
+        "retrieved_at": "2026-12-15T03:23:45+08:00",
+        "index_crawl_age": "2 days ago",
+        "views_raw": "211554",
+        "likes_raw": "4500",
+        "precision": "来源于 YouTube 作品索引缓存，原生观察确切时刻未知"
+      },
+      "baseline": null,
+      "performance": "待判断。没有实时原生观测和同频道、同形式、相近年龄窗口的可比基线。",
+      "ip_fit": "中高相关。可学用真实生活变动来讨论联系，调查数字不外推。"
+    },
+    {
+      "id": "YTR-20261215-01/U12",
+      "platform": "youtube",
+      "title": "Is it normal to talk to yourself?",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-15/DR-20261215-01/youtube.md#y12",
+      "source": "https://www.youtube.com/watch?v=iNyUmbmQQZg",
+      "evidence": "https://www.ted.com/talks/ted_ed_is_it_normal_to_talk_to_yourself?view=transcript",
+      "fully_read_text": false,
+      "observed_at": "2026-12-15T03:23:45+08:00",
+      "original_metrics": {
+        "views": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "likes": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "saves": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "impressions": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "retention": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        }
+      },
+      "indexed_observations": {
+        "source": "https://www.youtube.com/watch?v=iNyUmbmQQZg",
+        "retrieved_at": "2026-12-15T03:23:45+08:00",
+        "index_crawl_age": "today",
+        "views_raw": "12030328",
+        "likes_raw": "518000",
+        "precision": "来源于 YouTube 作品索引缓存，原生观察确切时刻未知"
+      },
+      "baseline": null,
+      "performance": "待判断。没有实时原生观测和同频道、同形式、相近年龄窗口的可比基线。",
+      "ip_fit": "高相关。只用于表达和觉察学习，避免心理诊断。"
+    },
+    {
+      "id": "YTR-20261215-01/B13",
+      "platform": "youtube",
+      "title": "When will I get over my breakup? | Am I Normal?",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-15/DR-20261215-01/youtube.md#y13",
+      "source": "https://www.youtube.com/watch?v=06xYTUDcCf4",
+      "evidence": "https://www.ted.com/podcasts/am-i-normal-when-will-i-get-over-my-breakup-transcript",
+      "fully_read_text": false,
+      "observed_at": "2026-12-15T03:23:45+08:00",
+      "original_metrics": {
+        "views": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "likes": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "saves": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "impressions": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "retention": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        }
+      },
+      "indexed_observations": {
+        "source": "https://www.youtube.com/watch?v=06xYTUDcCf4",
+        "retrieved_at": "2026-12-15T03:23:45+08:00",
+        "index_crawl_age": "2 weeks ago",
+        "views_raw": "5612",
+        "likes_raw": "155",
+        "precision": "来源于 YouTube 作品索引缓存，原生观察确切时刻未知"
+      },
+      "baseline": null,
+      "performance": "待判断。没有实时原生观测和同频道、同形式、相近年龄窗口的可比基线。",
+      "ip_fit": "中高相关。可学避免把恢复时间设为统一标准。"
+    },
+    {
+      "id": "YTR-20261215-01/B14",
+      "platform": "youtube",
+      "title": "Why Work Won’t Love You Back (and That’s OK) (w/ Sarah Jaffe) | How to Be a Better Human | TED",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-15/DR-20261215-01/youtube.md#y14",
+      "source": "https://www.youtube.com/watch?v=dOtN6IQv3uw",
+      "evidence": "https://www.ted.com/podcasts/how-to-stop-devoting-yourself-to-your-job-transcript",
+      "fully_read_text": false,
+      "observed_at": "2026-12-15T03:23:45+08:00",
+      "original_metrics": {
+        "views": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "likes": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "saves": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "impressions": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "retention": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        }
+      },
+      "indexed_observations": null,
+      "baseline": null,
+      "performance": "待判断。没有实时原生观测和同频道、同形式、相近年龄窗口的可比基线。",
+      "ip_fit": "高相关。可学讲自我价值如何和可控条件连接，勿用作劳动或法律判断。"
+    },
+    {
+      "id": "YTR-20261215-01/B15",
+      "platform": "youtube",
+      "title": "How to handle big feelings at work with Ethan Kross | Fixable",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-15/DR-20261215-01/youtube.md#y15",
+      "source": "https://www.youtube.com/watch?v=SjB6mm1pUUY",
+      "evidence": "https://www.ted.com/podcasts/how-to-handle-big-feelings-at-work-with-ethan-kross-transcript",
+      "fully_read_text": false,
+      "observed_at": "2026-12-15T03:23:45+08:00",
+      "original_metrics": {
+        "views": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "likes": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "saves": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "impressions": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "retention": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        }
+      },
+      "indexed_observations": {
+        "source": "https://www.youtube.com/watch?v=SjB6mm1pUUY",
+        "retrieved_at": "2026-12-15T03:23:45+08:00",
+        "index_crawl_age": "4 days ago",
+        "views_raw": "587",
+        "likes_raw": "13",
+        "precision": "来源于 YouTube 作品索引缓存，原生观察确切时刻未知"
+      },
+      "baseline": null,
+      "performance": "待判断。没有实时原生观测和同频道、同形式、相近年龄窗口的可比基线。",
+      "ip_fit": "高相关。只学表达方式和观察思路。"
+    },
+    {
+      "id": "YTR-20261215-01/B16",
+      "platform": "youtube",
+      "title": "How to stay sane and still be successful at work (w/ Guy Winch) | How to Be a Better Human",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-15/DR-20261215-01/youtube.md#y16",
+      "source": "https://www.youtube.com/watch?v=SACL9dOTcmg",
+      "evidence": "https://www.ted.com/podcasts/your-job-or-your-sanity-how-to-not-lose-both-w-guy-winch-transcript",
+      "fully_read_text": false,
+      "observed_at": "2026-12-15T03:23:45+08:00",
+      "original_metrics": {
+        "views": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "likes": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "saves": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "impressions": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "retention": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        }
+      },
+      "indexed_observations": {
+        "source": "https://www.youtube.com/watch?v=SACL9dOTcmg",
+        "retrieved_at": "2026-12-15T03:23:45+08:00",
+        "index_crawl_age": "2 months ago",
+        "views_raw": "1157",
+        "likes_raw": "20",
+        "precision": "来源于 YouTube 作品索引缓存，原生观察确切时刻未知"
+      },
+      "baseline": null,
+      "performance": "待判断。没有实时原生观测和同频道、同形式、相近年龄窗口的可比基线。",
+      "ip_fit": "高相关。只学如何使感受可描述；不据个别案例推断健康风险。"
+    },
+    {
+      "id": "YTR-20261215-01/B17",
+      "platform": "youtube",
+      "title": "How to Navigate Menopause & Perimenopause for Maximum Health & Vitality | Dr. Mary Claire Haver",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-15/DR-20261215-01/youtube.md#y17",
+      "source": "https://www.youtube.com/watch?v=6P8hrzjnetU",
+      "evidence": "https://www.hubermanlab.com/episode/dr-mary-claire-haver-how-to-navigate-menopause-perimenopause-for-maximum-health-vitality",
+      "fully_read_text": false,
+      "observed_at": "2026-12-15T03:23:45+08:00",
+      "original_metrics": {
+        "views": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "likes": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "saves": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "impressions": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "retention": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        }
+      },
+      "indexed_observations": {
+        "source": "https://www.youtube.com/watch?v=6P8hrzjnetU",
+        "retrieved_at": "2026-12-15T03:23:45+08:00",
+        "index_crawl_age": "today",
+        "views_raw": "611201",
+        "likes_raw": "14000",
+        "precision": "来源于 YouTube 作品索引缓存，原生观察确切时刻未知"
+      },
+      "baseline": null,
+      "performance": "待判断。没有实时原生观测和同频道、同形式、相近年龄窗口的可比基线。",
+      "ip_fit": "高相关。只学习如何拆解常见疑问，激素与避孕相关说法需当期核查。"
+    },
+    {
+      "id": "YTR-20261215-01/B18",
+      "platform": "youtube",
+      "title": "Female-Specific Exercise & Nutrition for Health, Performance & Longevity | Dr. Stacy Sims",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-15/DR-20261215-01/youtube.md#y18",
+      "source": "https://www.youtube.com/watch?v=pZX8ikmWvEU",
+      "evidence": "https://www.hubermanlab.com/episode/dr-stacy-sims-female-specific-exercise-nutrition-for-health-performance-longevity",
+      "fully_read_text": false,
+      "observed_at": "2026-12-15T03:23:45+08:00",
+      "original_metrics": {
+        "views": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "likes": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "saves": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "impressions": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "retention": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        }
+      },
+      "indexed_observations": {
+        "source": "https://www.youtube.com/watch?v=pZX8ikmWvEU",
+        "retrieved_at": "2026-12-15T03:23:45+08:00",
+        "index_crawl_age": "today",
+        "views_raw": "2580043",
+        "likes_raw": "51000",
+        "precision": "来源于 YouTube 作品索引缓存，原生观察确切时刻未知"
+      },
+      "baseline": null,
+      "performance": "待判断。没有实时原生观测和同频道、同形式、相近年龄窗口的可比基线。",
+      "ip_fit": "高相关。可学分人群组织问题，强度、饮食量及效果均不沿用。"
+    },
+    {
+      "id": "YTR-20261215-01/B19",
+      "platform": "youtube",
+      "title": "How to Optimize Female Hormone Health for Vitality & Longevity | Dr. Sara Gottfried",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-15/DR-20261215-01/youtube.md#y19",
+      "source": "https://www.youtube.com/watch?v=GVRDGQhoEYQ",
+      "evidence": "https://www.hubermanlab.com/episode/dr-sara-gottfried-how-to-optimize-female-hormone-health-for-vitality-and-longevity",
+      "fully_read_text": false,
+      "observed_at": "2026-12-15T03:23:45+08:00",
+      "original_metrics": {
+        "views": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "likes": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "saves": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "impressions": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "retention": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        }
+      },
+      "indexed_observations": null,
+      "baseline": null,
+      "performance": "待判断。没有实时原生观测和同频道、同形式、相近年龄窗口的可比基线。",
+      "ip_fit": "有条件适配。只借鉴分龄提问，监测、化验和疾病相关主张待核。"
+    },
+    {
+      "id": "YTR-20261215-01/B20",
+      "platform": "youtube",
+      "title": "Essentials: Sleep Toolkit for Optimizing Sleep & Sleep-Wake Timing",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-15/DR-20261215-01/youtube.md#y20",
+      "source": "https://www.youtube.com/watch?v=RTgJSQtvo88",
+      "evidence": "https://www.hubermanlab.com/episode/essentials-sleep-toolkit-for-optimizing-sleep-wake-timing",
+      "fully_read_text": false,
+      "observed_at": "2026-12-15T03:23:45+08:00",
+      "original_metrics": {
+        "views": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "likes": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "saves": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "impressions": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        },
+        "retention": {
+          "value": null,
+          "reason": "当前没有原生作品详情页可实时核对的该字段"
+        }
+      },
+      "indexed_observations": {
+        "source": "https://www.youtube.com/watch?v=RTgJSQtvo88",
+        "retrieved_at": "2026-12-15T03:23:45+08:00",
+        "index_crawl_age": "2 days ago",
+        "views_raw": "146184",
+        "likes_raw": "3700",
+        "precision": "来源于 YouTube 作品索引缓存，原生观察确切时刻未知"
+      },
+      "baseline": null,
+      "performance": "待判断。没有实时原生观测和同频道、同形式、相近年龄窗口的可比基线。",
+      "ip_fit": "中相关。只学情境化解释，光照、咖啡因与作息操作不作为建议。"
+    }
+  ]
+}
