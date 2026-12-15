@@ -5,11 +5,15 @@ repository: https://github.com/lanxichen4134-bit/001-.git
 branch: main
 remote: origin
 visibility: public
-stage: "两平台日研已启用，12 月 15 日小红书 3 条、YouTube 20 条有效"
-last_updated: "2026-12-15"
-last_execution: "Work 云端日研，小红书详情间歇超时，YouTube 同集文字 20 条有效"
-last_remote_verification: "开工固定 SHA 538c785dbcbda452b0421d9bb6dda40da4419376 核实当日归档空缺。成果提交与回读见 Work 回执。"
+stage: "两平台日研已启用，12 月 16 日两平台各 20 条有效"
+last_updated: "2026-12-16"
+last_execution: "Work 云端日研，小红书和 YouTube 各 20 条有效，平台原生计数已核"
+last_remote_verification: "开工固定 SHA d7f3b4b576d45d7d526ff4427e186c2a2551e0bc 核实当日索引空缺。成果提交与回读见 Work 回执。"
 ---
+
+# 2026-12-16｜Work 双平台日研
+
+[当日索引](../Content/研究资料/每日研究/2026-12-16/index.json)登记 DR-20261216-01。小红书 20 条完全核读且有效，19 条新增，1 条追加历史观察。YouTube 20 条有效，6 条有效作品读完正式文字，14 条读到实质片段，全部有原生播放和点赞。两平台缺可比基线。现有 Chat 可从索引读取后台研究成果。
 
 # 2026-12-15｜Work 双平台日研
 

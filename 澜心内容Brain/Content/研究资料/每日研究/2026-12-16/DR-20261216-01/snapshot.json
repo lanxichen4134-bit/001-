@@ -1,0 +1,1890 @@
+{
+  "date": "2026-12-16",
+  "run_id": "DR-20261216-01",
+  "status": "partial",
+  "source_manifest": "澜心内容Brain/Content/研究资料/每日研究/2026-12-16/DR-20261216-01/manifest.json",
+  "stage": {
+    "xiaohongshu": {
+      "status": "complete",
+      "report": "澜心内容Brain/Content/研究资料/每日研究/2026-12-16/DR-20261216-01/xiaohongshu.md",
+      "reason": "20 条有效完整作者文本，含 19 个历史归档外作品与 1 项追加的原生计数。",
+      "discovered": 134,
+      "discovered_unique": 134,
+      "access_attempts": 61,
+      "collected": 61,
+      "deduplicated": 61,
+      "full_read": 27,
+      "full_read_effective": 20,
+      "effective": 20,
+      "graded": 0,
+      "gap": 0,
+      "new_to_checked_archive": 19,
+      "prior_id_observations": 1
+    },
+    "youtube": {
+      "status": "partial",
+      "report": "澜心内容Brain/Content/研究资料/每日研究/2026-12-16/DR-20261216-01/youtube.md",
+      "reason": "20 条有效，6 条有效作品完整核读，14 条有效作品实读正文片段。另有 1 条全文已读但不入池。",
+      "discovered": 63,
+      "discovered_unique": 58,
+      "collected": 26,
+      "deduplicated": 26,
+      "full_read": 7,
+      "full_read_effective": 6,
+      "effective": 20,
+      "graded": 0,
+      "gap": 0,
+      "new_to_checked_archive": 20,
+      "prior_id_observations": 0
+    }
+  },
+  "goal": null,
+  "goal_state": "未收到当期二轮内容目标",
+  "candidates": [
+    {
+      "id": "XHS-20261216-01/CID01",
+      "platform": "xiaohongshu",
+      "title": "女生尿频尿急｜一张排尿日记，查清所有问题",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-16/DR-20261216-01/xiaohongshu.md#x1",
+      "source": "https://www.xiaohongshu.com/explore/6a3a2d8a0000000008002086",
+      "evidence": "https://www.xiaohongshu.com/explore/6a3a2d8a0000000008002086",
+      "fully_read_text": true,
+      "observed_at": "2026-12-16T02:59:15+08:00",
+      "original_metrics": {
+        "likes": {
+          "value": 17,
+          "display_raw": "17",
+          "precision": "原生整数",
+          "source": "https://www.xiaohongshu.com/explore/6a3a2d8a0000000008002086",
+          "observed_at": "2026-12-16T02:59:15+08:00"
+        },
+        "saves": {
+          "value": 23,
+          "display_raw": "23",
+          "precision": "原生整数",
+          "source": "https://www.xiaohongshu.com/explore/6a3a2d8a0000000008002086",
+          "observed_at": "2026-12-16T02:59:15+08:00"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "views": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        }
+      },
+      "baseline": null,
+      "performance": "原生计数可见，缺同账号同形式及相近发布年龄的可比基线，未分级。",
+      "ip_fit": "高相关，适合研究怎样把不适说具体。诊断阈值、病因建议和标题承诺待专业核验。"
+    },
+    {
+      "id": "XHS-20261216-01/CID02",
+      "platform": "xiaohongshu",
+      "title": "夜里总起夜？先别怪肾和喝水多",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-16/DR-20261216-01/xiaohongshu.md#x2",
+      "source": "https://www.xiaohongshu.com/explore/6b1f5c0a000000000b038d14",
+      "evidence": "https://www.xiaohongshu.com/explore/6b1f5c0a000000000b038d14",
+      "fully_read_text": true,
+      "observed_at": "2026-12-16T02:59:22+08:00",
+      "original_metrics": {
+        "likes": {
+          "value": 5,
+          "display_raw": "5",
+          "precision": "原生整数",
+          "source": "https://www.xiaohongshu.com/explore/6b1f5c0a000000000b038d14",
+          "observed_at": "2026-12-16T02:59:22+08:00"
+        },
+        "saves": {
+          "value": 7,
+          "display_raw": "7",
+          "precision": "原生整数",
+          "source": "https://www.xiaohongshu.com/explore/6b1f5c0a000000000b038d14",
+          "observed_at": "2026-12-16T02:59:22+08:00"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "views": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        }
+      },
+      "baseline": null,
+      "performance": "原生计数可见，缺同账号同形式及相近发布年龄的可比基线，未分级。",
+      "ip_fit": "中高相关，学习组织不同情境的方式。数值、自我判断和饮水建议不转用。"
+    },
+    {
+      "id": "XHS-20261216-01/CID03",
+      "platform": "xiaohongshu",
+      "title": "总觉得尿频？先别急着给自己下结论",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-16/DR-20261216-01/xiaohongshu.md#x3",
+      "source": "https://www.xiaohongshu.com/explore/6afec8b7000000001802a0b1",
+      "evidence": "https://www.xiaohongshu.com/explore/6afec8b7000000001802a0b1",
+      "fully_read_text": true,
+      "observed_at": "2026-12-16T02:59:25+08:00",
+      "original_metrics": {
+        "likes": {
+          "value": 1,
+          "display_raw": "1",
+          "precision": "原生整数",
+          "source": "https://www.xiaohongshu.com/explore/6afec8b7000000001802a0b1",
+          "observed_at": "2026-12-16T02:59:25+08:00"
+        },
+        "saves": {
+          "value": 1,
+          "display_raw": "1",
+          "precision": "原生整数",
+          "source": "https://www.xiaohongshu.com/explore/6afec8b7000000001802a0b1",
+          "observed_at": "2026-12-16T02:59:25+08:00"
+        },
+        "comments": {
+          "value": 1,
+          "display_raw": "1",
+          "precision": "原生整数",
+          "source": "https://www.xiaohongshu.com/explore/6afec8b7000000001802a0b1",
+          "observed_at": "2026-12-16T02:59:25+08:00"
+        },
+        "views": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        }
+      },
+      "baseline": null,
+      "performance": "原生计数可见，缺同账号同形式及相近发布年龄的可比基线，未分级。",
+      "ip_fit": "高相关。可学客观记录的表达。个人量表和引用的指南不在本轮复核范围。"
+    },
+    {
+      "id": "XHS-20261216-01/CID04",
+      "platform": "xiaohongshu",
+      "title": "排尿日记模板来了，照着记就行",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-16/DR-20261216-01/xiaohongshu.md#x4",
+      "source": "https://www.xiaohongshu.com/explore/6ad733c200000000260094cd",
+      "evidence": "https://www.xiaohongshu.com/explore/6ad733c200000000260094cd",
+      "fully_read_text": true,
+      "observed_at": "2026-12-16T02:59:30+08:00",
+      "original_metrics": {
+        "likes": {
+          "value": 4,
+          "display_raw": "4",
+          "precision": "原生整数",
+          "source": "https://www.xiaohongshu.com/explore/6ad733c200000000260094cd",
+          "observed_at": "2026-12-16T02:59:30+08:00"
+        },
+        "saves": {
+          "value": 2,
+          "display_raw": "2",
+          "precision": "原生整数",
+          "source": "https://www.xiaohongshu.com/explore/6ad733c200000000260094cd",
+          "observed_at": "2026-12-16T02:59:30+08:00"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "views": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        }
+      },
+      "baseline": null,
+      "performance": "原生计数可见，缺同账号同形式及相近发布年龄的可比基线，未分级。",
+      "ip_fit": "高相关。参考条目层级和问题设计，保留作者商业属性，产品及医疗说法待核。"
+    },
+    {
+      "id": "XHS-20261211-01/CID08",
+      "platform": "xiaohongshu",
+      "title": "更年期出现这些信号立刻就医",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-16/DR-20261216-01/xiaohongshu.md#x5",
+      "source": "https://www.xiaohongshu.com/explore/6b03d69d0000000023011dfc",
+      "evidence": "https://www.xiaohongshu.com/explore/6b03d69d0000000023011dfc",
+      "fully_read_text": true,
+      "observed_at": "2026-12-16T02:59:50+08:00",
+      "original_metrics": {
+        "likes": {
+          "value": 13,
+          "display_raw": "13",
+          "precision": "原生整数",
+          "source": "https://www.xiaohongshu.com/explore/6b03d69d0000000023011dfc",
+          "observed_at": "2026-12-16T02:59:50+08:00"
+        },
+        "saves": {
+          "value": 17,
+          "display_raw": "17",
+          "precision": "原生整数",
+          "source": "https://www.xiaohongshu.com/explore/6b03d69d0000000023011dfc",
+          "observed_at": "2026-12-16T02:59:50+08:00"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "views": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        }
+      },
+      "baseline": null,
+      "performance": "原生计数可见，缺同账号同形式及相近发布年龄的可比基线，未分级。",
+      "ip_fit": "高相关。就医优先级与症状归因需专业审阅。",
+      "prior_observation": {
+        "saves": {
+          "previous": 16,
+          "previous_date": "2026-12-11",
+          "current": 17
+        }
+      }
+    },
+    {
+      "id": "XHS-20261216-01/CID06",
+      "platform": "xiaohongshu",
+      "title": "去更年期门诊，别空手去",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-16/DR-20261216-01/xiaohongshu.md#x6",
+      "source": "https://www.xiaohongshu.com/explore/6afae937000000001802d4d7",
+      "evidence": "https://www.xiaohongshu.com/explore/6afae937000000001802d4d7",
+      "fully_read_text": true,
+      "observed_at": "2026-12-16T02:59:52+08:00",
+      "original_metrics": {
+        "likes": {
+          "value": 10,
+          "display_raw": "10",
+          "precision": "原生整数",
+          "source": "https://www.xiaohongshu.com/explore/6afae937000000001802d4d7",
+          "observed_at": "2026-12-16T02:59:52+08:00"
+        },
+        "saves": {
+          "value": 19,
+          "display_raw": "19",
+          "precision": "原生整数",
+          "source": "https://www.xiaohongshu.com/explore/6afae937000000001802d4d7",
+          "observed_at": "2026-12-16T02:59:52+08:00"
+        },
+        "comments": {
+          "value": 1,
+          "display_raw": "1",
+          "precision": "原生整数",
+          "source": "https://www.xiaohongshu.com/explore/6afae937000000001802d4d7",
+          "observed_at": "2026-12-16T02:59:52+08:00"
+        },
+        "views": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        }
+      },
+      "baseline": null,
+      "performance": "原生计数可见，缺同账号同形式及相近发布年龄的可比基线，未分级。",
+      "ip_fit": "高相关。个人情况与门诊路径不外推，学习结构即可。"
+    },
+    {
+      "id": "XHS-20261216-01/CID07",
+      "platform": "xiaohongshu",
+      "title": "怀疑自己进入更年期，该挂什么科室？",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-16/DR-20261216-01/xiaohongshu.md#x7",
+      "source": "https://www.xiaohongshu.com/explore/6936cbac000000001e035077",
+      "evidence": "https://www.xiaohongshu.com/explore/6936cbac000000001e035077",
+      "fully_read_text": true,
+      "observed_at": "2026-12-16T02:59:56+08:00",
+      "original_metrics": {
+        "likes": {
+          "value": 93,
+          "display_raw": "93",
+          "precision": "原生整数",
+          "source": "https://www.xiaohongshu.com/explore/6936cbac000000001e035077",
+          "observed_at": "2026-12-16T02:59:56+08:00"
+        },
+        "saves": {
+          "value": 71,
+          "display_raw": "71",
+          "precision": "原生整数",
+          "source": "https://www.xiaohongshu.com/explore/6936cbac000000001e035077",
+          "observed_at": "2026-12-16T02:59:56+08:00"
+        },
+        "comments": {
+          "value": 1,
+          "display_raw": "1",
+          "precision": "原生整数",
+          "source": "https://www.xiaohongshu.com/explore/6936cbac000000001e035077",
+          "observed_at": "2026-12-16T02:59:56+08:00"
+        },
+        "views": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        }
+      },
+      "baseline": null,
+      "performance": "原生计数可见，缺同账号同形式及相近发布年龄的可比基线，未分级。",
+      "ip_fit": "高相关。检查项目与判断边界须独立专业审阅。"
+    },
+    {
+      "id": "XHS-20261216-01/CID08",
+      "platform": "xiaohongshu",
+      "title": "更年期挂什么科？挂错科白跑一趟",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-16/DR-20261216-01/xiaohongshu.md#x8",
+      "source": "https://www.xiaohongshu.com/explore/6afd9494000000002b005f70",
+      "evidence": "https://www.xiaohongshu.com/explore/6afd9494000000002b005f70",
+      "fully_read_text": true,
+      "observed_at": "2026-12-16T02:59:59+08:00",
+      "original_metrics": {
+        "likes": {
+          "value": 6,
+          "display_raw": "6",
+          "precision": "原生整数",
+          "source": "https://www.xiaohongshu.com/explore/6afd9494000000002b005f70",
+          "observed_at": "2026-12-16T02:59:59+08:00"
+        },
+        "saves": {
+          "value": 2,
+          "display_raw": "2",
+          "precision": "原生整数",
+          "source": "https://www.xiaohongshu.com/explore/6afd9494000000002b005f70",
+          "observed_at": "2026-12-16T02:59:59+08:00"
+        },
+        "comments": {
+          "value": 1,
+          "display_raw": "1",
+          "precision": "原生整数",
+          "source": "https://www.xiaohongshu.com/explore/6afd9494000000002b005f70",
+          "observed_at": "2026-12-16T02:59:59+08:00"
+        },
+        "views": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        }
+      },
+      "baseline": null,
+      "performance": "原生计数可见，缺同账号同形式及相近发布年龄的可比基线，未分级。",
+      "ip_fit": "高相关。可学如何降低沟通负担。个人病史和具体检查时间不转用。"
+    },
+    {
+      "id": "XHS-20261216-01/CID09",
+      "platform": "xiaohongshu",
+      "title": "积极倾听｜比“会说”更稀缺的能力",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-16/DR-20261216-01/xiaohongshu.md#x9",
+      "source": "https://www.xiaohongshu.com/explore/6b10c61d0000000009014893",
+      "evidence": "https://www.xiaohongshu.com/explore/6b10c61d0000000009014893",
+      "fully_read_text": true,
+      "observed_at": "2026-12-16T03:00:13+08:00",
+      "original_metrics": {
+        "likes": {
+          "value": 2,
+          "display_raw": "2",
+          "precision": "原生整数",
+          "source": "https://www.xiaohongshu.com/explore/6b10c61d0000000009014893",
+          "observed_at": "2026-12-16T03:00:13+08:00"
+        },
+        "saves": {
+          "value": 2,
+          "display_raw": "2",
+          "precision": "原生整数",
+          "source": "https://www.xiaohongshu.com/explore/6b10c61d0000000009014893",
+          "observed_at": "2026-12-16T03:00:13+08:00"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "views": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        }
+      },
+      "baseline": null,
+      "performance": "原生计数可见，缺同账号同形式及相近发布年龄的可比基线，未分级。",
+      "ip_fit": "高相关。学习可理解的沟通示例，附图未作为证据。"
+    },
+    {
+      "id": "XHS-20261216-01/CID10",
+      "platform": "xiaohongshu",
+      "title": "世界五大学习法：学会学习，比努力更重要！",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-16/DR-20261216-01/xiaohongshu.md#x10",
+      "source": "https://www.xiaohongshu.com/explore/6ac050e8000000000202bf59",
+      "evidence": "https://www.xiaohongshu.com/explore/6ac050e8000000000202bf59",
+      "fully_read_text": true,
+      "observed_at": "2026-12-16T03:04:47+08:00",
+      "original_metrics": {
+        "likes": {
+          "value": 389,
+          "display_raw": "389",
+          "source": "https://www.xiaohongshu.com/explore/6ac050e8000000000202bf59",
+          "observed_at": "2026-12-16T03:04:47+08:00",
+          "precision": "原生整数"
+        },
+        "saves": {
+          "value": 458,
+          "display_raw": "458",
+          "source": "https://www.xiaohongshu.com/explore/6ac050e8000000000202bf59",
+          "observed_at": "2026-12-16T03:04:47+08:00",
+          "precision": "原生整数"
+        },
+        "comments": {
+          "value": 4,
+          "display_raw": "4",
+          "source": "https://www.xiaohongshu.com/explore/6ac050e8000000000202bf59",
+          "observed_at": "2026-12-16T03:04:47+08:00",
+          "precision": "原生整数"
+        },
+        "views": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        }
+      },
+      "baseline": null,
+      "performance": "原生计数可见，缺同账号同形式及相近发布年龄的可比基线，未分级。",
+      "ip_fit": "中高相关。可学怎样按不同学习困难组织方法，效果、时间和权威归因未核。"
+    },
+    {
+      "id": "XHS-20261216-01/CID11",
+      "platform": "xiaohongshu",
+      "title": "你以为你在倾听，其实你只是在等待回应",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-16/DR-20261216-01/xiaohongshu.md#x11",
+      "source": "https://www.xiaohongshu.com/explore/6b213f3a00000000150254e2",
+      "evidence": "https://www.xiaohongshu.com/explore/6b213f3a00000000150254e2",
+      "fully_read_text": true,
+      "observed_at": "2026-12-16T03:00:30+08:00",
+      "original_metrics": {
+        "likes": {
+          "value": 1,
+          "display_raw": "1",
+          "precision": "原生整数",
+          "source": "https://www.xiaohongshu.com/explore/6b213f3a00000000150254e2",
+          "observed_at": "2026-12-16T03:00:30+08:00"
+        },
+        "saves": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "views": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        }
+      },
+      "baseline": null,
+      "performance": "原生计数可见，缺同账号同形式及相近发布年龄的可比基线，未分级。",
+      "ip_fit": "高相关。只保留表达结构，原书例句及参与者故事不转载。"
+    },
+    {
+      "id": "XHS-20261216-01/CID12",
+      "platform": "xiaohongshu",
+      "title": "可复制的沟通力",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-16/DR-20261216-01/xiaohongshu.md#x12",
+      "source": "https://www.xiaohongshu.com/explore/6a694ee5000000001003c4cc",
+      "evidence": "https://www.xiaohongshu.com/explore/6a694ee5000000001003c4cc",
+      "fully_read_text": true,
+      "observed_at": "2026-12-16T03:00:32+08:00",
+      "original_metrics": {
+        "likes": {
+          "value": 28,
+          "display_raw": "28",
+          "precision": "原生整数",
+          "source": "https://www.xiaohongshu.com/explore/6a694ee5000000001003c4cc",
+          "observed_at": "2026-12-16T03:00:32+08:00"
+        },
+        "saves": {
+          "value": 29,
+          "display_raw": "29",
+          "precision": "原生整数",
+          "source": "https://www.xiaohongshu.com/explore/6a694ee5000000001003c4cc",
+          "observed_at": "2026-12-16T03:00:32+08:00"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "views": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        }
+      },
+      "baseline": null,
+      "performance": "原生计数可见，缺同账号同形式及相近发布年龄的可比基线，未分级。",
+      "ip_fit": "中高相关。学习第一步怎样落到可核事件，适用范围需结合情境。"
+    },
+    {
+      "id": "XHS-20261216-01/CID13",
+      "platform": "xiaohongshu",
+      "title": "刷手机20分钟嫌短，运动20分钟嫌长",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-16/DR-20261216-01/xiaohongshu.md#x13",
+      "source": "https://www.xiaohongshu.com/explore/6b216ba3000000001201caca",
+      "evidence": "https://www.xiaohongshu.com/explore/6b216ba3000000001201caca",
+      "fully_read_text": true,
+      "observed_at": "2026-12-16T03:00:52+08:00",
+      "original_metrics": {
+        "likes": {
+          "value": 3,
+          "display_raw": "3",
+          "precision": "原生整数",
+          "source": "https://www.xiaohongshu.com/explore/6b216ba3000000001201caca",
+          "observed_at": "2026-12-16T03:00:52+08:00"
+        },
+        "saves": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "views": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        }
+      },
+      "baseline": null,
+      "performance": "原生计数可见，缺同账号同形式及相近发布年龄的可比基线，未分级。",
+      "ip_fit": "高相关。适合研究怎样降低启动门槛。"
+    },
+    {
+      "id": "XHS-20261216-01/CID14",
+      "platform": "xiaohongshu",
+      "title": "一年其实只有36个10天❗️",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-16/DR-20261216-01/xiaohongshu.md#x14",
+      "source": "https://www.xiaohongshu.com/explore/6abf68a0000000001a0279df",
+      "evidence": "https://www.xiaohongshu.com/explore/6abf68a0000000001a0279df",
+      "fully_read_text": true,
+      "observed_at": "2026-12-16T03:00:57+08:00",
+      "original_metrics": {
+        "likes": {
+          "value": 162,
+          "display_raw": "162",
+          "precision": "原生整数",
+          "source": "https://www.xiaohongshu.com/explore/6abf68a0000000001a0279df",
+          "observed_at": "2026-12-16T03:00:57+08:00"
+        },
+        "saves": {
+          "value": 133,
+          "display_raw": "133",
+          "precision": "原生整数",
+          "source": "https://www.xiaohongshu.com/explore/6abf68a0000000001a0279df",
+          "observed_at": "2026-12-16T03:00:57+08:00"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "views": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        }
+      },
+      "baseline": null,
+      "performance": "原生计数可见，缺同账号同形式及相近发布年龄的可比基线，未分级。",
+      "ip_fit": "中高相关。标题是规划思路，未测坚持率。"
+    },
+    {
+      "id": "XHS-20261216-01/CID15",
+      "platform": "xiaohongshu",
+      "title": "中老年女性最值得练的5个「起身能力」动作💜",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-16/DR-20261216-01/xiaohongshu.md#x15",
+      "source": "https://www.xiaohongshu.com/explore/6a80acff000000003301c357",
+      "evidence": "https://www.xiaohongshu.com/explore/6a80acff000000003301c357",
+      "fully_read_text": true,
+      "observed_at": "2026-12-16T03:01:19+08:00",
+      "original_metrics": {
+        "likes": {
+          "value": 14,
+          "display_raw": "14",
+          "precision": "原生整数",
+          "source": "https://www.xiaohongshu.com/explore/6a80acff000000003301c357",
+          "observed_at": "2026-12-16T03:01:19+08:00"
+        },
+        "saves": {
+          "value": 22,
+          "display_raw": "22",
+          "precision": "原生整数",
+          "source": "https://www.xiaohongshu.com/explore/6a80acff000000003301c357",
+          "observed_at": "2026-12-16T03:01:19+08:00"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "views": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        }
+      },
+      "baseline": null,
+      "performance": "原生计数可见，缺同账号同形式及相近发布年龄的可比基线，未分级。",
+      "ip_fit": "高相关。可学把力量目标放到真实生活语境。动作、负荷和适应人群需专业审核。"
+    },
+    {
+      "id": "XHS-20261216-01/CID16",
+      "platform": "xiaohongshu",
+      "title": "什么时候开始训练都不会迟",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-16/DR-20261216-01/xiaohongshu.md#x16",
+      "source": "https://www.xiaohongshu.com/explore/694e8bf9000000001e016bc4",
+      "evidence": "https://www.xiaohongshu.com/explore/694e8bf9000000001e016bc4",
+      "fully_read_text": true,
+      "observed_at": "2026-12-16T03:01:28+08:00",
+      "original_metrics": {
+        "likes": {
+          "value": 188,
+          "display_raw": "188",
+          "precision": "原生整数",
+          "source": "https://www.xiaohongshu.com/explore/694e8bf9000000001e016bc4",
+          "observed_at": "2026-12-16T03:01:28+08:00"
+        },
+        "saves": {
+          "value": 109,
+          "display_raw": "109",
+          "precision": "原生整数",
+          "source": "https://www.xiaohongshu.com/explore/694e8bf9000000001e016bc4",
+          "observed_at": "2026-12-16T03:01:28+08:00"
+        },
+        "comments": {
+          "value": 3,
+          "display_raw": "3",
+          "precision": "原生整数",
+          "source": "https://www.xiaohongshu.com/explore/694e8bf9000000001e016bc4",
+          "observed_at": "2026-12-16T03:01:28+08:00"
+        },
+        "views": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        }
+      },
+      "baseline": null,
+      "performance": "原生计数可见，缺同账号同形式及相近发布年龄的可比基线，未分级。",
+      "ip_fit": "中高相关。作者文字能独立说明活动目的，课程音画未核，医疗收益不外推。"
+    },
+    {
+      "id": "XHS-20261216-01/CID17",
+      "platform": "xiaohongshu",
+      "title": "15 分钟学习复盘 SOP",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-16/DR-20261216-01/xiaohongshu.md#x17",
+      "source": "https://www.xiaohongshu.com/explore/68f06c1e0000000004005068",
+      "evidence": "https://www.xiaohongshu.com/explore/68f06c1e0000000004005068",
+      "fully_read_text": true,
+      "observed_at": "2026-12-16T03:02:14+08:00",
+      "original_metrics": {
+        "likes": {
+          "value": 8,
+          "display_raw": "8",
+          "precision": "原生整数",
+          "source": "https://www.xiaohongshu.com/explore/68f06c1e0000000004005068",
+          "observed_at": "2026-12-16T03:02:14+08:00"
+        },
+        "saves": {
+          "value": 10,
+          "display_raw": "10",
+          "precision": "原生整数",
+          "source": "https://www.xiaohongshu.com/explore/68f06c1e0000000004005068",
+          "observed_at": "2026-12-16T03:02:14+08:00"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "views": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        }
+      },
+      "baseline": null,
+      "performance": "原生计数可见，缺同账号同形式及相近发布年龄的可比基线，未分级。",
+      "ip_fit": "中相关。适用于成人学习方法研究，效率未单独测量。"
+    },
+    {
+      "id": "XHS-20261216-01/CID18",
+      "platform": "xiaohongshu",
+      "title": "复盘 | 12周挑战启动（附实操步骤）",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-16/DR-20261216-01/xiaohongshu.md#x18",
+      "source": "https://www.xiaohongshu.com/explore/68b80367000000001c00420d",
+      "evidence": "https://www.xiaohongshu.com/explore/68b80367000000001c00420d",
+      "fully_read_text": true,
+      "observed_at": "2026-12-16T03:02:15+08:00",
+      "original_metrics": {
+        "likes": {
+          "value": 109,
+          "display_raw": "109",
+          "precision": "原生整数",
+          "source": "https://www.xiaohongshu.com/explore/68b80367000000001c00420d",
+          "observed_at": "2026-12-16T03:02:15+08:00"
+        },
+        "saves": {
+          "value": 91,
+          "display_raw": "91",
+          "precision": "原生整数",
+          "source": "https://www.xiaohongshu.com/explore/68b80367000000001c00420d",
+          "observed_at": "2026-12-16T03:02:15+08:00"
+        },
+        "comments": {
+          "value": 2,
+          "display_raw": "2",
+          "precision": "原生整数",
+          "source": "https://www.xiaohongshu.com/explore/68b80367000000001c00420d",
+          "observed_at": "2026-12-16T03:02:15+08:00"
+        },
+        "views": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        }
+      },
+      "baseline": null,
+      "performance": "原生计数可见，缺同账号同形式及相近发布年龄的可比基线，未分级。",
+      "ip_fit": "中高相关。可学拆解过程，时长与收益不外推。"
+    },
+    {
+      "id": "XHS-20261216-01/CID19",
+      "platform": "xiaohongshu",
+      "title": "试了马斯克的Time Boxing一周⏳精简生活的尽",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-16/DR-20261216-01/xiaohongshu.md#x19",
+      "source": "https://www.xiaohongshu.com/explore/6a60b32e000000000100022b",
+      "evidence": "https://www.xiaohongshu.com/explore/6a60b32e000000000100022b",
+      "fully_read_text": true,
+      "observed_at": "2026-12-16T03:02:16+08:00",
+      "original_metrics": {
+        "likes": {
+          "value": 405,
+          "display_raw": "405",
+          "precision": "原生整数",
+          "source": "https://www.xiaohongshu.com/explore/6a60b32e000000000100022b",
+          "observed_at": "2026-12-16T03:02:16+08:00"
+        },
+        "saves": {
+          "value": 509,
+          "display_raw": "509",
+          "precision": "原生整数",
+          "source": "https://www.xiaohongshu.com/explore/6a60b32e000000000100022b",
+          "observed_at": "2026-12-16T03:02:16+08:00"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "views": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        }
+      },
+      "baseline": null,
+      "performance": "原生计数可见，缺同账号同形式及相近发布年龄的可比基线，未分级。",
+      "ip_fit": "中高相关。作者名人引用与排行未核，保留行为结构。"
+    },
+    {
+      "id": "XHS-20261216-01/CID20",
+      "platform": "xiaohongshu",
+      "title": "每天1小时，半年练出复盘的本事",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-16/DR-20261216-01/xiaohongshu.md#x20",
+      "source": "https://www.xiaohongshu.com/explore/6ade900c000000001802c24e",
+      "evidence": "https://www.xiaohongshu.com/explore/6ade900c000000001802c24e",
+      "fully_read_text": true,
+      "observed_at": "2026-12-16T03:04:53+08:00",
+      "original_metrics": {
+        "likes": {
+          "value": 41,
+          "display_raw": "41",
+          "precision": "原生整数",
+          "source": "https://www.xiaohongshu.com/explore/6ade900c000000001802c24e",
+          "observed_at": "2026-12-16T03:04:53+08:00"
+        },
+        "saves": {
+          "value": 46,
+          "display_raw": "46",
+          "precision": "原生整数",
+          "source": "https://www.xiaohongshu.com/explore/6ade900c000000001802c24e",
+          "observed_at": "2026-12-16T03:04:53+08:00"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "views": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        }
+      },
+      "baseline": null,
+      "performance": "原生计数可见，缺同账号同形式及相近发布年龄的可比基线，未分级。",
+      "ip_fit": "中高相关。学习把感受和事实分开登记，半年安排及效果仅为作者设计。"
+    },
+    {
+      "id": "YTR-20261216-01/A01",
+      "platform": "youtube",
+      "title": "3 things that can cause painful periods - Chen X. Chen",
+      "title_zh": "痛经可能涉及哪些因素",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-16/DR-20261216-01/youtube.md#y1",
+      "source": "https://www.youtube.com/watch?v=NOaeKRft-gc",
+      "evidence": "https://www.ted.com/talks/chen_x_chen_3_things_that_can_cause_painful_periods?view=transcript",
+      "fully_read_text": true,
+      "observed_at": "2026-12-16T03:08:05+08:00",
+      "original_metrics": {
+        "views": {
+          "value": 898000,
+          "display_raw": "898K",
+          "precision": "原生简写约数",
+          "source": "https://www.youtube.com/watch?v=NOaeKRft-gc",
+          "observed_at": "2026-12-16T03:08:05+08:00"
+        },
+        "likes": {
+          "value": 26872,
+          "display_raw": "26872",
+          "precision": "原生整数",
+          "source": "https://www.youtube.com/watch?v=NOaeKRft-gc",
+          "observed_at": "2026-12-16T03:08:05+08:00"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "saves": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "impressions": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "retention": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        }
+      },
+      "baseline": null,
+      "performance": "播放、点赞来自原生作品页。缺同频道同格式、相近时长及相近发布年龄的可比样本，未分级。",
+      "ip_fit": "高相关，学习消除误解与承认差异。原稿药物和疾病机制不转用。"
+    },
+    {
+      "id": "YTR-20261216-01/A02",
+      "platform": "youtube",
+      "title": "How menstruation works - Emma Bryce",
+      "title_zh": "月经周期如何运作",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-16/DR-20261216-01/youtube.md#y2",
+      "source": "https://www.youtube.com/watch?v=ayzN5f3qN8g",
+      "evidence": "https://www.ted.com/talks/emma_bryce_how_menstruation_works?view=transcript",
+      "fully_read_text": true,
+      "observed_at": "2026-12-16T03:09:14+08:00",
+      "original_metrics": {
+        "views": {
+          "value": 2300000,
+          "display_raw": "2.3M",
+          "precision": "原生简写约数",
+          "source": "https://www.youtube.com/watch?v=ayzN5f3qN8g",
+          "observed_at": "2026-12-16T03:09:14+08:00"
+        },
+        "likes": {
+          "value": 35789,
+          "display_raw": "35789",
+          "precision": "原生整数",
+          "source": "https://www.youtube.com/watch?v=ayzN5f3qN8g",
+          "observed_at": "2026-12-16T03:08:04+08:00"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "saves": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "impressions": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "retention": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        }
+      },
+      "baseline": null,
+      "performance": "播放、点赞来自原生作品页。缺同频道同格式、相近时长及相近发布年龄的可比样本，未分级。",
+      "ip_fit": "高相关。学习时间轴组织，具体数字和临床适用需核。"
+    },
+    {
+      "id": "YTR-20261216-01/A03",
+      "platform": "youtube",
+      "title": "Do you really need to take 10,000 steps a day? - Shannon Odell",
+      "title_zh": "每天一定要走一万步吗",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-16/DR-20261216-01/youtube.md#y3",
+      "source": "https://www.youtube.com/watch?v=eEWa7cpiyD8",
+      "evidence": "https://www.ted.com/talks/shannon_odell_do_you_really_need_to_take_10_000_steps_a_day?view=transcript",
+      "fully_read_text": true,
+      "observed_at": "2026-12-16T03:08:05+08:00",
+      "original_metrics": {
+        "views": {
+          "value": 10000000,
+          "display_raw": "10M",
+          "precision": "原生简写约数",
+          "source": "https://www.youtube.com/watch?v=eEWa7cpiyD8",
+          "observed_at": "2026-12-16T03:08:05+08:00"
+        },
+        "likes": {
+          "value": 271120,
+          "display_raw": "271120",
+          "precision": "原生整数",
+          "source": "https://www.youtube.com/watch?v=eEWa7cpiyD8",
+          "observed_at": "2026-12-16T03:08:05+08:00"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "saves": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "impressions": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "retention": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        }
+      },
+      "baseline": null,
+      "performance": "播放、点赞来自原生作品页。缺同频道同格式、相近时长及相近发布年龄的可比样本，未分级。",
+      "ip_fit": "高相关。学习如何用故事解释行动起点。健康效果与步数目标需另核。"
+    },
+    {
+      "id": "YTR-20261216-01/A04",
+      "platform": "youtube",
+      "title": "Why sitting is bad for you - Murat Dalkilinç",
+      "title_zh": "科学短片怎样解释久坐",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-16/DR-20261216-01/youtube.md#y4",
+      "source": "https://www.youtube.com/watch?v=wUEl8KrMz14",
+      "evidence": "https://www.ted.com/talks/murat_dalkilinc_why_sitting_is_bad_for_you?view=transcript",
+      "fully_read_text": true,
+      "observed_at": "2026-12-16T03:08:14+08:00",
+      "original_metrics": {
+        "views": {
+          "value": 9500000,
+          "display_raw": "9.5M",
+          "precision": "原生简写约数",
+          "source": "https://www.youtube.com/watch?v=wUEl8KrMz14",
+          "observed_at": "2026-12-16T03:08:14+08:00"
+        },
+        "likes": {
+          "value": 213252,
+          "display_raw": "213252",
+          "precision": "原生整数",
+          "source": "https://www.youtube.com/watch?v=wUEl8KrMz14",
+          "observed_at": "2026-12-16T03:08:14+08:00"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "saves": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "impressions": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "retention": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        }
+      },
+      "baseline": null,
+      "performance": "播放、点赞来自原生作品页。缺同频道同格式、相近时长及相近发布年龄的可比样本，未分级。",
+      "ip_fit": "高相关。只学习从受众当下场景切入，疾病统计和因果主张需当期复核。"
+    },
+    {
+      "id": "YTR-20261216-01/U05",
+      "platform": "youtube",
+      "title": "Our dangerous obsession with perfectionism is getting worse | Thomas Curran",
+      "title_zh": "完美主义压力为何越来越突出",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-16/DR-20261216-01/youtube.md#y5",
+      "source": "https://www.youtube.com/watch?v=lFG1b1-EsW8",
+      "evidence": "https://www.ted.com/talks/thomas_curran_our_dangerous_obsession_with_perfectionism_is_getting_worse?view=transcript",
+      "fully_read_text": false,
+      "observed_at": "2026-12-16T03:08:13+08:00",
+      "original_metrics": {
+        "views": {
+          "value": 270000,
+          "display_raw": "270K",
+          "precision": "原生简写约数",
+          "source": "https://www.youtube.com/watch?v=lFG1b1-EsW8",
+          "observed_at": "2026-12-16T03:08:13+08:00"
+        },
+        "likes": {
+          "value": 7063,
+          "display_raw": "7063",
+          "precision": "原生整数",
+          "source": "https://www.youtube.com/watch?v=lFG1b1-EsW8",
+          "observed_at": "2026-12-16T03:08:13+08:00"
+        },
+        "comments": {
+          "value": 289,
+          "display_raw": "289",
+          "precision": "原生整数",
+          "source": "https://www.youtube.com/watch?v=lFG1b1-EsW8",
+          "observed_at": "2026-12-16T03:08:13+08:00"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "saves": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "impressions": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "retention": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        }
+      },
+      "baseline": null,
+      "performance": "播放、点赞来自原生作品页。缺同频道同格式、相近时长及相近发布年龄的可比样本，未分级。",
+      "ip_fit": "中高相关。可学识别自我要求的日常说法，勿以单一体验诊断。"
+    },
+    {
+      "id": "YTR-20261216-01/B06",
+      "platform": "youtube",
+      "title": "Why you should make useless things | Simone Giertz",
+      "title_zh": "做一些未必有用的东西",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-16/DR-20261216-01/youtube.md#y6",
+      "source": "https://www.youtube.com/watch?v=c0bsKc4tiuY",
+      "evidence": "https://www.ted.com/talks/simone_giertz_why_you_should_make_useless_things?view=transcript",
+      "fully_read_text": false,
+      "observed_at": "2026-12-16T03:08:12+08:00",
+      "original_metrics": {
+        "views": {
+          "value": 3300000,
+          "display_raw": "3.3M",
+          "precision": "原生简写约数",
+          "source": "https://www.youtube.com/watch?v=c0bsKc4tiuY",
+          "observed_at": "2026-12-16T03:08:12+08:00"
+        },
+        "likes": {
+          "value": 138131,
+          "display_raw": "138131",
+          "precision": "原生整数",
+          "source": "https://www.youtube.com/watch?v=c0bsKc4tiuY",
+          "observed_at": "2026-12-16T03:08:12+08:00"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "saves": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "impressions": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "retention": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        }
+      },
+      "baseline": null,
+      "performance": "播放、点赞来自原生作品页。缺同频道同格式、相近时长及相近发布年龄的可比样本，未分级。",
+      "ip_fit": "中高相关。学习怎样让尝试本身有可观察成果。表现变化是讲者经验。"
+    },
+    {
+      "id": "YTR-20261216-01/B07",
+      "platform": "youtube",
+      "title": "We don't \"move on\" from grief. We move forward with it | Nora McInerny | TED",
+      "title_zh": "带着哀伤继续生活",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-16/DR-20261216-01/youtube.md#y7",
+      "source": "https://www.youtube.com/watch?v=khkJkR-ipfw",
+      "evidence": "https://www.ted.com/talks/nora_mcinerny_we_don_t_move_on_from_grief_we_move_forward_with_it?view=transcript",
+      "fully_read_text": false,
+      "observed_at": "2026-12-16T03:08:20+08:00",
+      "original_metrics": {
+        "views": {
+          "value": 2200000,
+          "display_raw": "2.2M",
+          "precision": "原生简写约数",
+          "source": "https://www.youtube.com/watch?v=khkJkR-ipfw",
+          "observed_at": "2026-12-16T03:08:20+08:00"
+        },
+        "likes": {
+          "value": 62584,
+          "display_raw": "62584",
+          "precision": "原生整数",
+          "source": "https://www.youtube.com/watch?v=khkJkR-ipfw",
+          "observed_at": "2026-12-16T03:08:20+08:00"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "saves": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "impressions": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "retention": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        }
+      },
+      "baseline": null,
+      "performance": "播放、点赞来自原生作品页。缺同频道同格式、相近时长及相近发布年龄的可比样本，未分级。",
+      "ip_fit": "高相关，只学习支持性对话。保留敏感场景边界，不重述个体遭遇。"
+    },
+    {
+      "id": "YTR-20261216-01/B08",
+      "platform": "youtube",
+      "title": "How to gain control of your free time | Laura Vanderkam | TED",
+      "title_zh": "如何安排自己的可支配时间",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-16/DR-20261216-01/youtube.md#y8",
+      "source": "https://www.youtube.com/watch?v=n3kNlFMXslo",
+      "evidence": "https://www.ted.com/talks/laura_vanderkam_how_to_gain_control_of_your_free_time?view=transcript",
+      "fully_read_text": false,
+      "observed_at": "2026-12-16T03:08:20+08:00",
+      "original_metrics": {
+        "views": {
+          "value": 10000000,
+          "display_raw": "10M",
+          "precision": "原生简写约数",
+          "source": "https://www.youtube.com/watch?v=n3kNlFMXslo",
+          "observed_at": "2026-12-16T03:08:20+08:00"
+        },
+        "likes": {
+          "value": 222193,
+          "display_raw": "222193",
+          "precision": "原生整数",
+          "source": "https://www.youtube.com/watch?v=n3kNlFMXslo",
+          "observed_at": "2026-12-16T03:08:20+08:00"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "saves": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "impressions": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "retention": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        }
+      },
+      "baseline": null,
+      "performance": "播放、点赞来自原生作品页。缺同频道同格式、相近时长及相近发布年龄的可比样本，未分级。",
+      "ip_fit": "高相关。学习如何从零散时间切换到优先级观察。"
+    },
+    {
+      "id": "YTR-20261216-01/U09",
+      "platform": "youtube",
+      "title": "Judy MacDonald Johnston: Prepare for a good end of life",
+      "title_zh": "如何提前谈照护意愿",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-16/DR-20261216-01/youtube.md#y9",
+      "source": "https://www.youtube.com/watch?v=6We_1bXRBOk",
+      "evidence": "https://www.ted.com/talks/judy_macdonald_johnston_prepare_for_a_good_end_of_life?view=transcript",
+      "fully_read_text": false,
+      "observed_at": "2026-12-16T03:08:20+08:00",
+      "original_metrics": {
+        "views": {
+          "value": 98000,
+          "display_raw": "98K",
+          "precision": "原生简写约数",
+          "source": "https://www.youtube.com/watch?v=6We_1bXRBOk",
+          "observed_at": "2026-12-16T03:08:20+08:00"
+        },
+        "likes": {
+          "value": 1188,
+          "display_raw": "1188",
+          "precision": "原生整数",
+          "source": "https://www.youtube.com/watch?v=6We_1bXRBOk",
+          "observed_at": "2026-12-16T03:08:20+08:00"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "saves": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "impressions": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "retention": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        }
+      },
+      "baseline": null,
+      "performance": "播放、点赞来自原生作品页。缺同频道同格式、相近时长及相近发布年龄的可比样本，未分级。",
+      "ip_fit": "有条件适配。学习尊重选择与资源组织。法律文件、医疗环节和个案细节不迁移。"
+    },
+    {
+      "id": "YTR-20261216-01/U10",
+      "platform": "youtube",
+      "title": "The secrets of learning a new language | Lýdia Machová | TED",
+      "title_zh": "学习新语言的不同起步方式",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-16/DR-20261216-01/youtube.md#y10",
+      "source": "https://www.youtube.com/watch?v=o_XVt5rdpFY",
+      "evidence": "https://www.ted.com/talks/lydia_machova_the_secrets_of_learning_a_new_language?view=transcript",
+      "fully_read_text": false,
+      "observed_at": "2026-12-16T03:08:27+08:00",
+      "original_metrics": {
+        "views": {
+          "value": 12000000,
+          "display_raw": "12M",
+          "precision": "原生简写约数",
+          "source": "https://www.youtube.com/watch?v=o_XVt5rdpFY",
+          "observed_at": "2026-12-16T03:08:27+08:00"
+        },
+        "likes": {
+          "value": 403954,
+          "display_raw": "403954",
+          "precision": "原生整数",
+          "source": "https://www.youtube.com/watch?v=o_XVt5rdpFY",
+          "observed_at": "2026-12-16T03:08:27+08:00"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "saves": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "impressions": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "retention": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        }
+      },
+      "baseline": null,
+      "performance": "播放、点赞来自原生作品页。缺同频道同格式、相近时长及相近发布年龄的可比样本，未分级。",
+      "ip_fit": "中高相关。学习对比式展示成年人重启学习。"
+    },
+    {
+      "id": "YTR-20261216-01/B11",
+      "platform": "youtube",
+      "title": "Why It’s So Hard to Listen When You Disagree | Emily Kasriel | TED",
+      "title_zh": "在意见不合时为什么难以倾听",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-16/DR-20261216-01/youtube.md#y11",
+      "source": "https://www.youtube.com/watch?v=Pba4OZjn3cY",
+      "evidence": "https://www.ted.com/talks/emily_kasriel_why_it_s_so_hard_to_listen_when_you_disagree?view=transcript",
+      "fully_read_text": false,
+      "observed_at": "2026-12-16T03:09:14+08:00",
+      "original_metrics": {
+        "views": {
+          "value": 138000,
+          "display_raw": "138K",
+          "precision": "原生简写约数",
+          "source": "https://www.youtube.com/watch?v=Pba4OZjn3cY",
+          "observed_at": "2026-12-16T03:09:14+08:00"
+        },
+        "likes": {
+          "value": 1295,
+          "display_raw": "1295",
+          "precision": "原生整数",
+          "source": "https://www.youtube.com/watch?v=Pba4OZjn3cY",
+          "observed_at": "2026-12-16T03:08:26+08:00"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "saves": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "impressions": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "retention": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        }
+      },
+      "baseline": null,
+      "performance": "播放、点赞来自原生作品页。缺同频道同格式、相近时长及相近发布年龄的可比样本，未分级。",
+      "ip_fit": "高相关。适于研究倾听方式及适用边界。原例中的涉政治情境不转用。"
+    },
+    {
+      "id": "YTR-20261216-01/U12",
+      "platform": "youtube",
+      "title": "Anne-Marie Slaughter: Can we all \"have it all\"?",
+      "title_zh": "工作和家庭怎样兼顾",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-16/DR-20261216-01/youtube.md#y12",
+      "source": "https://www.youtube.com/watch?v=tH5iEf9oxaI",
+      "evidence": "https://www.ted.com/talks/anne_marie_slaughter_can_we_all_have_it_all?view=transcript",
+      "fully_read_text": false,
+      "observed_at": "2026-12-16T03:08:26+08:00",
+      "original_metrics": {
+        "views": {
+          "value": 189000,
+          "display_raw": "189K",
+          "precision": "原生简写约数",
+          "source": "https://www.youtube.com/watch?v=tH5iEf9oxaI",
+          "observed_at": "2026-12-16T03:08:26+08:00"
+        },
+        "likes": {
+          "value": 2046,
+          "display_raw": "2046",
+          "precision": "原生整数",
+          "source": "https://www.youtube.com/watch?v=tH5iEf9oxaI",
+          "observed_at": "2026-12-16T03:08:26+08:00"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "saves": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "impressions": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "retention": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        }
+      },
+      "baseline": null,
+      "performance": "播放、点赞来自原生作品页。缺同频道同格式、相近时长及相近发布年龄的可比样本，未分级。",
+      "ip_fit": "高相关。可学区分个人选择和外部条件，旧调查与个案不外推。"
+    },
+    {
+      "id": "YTR-20261216-01/U13",
+      "platform": "youtube",
+      "title": "The Secret to a Happy Life — Lessons from 8 Decades of Research | Robert Waldinger | TED",
+      "title_zh": "八十余年研究如何讨论关系与幸福",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-16/DR-20261216-01/youtube.md#y13",
+      "source": "https://www.youtube.com/watch?v=IStsehNAOL8",
+      "evidence": "https://www.ted.com/talks/robert_waldinger_the_secret_to_a_happy_life_lessons_from_8_decades_of_research?view=transcript",
+      "fully_read_text": false,
+      "observed_at": "2026-12-16T03:09:14+08:00",
+      "original_metrics": {
+        "views": {
+          "value": 1100000,
+          "display_raw": "1.1M",
+          "precision": "原生简写约数",
+          "source": "https://www.youtube.com/watch?v=IStsehNAOL8",
+          "observed_at": "2026-12-16T03:09:14+08:00"
+        },
+        "likes": {
+          "value": 20805,
+          "display_raw": "20805",
+          "precision": "原生整数",
+          "source": "https://www.youtube.com/watch?v=IStsehNAOL8",
+          "observed_at": "2026-12-16T03:08:39+08:00"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "saves": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "impressions": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "retention": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        }
+      },
+      "baseline": null,
+      "performance": "播放、点赞来自原生作品页。缺同频道同格式、相近时长及相近发布年龄的可比样本，未分级。",
+      "ip_fit": "中高相关。学习怎样用生活情境说明关系支持，研究解释不直接外推。"
+    },
+    {
+      "id": "YTR-20261216-01/U14",
+      "platform": "youtube",
+      "title": "Do You Really Need 8 Hours of Sleep Every Night? | Body Stuff with Dr. Jen Gunter | TED",
+      "title_zh": "睡眠时长一定要八小时吗",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-16/DR-20261216-01/youtube.md#y14",
+      "source": "https://www.youtube.com/watch?v=fQUeDdaVoWo",
+      "evidence": "https://www.ted.com/talks/jen_gunter_do_you_really_need_8_hours_of_sleep_every_night?view=transcript",
+      "fully_read_text": false,
+      "observed_at": "2026-12-16T03:09:20+08:00",
+      "original_metrics": {
+        "views": {
+          "value": 4600000,
+          "display_raw": "4.6M",
+          "precision": "原生简写约数",
+          "source": "https://www.youtube.com/watch?v=fQUeDdaVoWo",
+          "observed_at": "2026-12-16T03:09:20+08:00"
+        },
+        "likes": {
+          "value": 120120,
+          "display_raw": "120120",
+          "precision": "原生整数",
+          "source": "https://www.youtube.com/watch?v=fQUeDdaVoWo",
+          "observed_at": "2026-12-16T03:08:39+08:00"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "saves": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "impressions": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "retention": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        }
+      },
+      "baseline": null,
+      "performance": "播放、点赞来自原生作品页。缺同频道同格式、相近时长及相近发布年龄的可比样本，未分级。",
+      "ip_fit": "高相关。学习呈现担忧与数字边界，未作为失眠治疗建议。"
+    },
+    {
+      "id": "YTR-20261216-01/U15",
+      "platform": "youtube",
+      "title": "All it takes is 10 mindful minutes | Andy Puddicombe | TED",
+      "title_zh": "十分钟正念体验怎样讲清楚",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-16/DR-20261216-01/youtube.md#y15",
+      "source": "https://www.youtube.com/watch?v=qzR62JJCMBQ",
+      "evidence": "https://www.ted.com/talks/andy_puddicombe_all_it_takes_is_10_mindful_minutes?view=transcript",
+      "fully_read_text": false,
+      "observed_at": "2026-12-16T03:08:39+08:00",
+      "original_metrics": {
+        "views": {
+          "value": 5600000,
+          "display_raw": "5.6M",
+          "precision": "原生简写约数",
+          "source": "https://www.youtube.com/watch?v=qzR62JJCMBQ",
+          "observed_at": "2026-12-16T03:08:39+08:00"
+        },
+        "likes": {
+          "value": 109678,
+          "display_raw": "109678",
+          "precision": "原生整数",
+          "source": "https://www.youtube.com/watch?v=qzR62JJCMBQ",
+          "observed_at": "2026-12-16T03:08:39+08:00"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "saves": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "impressions": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "retention": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        }
+      },
+      "baseline": null,
+      "performance": "播放、点赞来自原生作品页。缺同频道同格式、相近时长及相近发布年龄的可比样本，未分级。",
+      "ip_fit": "中相关。学习低门槛提问，健康成效与心理比例待核。"
+    },
+    {
+      "id": "YTR-20261216-01/U16",
+      "platform": "youtube",
+      "title": "What Sitting All Day Does to Your Brain and Body | Keith Diaz | TED",
+      "title_zh": "整天坐着会怎样影响身心体验",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-16/DR-20261216-01/youtube.md#y16",
+      "source": "https://www.youtube.com/watch?v=rKgtm81yi94",
+      "evidence": "https://www.ted.com/talks/keith_diaz_what_sitting_all_day_does_to_your_brain_and_body?view=transcript",
+      "fully_read_text": false,
+      "observed_at": "2026-12-16T03:09:20+08:00",
+      "original_metrics": {
+        "views": {
+          "value": 830000,
+          "display_raw": "830K",
+          "precision": "原生简写约数",
+          "source": "https://www.youtube.com/watch?v=rKgtm81yi94",
+          "observed_at": "2026-12-16T03:09:20+08:00"
+        },
+        "likes": {
+          "value": 19812,
+          "display_raw": "19812",
+          "precision": "原生整数",
+          "source": "https://www.youtube.com/watch?v=rKgtm81yi94",
+          "observed_at": "2026-12-16T03:08:46+08:00"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "saves": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "impressions": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "retention": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        }
+      },
+      "baseline": null,
+      "performance": "播放、点赞来自原生作品页。缺同频道同格式、相近时长及相近发布年龄的可比样本，未分级。",
+      "ip_fit": "高相关。可学用工作场景解释活动习惯。研究数字与因果需复核。"
+    },
+    {
+      "id": "YTR-20261216-01/A17",
+      "platform": "youtube",
+      "title": "Mayo Clinic Minute: What women should know about osteoporosis risk",
+      "title_zh": "女性了解骨质疏松风险的短片",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-16/DR-20261216-01/youtube.md#y17",
+      "source": "https://www.youtube.com/watch?v=DFcdo2e52qs",
+      "evidence": "https://newsnetwork.mayoclinic.org/n7-mcnn/7bcc9724adf7b803/uploads/2022/04/Mayo-Clinic-Minute_What-women-should-know-about-osteoporosis-risk.pdf",
+      "fully_read_text": true,
+      "observed_at": "2026-12-16T03:08:46+08:00",
+      "original_metrics": {
+        "views": {
+          "value": 9700,
+          "display_raw": "9.7K",
+          "precision": "原生简写约数",
+          "source": "https://www.youtube.com/watch?v=DFcdo2e52qs",
+          "observed_at": "2026-12-16T03:08:46+08:00"
+        },
+        "likes": {
+          "value": 69,
+          "display_raw": "69",
+          "precision": "原生整数",
+          "source": "https://www.youtube.com/watch?v=DFcdo2e52qs",
+          "observed_at": "2026-12-16T03:08:46+08:00"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "saves": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "impressions": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "retention": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        }
+      },
+      "baseline": null,
+      "performance": "播放、点赞来自原生作品页。缺同频道同格式、相近时长及相近发布年龄的可比样本，未分级。",
+      "ip_fit": "高相关。只研究解释框架，筛查年龄、剂量和人群差异需当期专业核验。"
+    },
+    {
+      "id": "YTR-20261216-01/A18",
+      "platform": "youtube",
+      "title": "Mayo Clinic Minute: Aging and the benefits of exercising",
+      "title_zh": "随着年龄增长，如何谈日常活动",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-16/DR-20261216-01/youtube.md#y18",
+      "source": "https://www.youtube.com/watch?v=rv4w-oFrs6c",
+      "evidence": "https://newsnetwork.mayoclinic.org/n7-mcnn/7bcc9724adf7b803/uploads/2024/01/SCRIPT-MCM-Aging-and-the-benefits-of-exercising.pdf",
+      "fully_read_text": true,
+      "observed_at": "2026-12-16T03:08:52+08:00",
+      "original_metrics": {
+        "views": {
+          "value": 5100,
+          "display_raw": "5.1K",
+          "precision": "原生简写约数",
+          "source": "https://www.youtube.com/watch?v=rv4w-oFrs6c",
+          "observed_at": "2026-12-16T03:08:52+08:00"
+        },
+        "likes": {
+          "value": 85,
+          "display_raw": "85",
+          "precision": "原生整数",
+          "source": "https://www.youtube.com/watch?v=rv4w-oFrs6c",
+          "observed_at": "2026-12-16T03:08:52+08:00"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "saves": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "impressions": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "retention": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        }
+      },
+      "baseline": null,
+      "performance": "播放、点赞来自原生作品页。缺同频道同格式、相近时长及相近发布年龄的可比样本，未分级。",
+      "ip_fit": "高相关。学习短片怎样分清常规活动与刻意训练，不直接采用专业剂量或效果结论。"
+    },
+    {
+      "id": "YTR-20261216-01/B19",
+      "platform": "youtube",
+      "title": "How to track your menopause symptoms | Dr. Sarah Berry and Tamsen Fadal",
+      "title_zh": "如何记录围绝经期体验",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-16/DR-20261216-01/youtube.md#y19",
+      "source": "https://www.youtube.com/watch?v=DvT6NNpwA0I",
+      "evidence": "https://zoe.com/learn/track-your-menopause-symptoms",
+      "fully_read_text": false,
+      "observed_at": "2026-12-16T03:09:28+08:00",
+      "original_metrics": {
+        "views": {
+          "value": 31365,
+          "display_raw": "31365",
+          "precision": "原生整数",
+          "source": "https://www.youtube.com/watch?v=DvT6NNpwA0I",
+          "observed_at": "2026-12-16T03:09:28+08:00"
+        },
+        "likes": {
+          "value": 710,
+          "display_raw": "710",
+          "precision": "原生整数",
+          "source": "https://www.youtube.com/watch?v=DvT6NNpwA0I",
+          "observed_at": "2026-12-16T03:08:52+08:00"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "saves": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "impressions": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "retention": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        }
+      },
+      "baseline": null,
+      "performance": "播放、点赞来自原生作品页。缺同频道同格式、相近时长及相近发布年龄的可比样本，未分级。",
+      "ip_fit": "高相关。仅学习怎么组织记录与沟通，机构自有量表及治疗主张待核。"
+    },
+    {
+      "id": "YTR-20261216-01/B20",
+      "platform": "youtube",
+      "title": "Menopause ruins sleep and sex - here’s how to fix it | Dr. Kameelah Phillips and Prof. Sarah Berry",
+      "title_zh": "围绝经期睡眠和亲密生活的访谈",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-16/DR-20261216-01/youtube.md#y20",
+      "source": "https://www.youtube.com/watch?v=RpxwW9aKkhY",
+      "evidence": "https://zoe.com/learn/menopause-sleep-and-sex",
+      "fully_read_text": false,
+      "observed_at": "2026-12-16T03:09:20+08:00",
+      "original_metrics": {
+        "views": {
+          "value": 68000,
+          "display_raw": "68K",
+          "precision": "原生简写约数",
+          "source": "https://www.youtube.com/watch?v=RpxwW9aKkhY",
+          "observed_at": "2026-12-16T03:09:20+08:00"
+        },
+        "likes": {
+          "value": 1010,
+          "display_raw": "1010",
+          "precision": "原生整数",
+          "source": "https://www.youtube.com/watch?v=RpxwW9aKkhY",
+          "observed_at": "2026-12-16T03:08:47+08:00"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "saves": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "impressions": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        },
+        "retention": {
+          "value": null,
+          "reason": "当次原生详情未显示确切数值或未取得"
+        }
+      },
+      "baseline": null,
+      "performance": "播放、点赞来自原生作品页。缺同频道同格式、相近时长及相近发布年龄的可比样本，未分级。",
+      "ip_fit": "高相关。只关注如何组织可讨论的症状及求助，标题的解决承诺和治疗意见不转用。"
+    }
+  ]
+}
