@@ -1,0 +1,2139 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-19",
+  "run_id": "DR-20261219-01",
+  "status": "partial",
+  "observed_at": "2026-12-19T03:11:18+08:00",
+  "environment": "当前 ChatGPT Work 云端。继承的云端 Chrome 新标签正常打开小红书，出现「我」且可打开公开笔记，复用已有登录。YouTube 原生公开视频及公开计数可读，两条实质正文取自官方字幕面板。未变更平台登录。授权 GitHub 连接的仓库 main 可读并有 push 权限。",
+  "limits": "小红书评论专项及个人主题专项均未启动。各平台按本轮实际正文范围记录。没有可比基线，不分级。没有本轮具体目标，保留全部有效候选，不筛题。仅存公开入口、计数和原创分析。",
+  "rule_ref": "d95b995b1509e7bb8a8685b1ed968bdcab68a15a",
+  "rule_paths": [
+    "AGENTS.md",
+    "澜心内容Brain/Prompts/11_Work每日研究.md",
+    "澜心内容Brain/Prompts/09_Work执行入口.md",
+    "澜心内容Brain/Docs/DAILY_RESEARCH_V1.0.md",
+    "澜心内容Brain/Docs/XIAOHONGSHU_TOPIC_RESEARCH_REFERENCE_V1.0.md",
+    "澜心内容Brain/Docs/XIAOHONGSHU_RESEARCH_TEMPLATES_V2.1.md",
+    "澜心内容Brain/Docs/YOUTUBE_RESEARCH_V1.0.md",
+    "澜心内容Brain/Docs/YOUTUBE_RESEARCH_TEMPLATES_V1.0.md",
+    "澜心内容Brain/Docs/PROJECT_STATE.md",
+    "澜心内容Brain/Docs/SYSTEM_MAP.md",
+    "澜心内容Brain/Docs/DECISIONS.md",
+    "澜心内容Brain/Docs/ONE_SENTENCE_EXECUTION.md",
+    "澜心内容Brain/Docs/RESEARCH_REPORT_STANDARD.md",
+    "澜心内容Brain/Docs/daily_research_check.py",
+    "澜心内容Brain/Docs/framework_tools.py",
+    "澜心内容Brain/Brain/03_表达偏好_voice_style.md",
+    "澜心内容Brain/Brain/04_内容方向_content_direction.md",
+    "澜心内容Brain/Brain/05_目标用户_audience.md",
+    "澜心内容Brain/Brain/07_禁用表达_forbidden_language.md",
+    "澜心内容Brain/Brain/09_语言与金句_language_quotes.md"
+  ],
+  "receipt": "澜心内容Brain/Content/研究资料/每日研究/2026-12-19/DR-20261219-01/receipt.md",
+  "artifacts": [
+    "澜心内容Brain/Content/研究资料/每日研究/2026-12-19/DR-20261219-01/snapshot.json"
+  ],
+  "platforms": {
+    "xiaohongshu": {
+      "status": "complete",
+      "reason": "20 条有效新作品。作者文字完整。部分原生数缺值，缺基线。",
+      "report": "澜心内容Brain/Content/研究资料/每日研究/2026-12-19/DR-20261219-01/xiaohongshu.md",
+      "discovered": 109,
+      "discovered_unique": 109,
+      "collected": 45,
+      "deduplicated": 45,
+      "full_read": 31,
+      "full_read_effective": 20,
+      "effective": 20,
+      "graded": 0,
+      "gap": 0,
+      "new_to_checked_archive": 20,
+      "elapsed_seconds": 170,
+      "elapsed_window": "03:01:08–03:03:58，首末有效详情抽取间墙钟时间，含批次切换"
+    },
+    "youtube": {
+      "status": "partial",
+      "reason": "20 条有效新作品。6 条短片同集稿全文、14 条长访谈实质段落。原生播放 20 条、点赞 18 条可读。",
+      "report": "澜心内容Brain/Content/研究资料/每日研究/2026-12-19/DR-20261219-01/youtube.md",
+      "discovered": 29,
+      "discovered_unique": 29,
+      "collected": 20,
+      "deduplicated": 20,
+      "full_read": 6,
+      "full_read_effective": 6,
+      "effective": 20,
+      "graded": 0,
+      "gap": 0,
+      "new_to_checked_archive": 20,
+      "elapsed_window": "约 03:00–03:11，发现、采集及核读整理总跨度，与小红书用时交叠"
+    }
+  },
+  "candidates": [
+    {
+      "current_goal": null,
+      "comparable_baseline": null,
+      "performance": "待判断。缺同类媒介、账号量级和相近观察窗的可比基线。",
+      "id": "XHS-20261219-01/CID01",
+      "source_id": "6a7f5906000000003301e0ff",
+      "platform": "xiaohongshu",
+      "title": "40+女性晨起10分钟全身活动度训练☀️",
+      "title_zh": "40+女性晨起10分钟全身活动度训练☀️",
+      "author": "Flowwise",
+      "published_at": null,
+      "published_display": "08-27",
+      "observed_at": "2026-12-19T03:01:08+08:00",
+      "topic": "中年活动／晨起",
+      "format": "公开作者文字",
+      "source_url": "https://www.xiaohongshu.com/explore/6a7f5906000000003301e0ff",
+      "evidence_url": "https://www.xiaohongshu.com/explore/6a7f5906000000003301e0ff",
+      "reading_scope": "原生笔记完整作者文字，从首句至文末标签。附图或视频未作通核。",
+      "fully_read_text": true,
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-19/DR-20261219-01/xiaohongshu.md#x1",
+      "metrics": {
+        "likes": {
+          "value": 22,
+          "display_raw": "22",
+          "source": "https://www.xiaohongshu.com/explore/6a7f5906000000003301e0ff",
+          "observed_at": "2026-12-19T03:01:08+08:00",
+          "precision": "原生公开整数"
+        },
+        "saves": {
+          "value": 21,
+          "display_raw": "21",
+          "source": "https://www.xiaohongshu.com/explore/6a7f5906000000003301e0ff",
+          "observed_at": "2026-12-19T03:01:08+08:00",
+          "precision": "原生公开整数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当次原生详情相应计数未显示数字"
+        },
+        "views": {
+          "value": null,
+          "reason": "当次原生详情相应计数未显示数字"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当次原生详情相应计数未显示数字"
+        }
+      },
+      "structure": "以起床的僵紧感切入，按身体区域分时段，最后写动作幅度与暂停的依据。运动量和安全需另核。",
+      "ip_fit": "中年活动／晨起与澜心 IP 日常教育相关。可靠回答和原创制作条件分别待核。",
+      "evidence_limit": "仅使用公开作者表达及公开计数。原作使用去会话参数的入口；如入口需要站内上下文，可按原题复查。"
+    },
+    {
+      "current_goal": null,
+      "comparable_baseline": null,
+      "performance": "待判断。缺同类媒介、账号量级和相近观察窗的可比基线。",
+      "id": "XHS-20261219-01/CID02",
+      "source_id": "6aba3bf3000000001401c3c4",
+      "platform": "xiaohongshu",
+      "title": "存肌肉｜50+女性下肢力量这样练，建议收藏",
+      "title_zh": "存肌肉｜50+女性下肢力量这样练，建议收藏",
+      "author": "Flowwise",
+      "published_at": null,
+      "published_display": "编辑于 09-28",
+      "observed_at": "2026-12-19T03:01:13+08:00",
+      "topic": "中年活动／下肢功能",
+      "format": "公开作者文字",
+      "source_url": "https://www.xiaohongshu.com/explore/6aba3bf3000000001401c3c4",
+      "evidence_url": "https://www.xiaohongshu.com/explore/6aba3bf3000000001401c3c4",
+      "reading_scope": "原生笔记完整作者文字，从首句至文末标签。附图或视频未作通核。",
+      "fully_read_text": true,
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-19/DR-20261219-01/xiaohongshu.md#x2",
+      "metrics": {
+        "likes": {
+          "value": 806,
+          "display_raw": "806",
+          "source": "https://www.xiaohongshu.com/explore/6aba3bf3000000001401c3c4",
+          "observed_at": "2026-12-19T03:01:13+08:00",
+          "precision": "原生公开整数"
+        },
+        "saves": {
+          "value": 1855,
+          "display_raw": "1855",
+          "source": "https://www.xiaohongshu.com/explore/6aba3bf3000000001401c3c4",
+          "observed_at": "2026-12-19T03:01:13+08:00",
+          "precision": "原生公开整数"
+        },
+        "comments": {
+          "value": 16,
+          "display_raw": "16",
+          "source": "https://www.xiaohongshu.com/explore/6aba3bf3000000001401c3c4",
+          "observed_at": "2026-12-19T03:01:13+08:00",
+          "precision": "原生公开整数"
+        },
+        "views": {
+          "value": null,
+          "reason": "当次原生详情相应计数未显示数字"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当次原生详情相应计数未显示数字"
+        }
+      },
+      "structure": "把起身、楼梯和日常搬物转译为练习目的，并补充固定支撑和停止提示。只借功能映射。",
+      "ip_fit": "中年活动／下肢功能与澜心 IP 日常教育相关。可靠回答和原创制作条件分别待核。",
+      "evidence_limit": "仅使用公开作者表达及公开计数。原作使用去会话参数的入口；如入口需要站内上下文，可按原题复查。"
+    },
+    {
+      "current_goal": null,
+      "comparable_baseline": null,
+      "performance": "待判断。缺同类媒介、账号量级和相近观察窗的可比基线。",
+      "id": "XHS-20261219-01/CID03",
+      "source_id": "6a7c4d9a0000000033032b69",
+      "platform": "xiaohongshu",
+      "title": "训练后8分钟全身拉伸｜练完照着做就行🧘‍♀️",
+      "title_zh": "训练后8分钟全身拉伸｜练完照着做就行🧘‍♀️",
+      "author": "Flowwise",
+      "published_at": null,
+      "published_display": "08-12",
+      "observed_at": "2026-12-19T03:01:15+08:00",
+      "topic": "女性运动／恢复",
+      "format": "公开作者文字",
+      "source_url": "https://www.xiaohongshu.com/explore/6a7c4d9a0000000033032b69",
+      "evidence_url": "https://www.xiaohongshu.com/explore/6a7c4d9a0000000033032b69",
+      "reading_scope": "原生笔记完整作者文字，从首句至文末标签。附图或视频未作通核。",
+      "fully_read_text": true,
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-19/DR-20261219-01/xiaohongshu.md#x3",
+      "metrics": {
+        "likes": {
+          "value": 11,
+          "display_raw": "11",
+          "source": "https://www.xiaohongshu.com/explore/6a7c4d9a0000000033032b69",
+          "observed_at": "2026-12-19T03:01:15+08:00",
+          "precision": "原生公开整数"
+        },
+        "saves": {
+          "value": 24,
+          "display_raw": "24",
+          "source": "https://www.xiaohongshu.com/explore/6a7c4d9a0000000033032b69",
+          "observed_at": "2026-12-19T03:01:15+08:00",
+          "precision": "原生公开整数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当次原生详情相应计数未显示数字"
+        },
+        "views": {
+          "value": null,
+          "reason": "当次原生详情相应计数未显示数字"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当次原生详情相应计数未显示数字"
+        }
+      },
+      "structure": "把拉伸编排当作训练收尾，同时讨论休息、营养等恢复因素。训练参数和效应须另审。",
+      "ip_fit": "女性运动／恢复与澜心 IP 日常教育相关。可靠回答和原创制作条件分别待核。",
+      "evidence_limit": "仅使用公开作者表达及公开计数。原作使用去会话参数的入口；如入口需要站内上下文，可按原题复查。"
+    },
+    {
+      "current_goal": null,
+      "comparable_baseline": null,
+      "performance": "待判断。缺同类媒介、账号量级和相近观察窗的可比基线。",
+      "id": "XHS-20261219-01/CID04",
+      "source_id": "6a9808b7000000002902ecb6",
+      "platform": "xiaohongshu",
+      "title": "一个泡沫轴唤醒臀腿｜8个热身动作（细节篇）",
+      "title_zh": "一个泡沫轴唤醒臀腿｜8个热身动作（细节篇）",
+      "author": "瑾瑾健身笔记",
+      "published_at": null,
+      "published_display": "09-02",
+      "observed_at": "2026-12-19T03:01:17+08:00",
+      "topic": "女性运动／热身",
+      "format": "公开作者文字",
+      "source_url": "https://www.xiaohongshu.com/explore/6a9808b7000000002902ecb6",
+      "evidence_url": "https://www.xiaohongshu.com/explore/6a9808b7000000002902ecb6",
+      "reading_scope": "原生笔记完整作者文字，从首句至文末标签。附图或视频未作通核。",
+      "fully_read_text": true,
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-19/DR-20261219-01/xiaohongshu.md#x4",
+      "metrics": {
+        "likes": {
+          "value": 7963,
+          "display_raw": "7963",
+          "source": "https://www.xiaohongshu.com/explore/6a9808b7000000002902ecb6",
+          "observed_at": "2026-12-19T03:01:17+08:00",
+          "precision": "原生公开整数"
+        },
+        "saves": {
+          "value": 9767,
+          "display_raw": "9767",
+          "source": "https://www.xiaohongshu.com/explore/6a9808b7000000002902ecb6",
+          "observed_at": "2026-12-19T03:01:17+08:00",
+          "precision": "原生公开整数"
+        },
+        "comments": {
+          "value": 58,
+          "display_raw": "58",
+          "source": "https://www.xiaohongshu.com/explore/6a9808b7000000002902ecb6",
+          "observed_at": "2026-12-19T03:01:17+08:00",
+          "precision": "原生公开整数"
+        },
+        "views": {
+          "value": null,
+          "reason": "当次原生详情相应计数未显示数字"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当次原生详情相应计数未显示数字"
+        }
+      },
+      "structure": "正文可独立读出如何量力、避免不适及为何还需要热身。原配图动作和个人效果不作研究结论。",
+      "ip_fit": "女性运动／热身与澜心 IP 日常教育相关。可靠回答和原创制作条件分别待核。",
+      "evidence_limit": "仅使用公开作者表达及公开计数。原作使用去会话参数的入口；如入口需要站内上下文，可按原题复查。"
+    },
+    {
+      "current_goal": null,
+      "comparable_baseline": null,
+      "performance": "待判断。缺同类媒介、账号量级和相近观察窗的可比基线。",
+      "id": "XHS-20261219-01/CID05",
+      "source_id": "6a8095d1000000003300be9d",
+      "platform": "xiaohongshu",
+      "title": "进阶版｜中老年女性一周下肢力量训练🔥",
+      "title_zh": "进阶版｜中老年女性一周下肢力量训练🔥",
+      "author": "Flowwise",
+      "published_at": null,
+      "published_display": "08-28",
+      "observed_at": "2026-12-19T03:01:23+08:00",
+      "topic": "女性运动／进阶与恢复",
+      "format": "公开作者文字",
+      "source_url": "https://www.xiaohongshu.com/explore/6a8095d1000000003300be9d",
+      "evidence_url": "https://www.xiaohongshu.com/explore/6a8095d1000000003300be9d",
+      "reading_scope": "原生笔记完整作者文字，从首句至文末标签。附图或视频未作通核。",
+      "fully_read_text": true,
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-19/DR-20261219-01/xiaohongshu.md#x5",
+      "metrics": {
+        "likes": {
+          "value": 44,
+          "display_raw": "44",
+          "source": "https://www.xiaohongshu.com/explore/6a8095d1000000003300be9d",
+          "observed_at": "2026-12-19T03:01:23+08:00",
+          "precision": "原生公开整数"
+        },
+        "saves": {
+          "value": 66,
+          "display_raw": "66",
+          "source": "https://www.xiaohongshu.com/explore/6a8095d1000000003300be9d",
+          "observed_at": "2026-12-19T03:01:23+08:00",
+          "precision": "原生公开整数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当次原生详情相应计数未显示数字"
+        },
+        "views": {
+          "value": null,
+          "reason": "当次原生详情相应计数未显示数字"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当次原生详情相应计数未显示数字"
+        }
+      },
+      "structure": "在训练之间穿插恢复，再用单项变化解释进阶。负荷和动作限制需针对人群复核。",
+      "ip_fit": "女性运动／进阶与恢复与澜心 IP 日常教育相关。可靠回答和原创制作条件分别待核。",
+      "evidence_limit": "仅使用公开作者表达及公开计数。原作使用去会话参数的入口；如入口需要站内上下文，可按原题复查。"
+    },
+    {
+      "current_goal": null,
+      "comparable_baseline": null,
+      "performance": "待判断。缺同类媒介、账号量级和相近观察窗的可比基线。",
+      "id": "XHS-20261219-01/CID06",
+      "source_id": "6b000cbc00000000260137a9",
+      "platform": "xiaohongshu",
+      "title": "尿频尿急不仅是感..染！警惕这5种问题",
+      "title_zh": "尿频尿急不仅是感..染！警惕这5种问题",
+      "author": "省妇幼张艳",
+      "published_at": null,
+      "published_display": "11-23",
+      "observed_at": "2026-12-19T03:01:08+08:00",
+      "topic": "盆底／尿频就医沟通",
+      "format": "公开作者文字",
+      "source_url": "https://www.xiaohongshu.com/explore/6b000cbc00000000260137a9",
+      "evidence_url": "https://www.xiaohongshu.com/explore/6b000cbc00000000260137a9",
+      "reading_scope": "原生笔记完整作者文字，从首句至文末标签。附图或视频未作通核。",
+      "fully_read_text": true,
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-19/DR-20261219-01/xiaohongshu.md#x6",
+      "metrics": {
+        "likes": {
+          "value": 11,
+          "display_raw": "11",
+          "source": "https://www.xiaohongshu.com/explore/6b000cbc00000000260137a9",
+          "observed_at": "2026-12-19T03:01:08+08:00",
+          "precision": "原生公开整数"
+        },
+        "saves": {
+          "value": 4,
+          "display_raw": "4",
+          "source": "https://www.xiaohongshu.com/explore/6b000cbc00000000260137a9",
+          "observed_at": "2026-12-19T03:01:08+08:00",
+          "precision": "原生公开整数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当次原生详情相应计数未显示数字"
+        },
+        "views": {
+          "value": null,
+          "reason": "当次原生详情相应计数未显示数字"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当次原生详情相应计数未显示数字"
+        }
+      },
+      "structure": "将同一困扰拆成不同可能原因，并把常见伴随感受与求助入口分开。不可用作自我判断或检查指令。",
+      "ip_fit": "盆底／尿频就医沟通与澜心 IP 日常教育相关。可靠回答和原创制作条件分别待核。",
+      "evidence_limit": "仅使用公开作者表达及公开计数。原作使用去会话参数的入口；如入口需要站内上下文，可按原题复查。"
+    },
+    {
+      "current_goal": null,
+      "comparable_baseline": null,
+      "performance": "待判断。缺同类媒介、账号量级和相近观察窗的可比基线。",
+      "id": "XHS-20261219-01/CID07",
+      "source_id": "6b19231c000000002903ce78",
+      "platform": "xiaohongshu",
+      "title": "改善尿频尿急，膀胱训练5步照着做",
+      "title_zh": "改善尿频尿急，膀胱训练5步照着做",
+      "author": "泌尿外科杨建昆主任",
+      "published_at": null,
+      "published_display": "12-09",
+      "observed_at": "2026-12-19T03:01:12+08:00",
+      "topic": "盆底／记录与比较",
+      "format": "公开作者文字",
+      "source_url": "https://www.xiaohongshu.com/explore/6b19231c000000002903ce78",
+      "evidence_url": "https://www.xiaohongshu.com/explore/6b19231c000000002903ce78",
+      "reading_scope": "原生笔记完整作者文字，从首句至文末标签。附图或视频未作通核。",
+      "fully_read_text": true,
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-19/DR-20261219-01/xiaohongshu.md#x7",
+      "metrics": {
+        "likes": {
+          "value": 14,
+          "display_raw": "14",
+          "source": "https://www.xiaohongshu.com/explore/6b19231c000000002903ce78",
+          "observed_at": "2026-12-19T03:01:12+08:00",
+          "precision": "原生公开整数"
+        },
+        "saves": {
+          "value": 13,
+          "display_raw": "13",
+          "source": "https://www.xiaohongshu.com/explore/6b19231c000000002903ce78",
+          "observed_at": "2026-12-19T03:01:12+08:00",
+          "precision": "原生公开整数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当次原生详情相应计数未显示数字"
+        },
+        "views": {
+          "value": null,
+          "reason": "当次原生详情相应计数未显示数字"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当次原生详情相应计数未显示数字"
+        }
+      },
+      "structure": "先交代排尿记录如何形成观察起点，再介绍后续支持环节。只学习记录和组织逻辑，个体疗法需专业评估。",
+      "ip_fit": "盆底／记录与比较与澜心 IP 日常教育相关。可靠回答和原创制作条件分别待核。",
+      "evidence_limit": "仅使用公开作者表达及公开计数。原作使用去会话参数的入口；如入口需要站内上下文，可按原题复查。"
+    },
+    {
+      "current_goal": null,
+      "comparable_baseline": null,
+      "performance": "待判断。缺同类媒介、账号量级和相近观察窗的可比基线。",
+      "id": "XHS-20261219-01/CID08",
+      "source_id": "68f0b7a70000000003034ec9",
+      "platform": "xiaohongshu",
+      "title": "喝一点水就想上厕所？女生尿频7大常见原因",
+      "title_zh": "喝一点水就想上厕所？女生尿频7大常见原因",
+      "author": "妇产科荣春红医生",
+      "published_at": "2025-10-16",
+      "published_display": "2025-10-16",
+      "observed_at": "2026-12-19T03:01:18+08:00",
+      "topic": "盆底／就医入口",
+      "format": "公开作者文字",
+      "source_url": "https://www.xiaohongshu.com/explore/68f0b7a70000000003034ec9",
+      "evidence_url": "https://www.xiaohongshu.com/explore/68f0b7a70000000003034ec9",
+      "reading_scope": "原生笔记完整作者文字，从首句至文末标签。附图或视频未作通核。",
+      "fully_read_text": true,
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-19/DR-20261219-01/xiaohongshu.md#x8",
+      "metrics": {
+        "likes": {
+          "value": 460,
+          "display_raw": "460",
+          "source": "https://www.xiaohongshu.com/explore/68f0b7a70000000003034ec9",
+          "observed_at": "2026-12-19T03:01:18+08:00",
+          "precision": "原生公开整数"
+        },
+        "saves": {
+          "value": 229,
+          "display_raw": "229",
+          "source": "https://www.xiaohongshu.com/explore/68f0b7a70000000003034ec9",
+          "observed_at": "2026-12-19T03:01:18+08:00",
+          "precision": "原生公开整数"
+        },
+        "comments": {
+          "value": 5,
+          "display_raw": "5",
+          "source": "https://www.xiaohongshu.com/explore/68f0b7a70000000003034ec9",
+          "observed_at": "2026-12-19T03:01:18+08:00",
+          "precision": "原生公开整数"
+        },
+        "views": {
+          "value": null,
+          "reason": "当次原生详情相应计数未显示数字"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当次原生详情相应计数未显示数字"
+        }
+      },
+      "structure": "用不同情境和伴随信号做横向分类，结尾专门给出转诊提醒。只保留表达结构及医学审查边界。",
+      "ip_fit": "盆底／就医入口与澜心 IP 日常教育相关。可靠回答和原创制作条件分别待核。",
+      "evidence_limit": "仅使用公开作者表达及公开计数。原作使用去会话参数的入口；如入口需要站内上下文，可按原题复查。"
+    },
+    {
+      "current_goal": null,
+      "comparable_baseline": null,
+      "performance": "待判断。缺同类媒介、账号量级和相近观察窗的可比基线。",
+      "id": "XHS-20261219-01/CID09",
+      "source_id": "6a6c30ff000000003301093a",
+      "platform": "xiaohongshu",
+      "title": "女生总尿频？不是喝水多，是这 6 个原因",
+      "title_zh": "女生总尿频？不是喝水多，是这 6 个原因",
+      "author": "盆底修复领军人卫中庆",
+      "published_at": null,
+      "published_display": "07-31",
+      "observed_at": "2026-12-19T03:01:23+08:00",
+      "topic": "盆底／生活影响",
+      "format": "公开作者文字",
+      "source_url": "https://www.xiaohongshu.com/explore/6a6c30ff000000003301093a",
+      "evidence_url": "https://www.xiaohongshu.com/explore/6a6c30ff000000003301093a",
+      "reading_scope": "原生笔记完整作者文字，从首句至文末标签。附图或视频未作通核。",
+      "fully_read_text": true,
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-19/DR-20261219-01/xiaohongshu.md#x9",
+      "metrics": {
+        "likes": {
+          "value": 221,
+          "display_raw": "221",
+          "source": "https://www.xiaohongshu.com/explore/6a6c30ff000000003301093a",
+          "observed_at": "2026-12-19T03:01:23+08:00",
+          "precision": "原生公开整数"
+        },
+        "saves": {
+          "value": 110,
+          "display_raw": "110",
+          "source": "https://www.xiaohongshu.com/explore/6a6c30ff000000003301093a",
+          "observed_at": "2026-12-19T03:01:23+08:00",
+          "precision": "原生公开整数"
+        },
+        "comments": {
+          "value": 5,
+          "display_raw": "5",
+          "source": "https://www.xiaohongshu.com/explore/6a6c30ff000000003301093a",
+          "observed_at": "2026-12-19T03:01:23+08:00",
+          "precision": "原生公开整数"
+        },
+        "views": {
+          "value": null,
+          "reason": "当次原生详情相应计数未显示数字"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当次原生详情相应计数未显示数字"
+        }
+      },
+      "structure": "从睡眠和生活影响引出咨询，按原因列举常见关注点。症状简化归因不能作为就诊判断。",
+      "ip_fit": "盆底／生活影响与澜心 IP 日常教育相关。可靠回答和原创制作条件分别待核。",
+      "evidence_limit": "仅使用公开作者表达及公开计数。原作使用去会话参数的入口；如入口需要站内上下文，可按原题复查。"
+    },
+    {
+      "current_goal": null,
+      "comparable_baseline": null,
+      "performance": "待判断。缺同类媒介、账号量级和相近观察窗的可比基线。",
+      "id": "XHS-20261219-01/CID10",
+      "source_id": "6ad09adc000000000a024b10",
+      "platform": "xiaohongshu",
+      "title": "爸妈健身指南（老年人推荐动作）力量篇",
+      "title_zh": "爸妈健身指南（老年人推荐动作）力量篇",
+      "author": "健康储蓄所",
+      "published_at": null,
+      "published_display": "10-19",
+      "observed_at": "2026-12-19T03:02:17+08:00",
+      "topic": "居家力量／读者指引",
+      "format": "公开作者文字",
+      "source_url": "https://www.xiaohongshu.com/explore/6ad09adc000000000a024b10",
+      "evidence_url": "https://www.xiaohongshu.com/explore/6ad09adc000000000a024b10",
+      "reading_scope": "原生笔记完整作者文字，从首句至文末标签。附图或视频未作通核。",
+      "fully_read_text": true,
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-19/DR-20261219-01/xiaohongshu.md#x10",
+      "metrics": {
+        "likes": {
+          "value": 222,
+          "display_raw": "222",
+          "source": "https://www.xiaohongshu.com/explore/6ad09adc000000000a024b10",
+          "observed_at": "2026-12-19T03:02:17+08:00",
+          "precision": "原生公开整数"
+        },
+        "saves": {
+          "value": 330,
+          "display_raw": "330",
+          "source": "https://www.xiaohongshu.com/explore/6ad09adc000000000a024b10",
+          "observed_at": "2026-12-19T03:02:17+08:00",
+          "precision": "原生公开整数"
+        },
+        "comments": {
+          "value": 7,
+          "display_raw": "7",
+          "source": "https://www.xiaohongshu.com/explore/6ad09adc000000000a024b10",
+          "observed_at": "2026-12-19T03:02:17+08:00",
+          "precision": "原生公开整数"
+        },
+        "views": {
+          "value": null,
+          "reason": "当次原生详情相应计数未显示数字"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当次原生详情相应计数未显示数字"
+        }
+      },
+      "structure": "每个动作依次写用途、环境、完成过程，比较同一种图文结构能否帮助新手定位。固定训练量和疗效未核。",
+      "ip_fit": "居家力量／读者指引与澜心 IP 日常教育相关。可靠回答和原创制作条件分别待核。",
+      "evidence_limit": "仅使用公开作者表达及公开计数。原作使用去会话参数的入口；如入口需要站内上下文，可按原题复查。"
+    },
+    {
+      "current_goal": null,
+      "comparable_baseline": null,
+      "performance": "待判断。缺同类媒介、账号量级和相近观察窗的可比基线。",
+      "id": "XHS-20261219-01/CID11",
+      "source_id": "6b18f19e000000000901c037",
+      "platform": "xiaohongshu",
+      "title": "膝盖不好也能练，更年期居家增肌卡",
+      "title_zh": "膝盖不好也能练，更年期居家增肌卡",
+      "author": "她的悦己研习社",
+      "published_at": null,
+      "published_display": "7天前",
+      "observed_at": "2026-12-19T03:02:36+08:00",
+      "topic": "更年期运动／适配选择",
+      "format": "公开作者文字",
+      "source_url": "https://www.xiaohongshu.com/explore/6b18f19e000000000901c037",
+      "evidence_url": "https://www.xiaohongshu.com/explore/6b18f19e000000000901c037",
+      "reading_scope": "原生笔记完整作者文字，从首句至文末标签。附图或视频未作通核。",
+      "fully_read_text": true,
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-19/DR-20261219-01/xiaohongshu.md#x11",
+      "metrics": {
+        "likes": {
+          "value": 3,
+          "display_raw": "3",
+          "source": "https://www.xiaohongshu.com/explore/6b18f19e000000000901c037",
+          "observed_at": "2026-12-19T03:02:36+08:00",
+          "precision": "原生公开整数"
+        },
+        "saves": {
+          "value": 2,
+          "display_raw": "2",
+          "source": "https://www.xiaohongshu.com/explore/6b18f19e000000000901c037",
+          "observed_at": "2026-12-19T03:02:36+08:00",
+          "precision": "原生公开整数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当次原生详情相应计数未显示数字"
+        },
+        "views": {
+          "value": null,
+          "reason": "当次原生详情相应计数未显示数字"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当次原生详情相应计数未显示数字"
+        }
+      },
+      "structure": "作者正文将常见训练疑问按频次、负荷、动作替代与时间预期连起来。只学习如何标低确定度，未核评论，也未采用其观察。",
+      "ip_fit": "更年期运动／适配选择与澜心 IP 日常教育相关。可靠回答和原创制作条件分别待核。",
+      "evidence_limit": "仅使用公开作者表达及公开计数。原作使用去会话参数的入口；如入口需要站内上下文，可按原题复查。"
+    },
+    {
+      "current_goal": null,
+      "comparable_baseline": null,
+      "performance": "待判断。缺同类媒介、账号量级和相近观察窗的可比基线。",
+      "id": "XHS-20261219-01/CID12",
+      "source_id": "6aff9d34000000001a01df78",
+      "platform": "xiaohongshu",
+      "title": "运动篇｜更年期女性，为什么值得练平板",
+      "title_zh": "运动篇｜更年期女性，为什么值得练平板",
+      "author": "更年期有点甜",
+      "published_at": null,
+      "published_display": "11-21",
+      "observed_at": "2026-12-19T03:02:39+08:00",
+      "topic": "更年期运动／安全边界",
+      "format": "公开作者文字",
+      "source_url": "https://www.xiaohongshu.com/explore/6aff9d34000000001a01df78",
+      "evidence_url": "https://www.xiaohongshu.com/explore/6aff9d34000000001a01df78",
+      "reading_scope": "原生笔记完整作者文字，从首句至文末标签。附图或视频未作通核。",
+      "fully_read_text": true,
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-19/DR-20261219-01/xiaohongshu.md#x12",
+      "metrics": {
+        "likes": {
+          "value": 5,
+          "display_raw": "5",
+          "source": "https://www.xiaohongshu.com/explore/6aff9d34000000001a01df78",
+          "observed_at": "2026-12-19T03:02:39+08:00",
+          "precision": "原生公开整数"
+        },
+        "saves": {
+          "value": 12,
+          "display_raw": "12",
+          "source": "https://www.xiaohongshu.com/explore/6aff9d34000000001a01df78",
+          "observed_at": "2026-12-19T03:02:39+08:00",
+          "precision": "原生公开整数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当次原生详情相应计数未显示数字"
+        },
+        "views": {
+          "value": null,
+          "reason": "当次原生详情相应计数未显示数字"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当次原生详情相应计数未显示数字"
+        }
+      },
+      "structure": "按目的、分步、停止条件组织单动作说明。适合比较安全提醒出现的位置，效果和适用性留待专业核验。",
+      "ip_fit": "更年期运动／安全边界与澜心 IP 日常教育相关。可靠回答和原创制作条件分别待核。",
+      "evidence_limit": "仅使用公开作者表达及公开计数。原作使用去会话参数的入口；如入口需要站内上下文，可按原题复查。"
+    },
+    {
+      "current_goal": null,
+      "comparable_baseline": null,
+      "performance": "待判断。缺同类媒介、账号量级和相近观察窗的可比基线。",
+      "id": "XHS-20261219-01/CID13",
+      "source_id": "6a858c5e0000000029032a15",
+      "platform": "xiaohongshu",
+      "title": "中老年运动养生：适度锻炼，拒绝猛练、硬练",
+      "title_zh": "中老年运动养生：适度锻炼，拒绝猛练、硬练",
+      "author": "老朱聊闲话",
+      "published_at": null,
+      "published_display": "08-19",
+      "observed_at": "2026-12-19T03:02:43+08:00",
+      "topic": "女性运动／强度感受",
+      "format": "公开作者文字",
+      "source_url": "https://www.xiaohongshu.com/explore/6a858c5e0000000029032a15",
+      "evidence_url": "https://www.xiaohongshu.com/explore/6a858c5e0000000029032a15",
+      "reading_scope": "原生笔记完整作者文字，从首句至文末标签。附图或视频未作通核。",
+      "fully_read_text": true,
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-19/DR-20261219-01/xiaohongshu.md#x13",
+      "metrics": {
+        "likes": {
+          "value": 6,
+          "display_raw": "6",
+          "source": "https://www.xiaohongshu.com/explore/6a858c5e0000000029032a15",
+          "observed_at": "2026-12-19T03:02:43+08:00",
+          "precision": "原生公开整数"
+        },
+        "saves": {
+          "value": null,
+          "reason": "当次原生详情相应计数未显示数字"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当次原生详情相应计数未显示数字"
+        },
+        "views": {
+          "value": null,
+          "reason": "当次原生详情相应计数未显示数字"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当次原生详情相应计数未显示数字"
+        }
+      },
+      "structure": "先谈如何描述活动强度，再按运动类型分类，最后保留不适时的判断边界。时长和慢病主张未单独核实。",
+      "ip_fit": "女性运动／强度感受与澜心 IP 日常教育相关。可靠回答和原创制作条件分别待核。",
+      "evidence_limit": "仅使用公开作者表达及公开计数。原作使用去会话参数的入口；如入口需要站内上下文，可按原题复查。"
+    },
+    {
+      "current_goal": null,
+      "comparable_baseline": null,
+      "performance": "待判断。缺同类媒介、账号量级和相近观察窗的可比基线。",
+      "id": "XHS-20261219-01/CID14",
+      "source_id": "6add757a000000002d00416e",
+      "platform": "xiaohongshu",
+      "title": "去看医生前，先整理这5类信息",
+      "title_zh": "去看医生前，先整理这5类信息",
+      "author": "AI小工匠",
+      "published_at": null,
+      "published_display": "10-25",
+      "observed_at": "2026-12-19T03:02:58+08:00",
+      "topic": "更年期／就医准备",
+      "format": "公开作者文字",
+      "source_url": "https://www.xiaohongshu.com/explore/6add757a000000002d00416e",
+      "evidence_url": "https://www.xiaohongshu.com/explore/6add757a000000002d00416e",
+      "reading_scope": "原生笔记完整作者文字，从首句至文末标签。附图或视频未作通核。",
+      "fully_read_text": true,
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-19/DR-20261219-01/xiaohongshu.md#x14",
+      "metrics": {
+        "likes": {
+          "value": 1,
+          "display_raw": "1",
+          "source": "https://www.xiaohongshu.com/explore/6add757a000000002d00416e",
+          "observed_at": "2026-12-19T03:02:58+08:00",
+          "precision": "原生公开整数"
+        },
+        "saves": {
+          "value": 1,
+          "display_raw": "1",
+          "source": "https://www.xiaohongshu.com/explore/6add757a000000002d00416e",
+          "observed_at": "2026-12-19T03:02:58+08:00",
+          "precision": "原生公开整数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当次原生详情相应计数未显示数字"
+        },
+        "views": {
+          "value": null,
+          "reason": "当次原生详情相应计数未显示数字"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当次原生详情相应计数未显示数字"
+        }
+      },
+      "structure": "从现场容易遗漏切入，把时间线、功能影响、用药与既往资料整理成清单。附图注明 AI 生成，不用于真实案例。",
+      "ip_fit": "更年期／就医准备与澜心 IP 日常教育相关。可靠回答和原创制作条件分别待核。",
+      "evidence_limit": "仅使用公开作者表达及公开计数。原作使用去会话参数的入口；如入口需要站内上下文，可按原题复查。"
+    },
+    {
+      "current_goal": null,
+      "comparable_baseline": null,
+      "performance": "待判断。缺同类媒介、账号量级和相近观察窗的可比基线。",
+      "id": "XHS-20261219-01/CID15",
+      "source_id": "6a951b500000000026005a93",
+      "platform": "xiaohongshu",
+      "title": "第一次看更年期门诊，女性需要知道什么？",
+      "title_zh": "第一次看更年期门诊，女性需要知道什么？",
+      "author": "三联生活周刊",
+      "published_at": null,
+      "published_display": "08-31",
+      "observed_at": "2026-12-19T03:03:00+08:00",
+      "topic": "更年期／沟通结构",
+      "format": "公开作者文字",
+      "source_url": "https://www.xiaohongshu.com/explore/6a951b500000000026005a93",
+      "evidence_url": "https://www.xiaohongshu.com/explore/6a951b500000000026005a93",
+      "reading_scope": "原生笔记完整作者文字，从首句至文末标签。附图或视频未作通核。",
+      "fully_read_text": true,
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-19/DR-20261219-01/xiaohongshu.md#x15",
+      "metrics": {
+        "likes": {
+          "value": 157,
+          "display_raw": "157",
+          "source": "https://www.xiaohongshu.com/explore/6a951b500000000026005a93",
+          "observed_at": "2026-12-19T03:03:00+08:00",
+          "precision": "原生公开整数"
+        },
+        "saves": {
+          "value": 192,
+          "display_raw": "192",
+          "source": "https://www.xiaohongshu.com/explore/6a951b500000000026005a93",
+          "observed_at": "2026-12-19T03:03:00+08:00",
+          "precision": "原生公开整数"
+        },
+        "comments": {
+          "value": 3,
+          "display_raw": "3",
+          "source": "https://www.xiaohongshu.com/explore/6a951b500000000026005a93",
+          "observed_at": "2026-12-19T03:03:00+08:00",
+          "precision": "原生公开整数"
+        },
+        "views": {
+          "value": null,
+          "reason": "当次原生详情相应计数未显示数字"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当次原生详情相应计数未显示数字"
+        }
+      },
+      "structure": "对比说得太少与预先下结论两种沟通困难，归结为时间线与最想解决的问题。作者范围陈述未经独立核实。",
+      "ip_fit": "更年期／沟通结构与澜心 IP 日常教育相关。可靠回答和原创制作条件分别待核。",
+      "evidence_limit": "仅使用公开作者表达及公开计数。原作使用去会话参数的入口；如入口需要站内上下文，可按原题复查。"
+    },
+    {
+      "current_goal": null,
+      "comparable_baseline": null,
+      "performance": "待判断。缺同类媒介、账号量级和相近观察窗的可比基线。",
+      "id": "XHS-20261219-01/CID16",
+      "source_id": "69cd11540000000023007f9f",
+      "platform": "xiaohongshu",
+      "title": "看更年期门诊｜提前准备这3句话",
+      "title_zh": "看更年期门诊｜提前准备这3句话",
+      "author": "唐唐的营养慢生活",
+      "published_at": null,
+      "published_display": "04-03",
+      "observed_at": "2026-12-19T03:03:07+08:00",
+      "topic": "更年期／可描述的困扰",
+      "format": "公开作者文字",
+      "source_url": "https://www.xiaohongshu.com/explore/69cd11540000000023007f9f",
+      "evidence_url": "https://www.xiaohongshu.com/explore/69cd11540000000023007f9f",
+      "reading_scope": "原生笔记完整作者文字，从首句至文末标签。附图或视频未作通核。",
+      "fully_read_text": true,
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-19/DR-20261219-01/xiaohongshu.md#x16",
+      "metrics": {
+        "likes": {
+          "value": 4,
+          "display_raw": "4",
+          "source": "https://www.xiaohongshu.com/explore/69cd11540000000023007f9f",
+          "observed_at": "2026-12-19T03:03:07+08:00",
+          "precision": "原生公开整数"
+        },
+        "saves": {
+          "value": 1,
+          "display_raw": "1",
+          "source": "https://www.xiaohongshu.com/explore/69cd11540000000023007f9f",
+          "observed_at": "2026-12-19T03:03:07+08:00",
+          "precision": "原生公开整数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当次原生详情相应计数未显示数字"
+        },
+        "views": {
+          "value": null,
+          "reason": "当次原生详情相应计数未显示数字"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当次原生详情相应计数未显示数字"
+        }
+      },
+      "structure": "把笼统描述拆成时间、频率影响和优先诉求。学习句式类型，示例中的日期与症状数字不存。",
+      "ip_fit": "更年期／可描述的困扰与澜心 IP 日常教育相关。可靠回答和原创制作条件分别待核。",
+      "evidence_limit": "仅使用公开作者表达及公开计数。原作使用去会话参数的入口；如入口需要站内上下文，可按原题复查。"
+    },
+    {
+      "current_goal": null,
+      "comparable_baseline": null,
+      "performance": "待判断。缺同类媒介、账号量级和相近观察窗的可比基线。",
+      "id": "XHS-20261219-01/CID17",
+      "source_id": "6ab3937d000000000200e709",
+      "platform": "xiaohongshu",
+      "title": "久坐办公肩颈酸痛？医生：2个动作快速缓解",
+      "title_zh": "久坐办公肩颈酸痛？医生：2个动作快速缓解",
+      "author": "人民日报健康客户端",
+      "published_at": null,
+      "published_display": "编辑于 09-24",
+      "observed_at": "2026-12-19T03:03:31+08:00",
+      "topic": "职场活动／停止提示",
+      "format": "公开作者文字",
+      "source_url": "https://www.xiaohongshu.com/explore/6ab3937d000000000200e709",
+      "evidence_url": "https://www.xiaohongshu.com/explore/6ab3937d000000000200e709",
+      "reading_scope": "原生笔记完整作者文字，从首句至文末标签。附图或视频未作通核。",
+      "fully_read_text": true,
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-19/DR-20261219-01/xiaohongshu.md#x17",
+      "metrics": {
+        "likes": {
+          "value": 5957,
+          "display_raw": "5957",
+          "source": "https://www.xiaohongshu.com/explore/6ab3937d000000000200e709",
+          "observed_at": "2026-12-19T03:03:31+08:00",
+          "precision": "原生公开整数"
+        },
+        "saves": {
+          "value": 9844,
+          "display_raw": "9844",
+          "source": "https://www.xiaohongshu.com/explore/6ab3937d000000000200e709",
+          "observed_at": "2026-12-19T03:03:31+08:00",
+          "precision": "原生公开整数"
+        },
+        "comments": {
+          "value": 52,
+          "display_raw": "52",
+          "source": "https://www.xiaohongshu.com/explore/6ab3937d000000000200e709",
+          "observed_at": "2026-12-19T03:03:31+08:00",
+          "precision": "原生公开整数"
+        },
+        "views": {
+          "value": null,
+          "reason": "当次原生详情相应计数未显示数字"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当次原生详情相应计数未显示数字"
+        }
+      },
+      "structure": "作者文字独立列出两类活动并把停止条件紧接在后。视频动作细节未核，标题中的时效不采用。",
+      "ip_fit": "职场活动／停止提示与澜心 IP 日常教育相关。可靠回答和原创制作条件分别待核。",
+      "evidence_limit": "仅使用公开作者表达及公开计数。原作使用去会话参数的入口；如入口需要站内上下文，可按原题复查。"
+    },
+    {
+      "current_goal": null,
+      "comparable_baseline": null,
+      "performance": "待判断。缺同类媒介、账号量级和相近观察窗的可比基线。",
+      "id": "XHS-20261219-01/CID18",
+      "source_id": "6b07f171000000002a024c5f",
+      "platform": "xiaohongshu",
+      "title": "睡不好该挂哪个科？睡眠中心到底在做什么？",
+      "title_zh": "睡不好该挂哪个科？睡眠中心到底在做什么？",
+      "author": "中科沛能",
+      "published_at": null,
+      "published_display": "11-30",
+      "observed_at": "2026-12-19T03:03:31+08:00",
+      "topic": "睡眠／就医准备",
+      "format": "公开作者文字",
+      "source_url": "https://www.xiaohongshu.com/explore/6b07f171000000002a024c5f",
+      "evidence_url": "https://www.xiaohongshu.com/explore/6b07f171000000002a024c5f",
+      "reading_scope": "原生笔记完整作者文字，从首句至文末标签。附图或视频未作通核。",
+      "fully_read_text": true,
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-19/DR-20261219-01/xiaohongshu.md#x18",
+      "metrics": {
+        "likes": {
+          "value": null,
+          "reason": "当次原生详情相应计数未显示数字"
+        },
+        "saves": {
+          "value": null,
+          "reason": "当次原生详情相应计数未显示数字"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当次原生详情相应计数未显示数字"
+        },
+        "views": {
+          "value": null,
+          "reason": "当次原生详情相应计数未显示数字"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当次原生详情相应计数未显示数字"
+        }
+      },
+      "structure": "按入睡、夜间/白天表现和检查目的组织就诊信息。用到的机构或引导需二次核验，科室视医院而异。",
+      "ip_fit": "睡眠／就医准备与澜心 IP 日常教育相关。可靠回答和原创制作条件分别待核。",
+      "evidence_limit": "仅使用公开作者表达及公开计数。原作使用去会话参数的入口；如入口需要站内上下文，可按原题复查。"
+    },
+    {
+      "current_goal": null,
+      "comparable_baseline": null,
+      "performance": "待判断。缺同类媒介、账号量级和相近观察窗的可比基线。",
+      "id": "XHS-20261219-01/CID19",
+      "source_id": "6b0470500000000025011954",
+      "platform": "xiaohongshu",
+      "title": "打呼噜、白天犯困，别只当没睡好",
+      "title_zh": "打呼噜、白天犯困，别只当没睡好",
+      "author": "心血管庄晓东医生",
+      "published_at": null,
+      "published_display": "11-24",
+      "observed_at": "2026-12-19T03:03:54+08:00",
+      "topic": "睡眠／白天功能",
+      "format": "公开作者文字",
+      "source_url": "https://www.xiaohongshu.com/explore/6b0470500000000025011954",
+      "evidence_url": "https://www.xiaohongshu.com/explore/6b0470500000000025011954",
+      "reading_scope": "原生笔记完整作者文字，从首句至文末标签。附图或视频未作通核。",
+      "fully_read_text": true,
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-19/DR-20261219-01/xiaohongshu.md#x19",
+      "metrics": {
+        "likes": {
+          "value": 5,
+          "display_raw": "5",
+          "source": "https://www.xiaohongshu.com/explore/6b0470500000000025011954",
+          "observed_at": "2026-12-19T03:03:54+08:00",
+          "precision": "原生公开整数"
+        },
+        "saves": {
+          "value": 4,
+          "display_raw": "4",
+          "source": "https://www.xiaohongshu.com/explore/6b0470500000000025011954",
+          "observed_at": "2026-12-19T03:03:54+08:00",
+          "precision": "原生公开整数"
+        },
+        "comments": {
+          "value": 1,
+          "display_raw": "1",
+          "source": "https://www.xiaohongshu.com/explore/6b0470500000000025011954",
+          "observed_at": "2026-12-19T03:03:54+08:00",
+          "precision": "原生公开整数"
+        },
+        "views": {
+          "value": null,
+          "reason": "当次原生详情相应计数未显示数字"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当次原生详情相应计数未显示数字"
+        }
+      },
+      "structure": "把同住者观察和白天功能放进同一段求助叙述。风险阈值和因果表述待指南核验。",
+      "ip_fit": "睡眠／白天功能与澜心 IP 日常教育相关。可靠回答和原创制作条件分别待核。",
+      "evidence_limit": "仅使用公开作者表达及公开计数。原作使用去会话参数的入口；如入口需要站内上下文，可按原题复查。"
+    },
+    {
+      "current_goal": null,
+      "comparable_baseline": null,
+      "performance": "待判断。缺同类媒介、账号量级和相近观察窗的可比基线。",
+      "id": "XHS-20261219-01/CID20",
+      "source_id": "6b21226000000000280119d8",
+      "platform": "xiaohongshu",
+      "title": "明明睡够8小时，为什么每天还是很累？😴",
+      "title_zh": "明明睡够8小时，为什么每天还是很累？😴",
+      "author": "懒人健康君",
+      "published_at": null,
+      "published_display": "编辑于 3天前",
+      "observed_at": "2026-12-19T03:03:57+08:00",
+      "topic": "睡眠／替代解释",
+      "format": "公开作者文字",
+      "source_url": "https://www.xiaohongshu.com/explore/6b21226000000000280119d8",
+      "evidence_url": "https://www.xiaohongshu.com/explore/6b21226000000000280119d8",
+      "reading_scope": "原生笔记完整作者文字，从首句至文末标签。附图或视频未作通核。",
+      "fully_read_text": true,
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-19/DR-20261219-01/xiaohongshu.md#x20",
+      "metrics": {
+        "likes": {
+          "value": 1,
+          "display_raw": "1",
+          "source": "https://www.xiaohongshu.com/explore/6b21226000000000280119d8",
+          "observed_at": "2026-12-19T03:03:57+08:00",
+          "precision": "原生公开整数"
+        },
+        "saves": {
+          "value": null,
+          "reason": "当次原生详情相应计数未显示数字"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当次原生详情相应计数未显示数字"
+        },
+        "views": {
+          "value": null,
+          "reason": "当次原生详情相应计数未显示数字"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当次原生详情相应计数未显示数字"
+        }
+      },
+      "structure": "把时长、睡眠连续性、其他健康因素与工作影响分开，有利于说明何时咨询。正文所列检测不是自我筛查。",
+      "ip_fit": "睡眠／替代解释与澜心 IP 日常教育相关。可靠回答和原创制作条件分别待核。",
+      "evidence_limit": "仅使用公开作者表达及公开计数。原作使用去会话参数的入口；如入口需要站内上下文，可按原题复查。"
+    },
+    {
+      "current_goal": null,
+      "comparable_baseline": null,
+      "performance": "待判断。缺同类媒介、账号量级和相近观察窗的可比基线。",
+      "id": "YTR-20261219-01/B01",
+      "source_id": "dvd8YqI-NS8",
+      "platform": "youtube",
+      "title": "Can Adjusting Your Diet Ease Menopause Symptoms? | Lynn Pattimakiel, MD",
+      "title_zh": "更年期的饮食调整能怎样讨论？",
+      "author": "Cleveland Clinic",
+      "published_at": "2025-01-15",
+      "observed_at": "2026-12-19T03:05:52+08:00",
+      "topic": "更年期／饮食与现实条件",
+      "format": "B 访谈",
+      "source_url": "https://www.youtube.com/watch?v=dvd8YqI-NS8",
+      "evidence_url": "https://www.youtube.com/watch?v=dvd8YqI-NS8",
+      "reading_scope": "原生 YouTube 英文字幕起始定位 08:09–08:51、18:45–19:28、31:45–32:25、41:34–42:10",
+      "fully_read_text": false,
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-19/DR-20261219-01/youtube.md#y1",
+      "metrics": {
+        "views": {
+          "value": 6800,
+          "display_raw": "6.8K",
+          "source": "https://www.youtube.com/watch?v=dvd8YqI-NS8",
+          "observed_at": "2026-12-19T03:05:52+08:00",
+          "precision": "原生缩写折算，约数"
+        },
+        "likes": {
+          "value": 87,
+          "display_raw": "87",
+          "source": "https://www.youtube.com/watch?v=dvd8YqI-NS8",
+          "observed_at": "2026-12-19T03:05:52+08:00",
+          "precision": "原生公开整数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当次原生页面未读到该公开数字"
+        },
+        "saves": {
+          "value": null,
+          "reason": "当次原生页面未读到该公开数字"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当次原生页面未读到该公开数字"
+        }
+      },
+      "structure": "把睡眠、活动和便利饮食放在同一生活背景，比较长期可行性与快捷方案。字幕未复听，饮食建议与营养效果需专业复核。",
+      "ip_fit": "更年期／饮食与现实条件可用于澜心 IP 表达或课程结构研究。可靠回答和制作条件待核。",
+      "evidence_limit": "只核报告所列原生字幕片段。字幕轨道生成方式未核、未听全片。"
+    },
+    {
+      "current_goal": null,
+      "comparable_baseline": null,
+      "performance": "待判断。缺同类媒介、账号量级和相近观察窗的可比基线。",
+      "id": "YTR-20261219-01/B02",
+      "source_id": "z2TJa2DYzA4",
+      "platform": "youtube",
+      "title": "The Secret to Sleeping Better | Nancy Foldvary-Schaefer, DO, MS",
+      "title_zh": "如何理解睡得更好的准备？",
+      "author": "Cleveland Clinic",
+      "published_at": "2023-08-30",
+      "observed_at": "2026-12-19T03:06:10+08:00",
+      "topic": "睡眠／睡前过渡",
+      "format": "B 访谈",
+      "source_url": "https://www.youtube.com/watch?v=z2TJa2DYzA4",
+      "evidence_url": "https://my.clevelandclinic.org/podcasts/health-essentials/the-secret-to-sleeping-better-with-nancy-foldvary-schaefer-do-ms",
+      "reading_scope": "发布者同集英文逐字稿网页行 93、106–117、131–133、141",
+      "fully_read_text": false,
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-19/DR-20261219-01/youtube.md#y2",
+      "metrics": {
+        "views": {
+          "value": 2500,
+          "display_raw": "2.5K",
+          "source": "https://www.youtube.com/watch?v=z2TJa2DYzA4",
+          "observed_at": "2026-12-19T03:06:10+08:00",
+          "precision": "原生缩写折算，约数"
+        },
+        "likes": {
+          "value": 51,
+          "display_raw": "51",
+          "source": "https://www.youtube.com/watch?v=z2TJa2DYzA4",
+          "observed_at": "2026-12-19T03:06:10+08:00",
+          "precision": "原生公开整数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当次原生页面未读到该公开数字"
+        },
+        "saves": {
+          "value": null,
+          "reason": "当次原生页面未读到该公开数字"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当次原生页面未读到该公开数字"
+        }
+      },
+      "structure": "将睡前环境、逐渐降速和注意力占用分开讲。适合比较睡前过渡如何表达，不能外推个体效果。",
+      "ip_fit": "睡眠／睡前过渡可用于澜心 IP 表达或课程结构研究。可靠回答和制作条件待核。",
+      "evidence_limit": "只核发布者同集逐字稿列明段落，未观看全片。"
+    },
+    {
+      "current_goal": null,
+      "comparable_baseline": null,
+      "performance": "待判断。缺同类媒介、账号量级和相近观察窗的可比基线。",
+      "id": "YTR-20261219-01/B03",
+      "source_id": "krvfQJZx-oc",
+      "platform": "youtube",
+      "title": "How to Sleep Better | Nancy Foldvary-Schaefer, DO, MS",
+      "title_zh": "如何理解睡眠作息？",
+      "author": "Cleveland Clinic",
+      "published_at": "2025-03-19",
+      "observed_at": "2026-12-19T03:06:31+08:00",
+      "topic": "睡眠／作息与工作情境",
+      "format": "B 访谈",
+      "source_url": "https://www.youtube.com/watch?v=krvfQJZx-oc",
+      "evidence_url": "https://my.clevelandclinic.org/podcasts/health-essentials/how-to-sleep-better-with-nancy-foldvary-schaeffer",
+      "reading_scope": "发布者同集英文逐字稿网页行 48–54、69、106、123、133、139",
+      "fully_read_text": false,
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-19/DR-20261219-01/youtube.md#y3",
+      "metrics": {
+        "views": {
+          "value": 792,
+          "display_raw": "792",
+          "source": "https://www.youtube.com/watch?v=krvfQJZx-oc",
+          "observed_at": "2026-12-19T03:06:31+08:00",
+          "precision": "原生公开整数"
+        },
+        "likes": {
+          "value": 27,
+          "display_raw": "27",
+          "source": "https://www.youtube.com/watch?v=krvfQJZx-oc",
+          "observed_at": "2026-12-19T03:06:31+08:00",
+          "precision": "原生公开整数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当次原生页面未读到该公开数字"
+        },
+        "saves": {
+          "value": null,
+          "reason": "当次原生页面未读到该公开数字"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当次原生页面未读到该公开数字"
+        }
+      },
+      "structure": "从时钟和轮班过渡到晚间工作结束后如何降速。与同讲者另一集为不同节目和原生 ID，不视为两份独立临床证据。",
+      "ip_fit": "睡眠／作息与工作情境可用于澜心 IP 表达或课程结构研究。可靠回答和制作条件待核。",
+      "evidence_limit": "只核发布者同集逐字稿列明段落，未观看全片。"
+    },
+    {
+      "current_goal": null,
+      "comparable_baseline": null,
+      "performance": "待判断。缺同类媒介、账号量级和相近观察窗的可比基线。",
+      "id": "YTR-20261219-01/B04",
+      "source_id": "WADe8prvi_w",
+      "platform": "youtube",
+      "title": "Sleep Meditation: The Best Route to Snoozeville | Melissa Young, MD",
+      "title_zh": "以冥想协助睡前过渡的访谈",
+      "author": "Cleveland Clinic",
+      "published_at": "2023-06-07",
+      "observed_at": "2026-12-19T03:06:30+08:00",
+      "topic": "睡眠／身体感知",
+      "format": "B 访谈",
+      "source_url": "https://www.youtube.com/watch?v=WADe8prvi_w",
+      "evidence_url": "https://my.clevelandclinic.org/podcasts/health-essentials/sleep-meditation-the-best-route-to-snoozeville-with-melissa-young-md",
+      "reading_scope": "发布者同集英文逐字稿网页行 44–48、90–94、128–137",
+      "fully_read_text": false,
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-19/DR-20261219-01/youtube.md#y4",
+      "metrics": {
+        "views": {
+          "value": 1900,
+          "display_raw": "1.9K",
+          "source": "https://www.youtube.com/watch?v=WADe8prvi_w",
+          "observed_at": "2026-12-19T03:06:30+08:00",
+          "precision": "原生缩写折算，约数"
+        },
+        "likes": {
+          "value": 14,
+          "display_raw": "14",
+          "source": "https://www.youtube.com/watch?v=WADe8prvi_w",
+          "observed_at": "2026-12-19T03:06:30+08:00",
+          "precision": "原生公开整数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当次原生页面未读到该公开数字"
+        },
+        "saves": {
+          "value": null,
+          "reason": "当次原生页面未读到该公开数字"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当次原生页面未读到该公开数字"
+        }
+      },
+      "structure": "先解释方法，再边说边示范注意力从哪里开始。作为指导语的节奏参考，生理机制和疗效需另审。",
+      "ip_fit": "睡眠／身体感知可用于澜心 IP 表达或课程结构研究。可靠回答和制作条件待核。",
+      "evidence_limit": "只核发布者同集逐字稿列明段落，未观看全片。"
+    },
+    {
+      "current_goal": null,
+      "comparable_baseline": null,
+      "performance": "待判断。缺同类媒介、账号量级和相近观察窗的可比基线。",
+      "id": "YTR-20261219-01/B05",
+      "source_id": "zHhlDHpE_m0",
+      "platform": "youtube",
+      "title": "Sleep Apnea 101: Symptoms, Risks & Solutions | Aparna Bhat, MD",
+      "title_zh": "睡眠呼吸暂停的信号和临床评估",
+      "author": "Cleveland Clinic",
+      "published_at": "2026-06-24",
+      "observed_at": "2026-12-19T03:06:30+08:00",
+      "topic": "睡眠／何时求助",
+      "format": "B 访谈",
+      "source_url": "https://www.youtube.com/watch?v=zHhlDHpE_m0",
+      "evidence_url": "https://my.clevelandclinic.org/podcasts/health-essentials/sleep-apnea-101-symptoms-risks-solutions",
+      "reading_scope": "发布者同集英文逐字稿网页行 94–101、120、135、153",
+      "fully_read_text": false,
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-19/DR-20261219-01/youtube.md#y5",
+      "metrics": {
+        "views": {
+          "value": 961,
+          "display_raw": "961",
+          "source": "https://www.youtube.com/watch?v=zHhlDHpE_m0",
+          "observed_at": "2026-12-19T03:06:30+08:00",
+          "precision": "原生公开整数"
+        },
+        "likes": {
+          "value": 22,
+          "display_raw": "22",
+          "source": "https://www.youtube.com/watch?v=zHhlDHpE_m0",
+          "observed_at": "2026-12-19T03:06:30+08:00",
+          "precision": "原生公开整数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当次原生页面未读到该公开数字"
+        },
+        "saves": {
+          "value": null,
+          "reason": "当次原生页面未读到该公开数字"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当次原生页面未读到该公开数字"
+        }
+      },
+      "structure": "先明确定义与问题类型，再补夜间迹象及白天影响。可学风险沟通，不能据本段对个人作诊断。",
+      "ip_fit": "睡眠／何时求助可用于澜心 IP 表达或课程结构研究。可靠回答和制作条件待核。",
+      "evidence_limit": "只核发布者同集逐字稿列明段落，未观看全片。"
+    },
+    {
+      "current_goal": null,
+      "comparable_baseline": null,
+      "performance": "待判断。缺同类媒介、账号量级和相近观察窗的可比基线。",
+      "id": "YTR-20261219-01/B06",
+      "source_id": "134po-Tl7vs",
+      "platform": "youtube",
+      "title": "Grounding Techniques to Reduce Anxiety | Melissa Young, MD",
+      "title_zh": "怎样解释把注意力带回当下？",
+      "author": "Cleveland Clinic",
+      "published_at": "2024-01-11",
+      "observed_at": "2026-12-19T03:06:45+08:00",
+      "topic": "女性成长／压力恢复",
+      "format": "B 访谈",
+      "source_url": "https://www.youtube.com/watch?v=134po-Tl7vs",
+      "evidence_url": "https://my.clevelandclinic.org/podcasts/health-essentials/grounding-techniques-to-reduce-anxiety-with-melissa-young",
+      "reading_scope": "发布者同集英文逐字稿网页行 89–93、100、130、143–152",
+      "fully_read_text": false,
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-19/DR-20261219-01/youtube.md#y6",
+      "metrics": {
+        "views": {
+          "value": 4744,
+          "display_raw": "4,744",
+          "source": "https://www.youtube.com/watch?v=134po-Tl7vs",
+          "observed_at": "2026-12-19T03:06:45+08:00",
+          "precision": "原生公开整数"
+        },
+        "likes": {
+          "value": 49,
+          "display_raw": "49",
+          "source": "https://www.youtube.com/watch?v=134po-Tl7vs",
+          "observed_at": "2026-12-19T03:06:45+08:00",
+          "precision": "原生公开整数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当次原生页面未读到该公开数字"
+        },
+        "saves": {
+          "value": null,
+          "reason": "当次原生页面未读到该公开数字"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当次原生页面未读到该公开数字"
+        }
+      },
+      "structure": "用感官分类和当场示例解释注意力转移。仅讨论引导方式，对露地接触等推测不作健康主张。",
+      "ip_fit": "女性成长／压力恢复可用于澜心 IP 表达或课程结构研究。可靠回答和制作条件待核。",
+      "evidence_limit": "只核发布者同集逐字稿列明段落，未观看全片。"
+    },
+    {
+      "current_goal": null,
+      "comparable_baseline": null,
+      "performance": "待判断。缺同类媒介、账号量级和相近观察窗的可比基线。",
+      "id": "YTR-20261219-01/B07",
+      "source_id": "wUImldgcaHk",
+      "platform": "youtube",
+      "title": "Balance Exercises To Build Stability | Katie Lawton, MEd",
+      "title_zh": "如何谈平衡练习与稳定性？",
+      "author": "Cleveland Clinic",
+      "published_at": "2025-08-27",
+      "observed_at": "2026-12-19T03:05:52+08:00",
+      "topic": "中年功能／平衡",
+      "format": "B 访谈",
+      "source_url": "https://www.youtube.com/watch?v=wUImldgcaHk",
+      "evidence_url": "https://my.clevelandclinic.org/podcasts/health-essentials/balance-exercises-to-build-stability-with-katie-lawton",
+      "reading_scope": "发布者同集英文逐字稿网页行 67、77–85、130、155",
+      "fully_read_text": false,
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-19/DR-20261219-01/youtube.md#y7",
+      "metrics": {
+        "views": {
+          "value": 864,
+          "display_raw": "864",
+          "source": "https://www.youtube.com/watch?v=wUImldgcaHk",
+          "observed_at": "2026-12-19T03:05:52+08:00",
+          "precision": "原生公开整数"
+        },
+        "likes": {
+          "value": 41,
+          "display_raw": "41",
+          "source": "https://www.youtube.com/watch?v=wUImldgcaHk",
+          "observed_at": "2026-12-19T03:05:52+08:00",
+          "precision": "原生公开整数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当次原生页面未读到该公开数字"
+        },
+        "saves": {
+          "value": null,
+          "reason": "当次原生页面未读到该公开数字"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当次原生页面未读到该公开数字"
+        }
+      },
+      "structure": "将日常步行和户外活动困难写成真实功能问题，再说明从现有稳定度选择练习难度。训练细节需个体评估。",
+      "ip_fit": "中年功能／平衡可用于澜心 IP 表达或课程结构研究。可靠回答和制作条件待核。",
+      "evidence_limit": "只核发布者同集逐字稿列明段落，未观看全片。"
+    },
+    {
+      "current_goal": null,
+      "comparable_baseline": null,
+      "performance": "待判断。缺同类媒介、账号量级和相近观察窗的可比基线。",
+      "id": "YTR-20261219-01/B08",
+      "source_id": "vaw6yspp6mY",
+      "platform": "youtube",
+      "title": "Flexibility: The Key to Fitness | Katie Lawton, MEd",
+      "title_zh": "柔韧性和生活动作有什么关系？",
+      "author": "Cleveland Clinic",
+      "published_at": "2024-03-06",
+      "observed_at": "2026-12-19T03:06:10+08:00",
+      "topic": "中年功能／活动度",
+      "format": "B 访谈",
+      "source_url": "https://www.youtube.com/watch?v=vaw6yspp6mY",
+      "evidence_url": "https://my.clevelandclinic.org/podcasts/health-essentials/flexibility-the-key-to-fitness-katie-lawton",
+      "reading_scope": "发布者同集英文逐字稿网页行 36–57、71、107、124、134–135",
+      "fully_read_text": false,
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-19/DR-20261219-01/youtube.md#y8",
+      "metrics": {
+        "views": {
+          "value": 1700,
+          "display_raw": "1.7K",
+          "source": "https://www.youtube.com/watch?v=vaw6yspp6mY",
+          "observed_at": "2026-12-19T03:06:10+08:00",
+          "precision": "原生缩写折算，约数"
+        },
+        "likes": {
+          "value": 37,
+          "display_raw": "37",
+          "source": "https://www.youtube.com/watch?v=vaw6yspp6mY",
+          "observed_at": "2026-12-19T03:06:10+08:00",
+          "precision": "原生公开整数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当次原生页面未读到该公开数字"
+        },
+        "saves": {
+          "value": null,
+          "reason": "当次原生页面未读到该公开数字"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当次原生页面未读到该公开数字"
+        }
+      },
+      "structure": "用够高处物品的日常例子区分柔韧性与稳定性，并承认某些拉伸预期未能定论。只研究表达。",
+      "ip_fit": "中年功能／活动度可用于澜心 IP 表达或课程结构研究。可靠回答和制作条件待核。",
+      "evidence_limit": "只核发布者同集逐字稿列明段落，未观看全片。"
+    },
+    {
+      "current_goal": null,
+      "comparable_baseline": null,
+      "performance": "待判断。缺同类媒介、账号量级和相近观察窗的可比基线。",
+      "id": "YTR-20261219-01/B09",
+      "source_id": "xRxXKZ3wJZQ",
+      "platform": "youtube",
+      "title": "Fitness Faceoff: Cardio vs. Strength Training | Katie Lawton, MEd",
+      "title_zh": "怎样向新手解释有氧与力量训练？",
+      "author": "Cleveland Clinic",
+      "published_at": "2025-01-08",
+      "observed_at": "2026-12-19T03:06:10+08:00",
+      "topic": "中年功能／力量与耐力",
+      "format": "B 访谈",
+      "source_url": "https://www.youtube.com/watch?v=xRxXKZ3wJZQ",
+      "evidence_url": "https://my.clevelandclinic.org/podcasts/health-essentials/fitness-faceoff-cardio-vs-strength-training",
+      "reading_scope": "发布者同集英文逐字稿网页行 37–48、91、118–128、153",
+      "fully_read_text": false,
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-19/DR-20261219-01/youtube.md#y9",
+      "metrics": {
+        "views": {
+          "value": 4000,
+          "display_raw": "4K",
+          "source": "https://www.youtube.com/watch?v=xRxXKZ3wJZQ",
+          "observed_at": "2026-12-19T03:06:10+08:00",
+          "precision": "原生缩写折算，约数"
+        },
+        "likes": {
+          "value": 39,
+          "display_raw": "39",
+          "source": "https://www.youtube.com/watch?v=xRxXKZ3wJZQ",
+          "observed_at": "2026-12-19T03:06:10+08:00",
+          "precision": "原生公开整数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当次原生页面未读到该公开数字"
+        },
+        "saves": {
+          "value": null,
+          "reason": "当次原生页面未读到该公开数字"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当次原生页面未读到该公开数字"
+        }
+      },
+      "structure": "用说话感受及外部阻力阐明两类训练，再回到体能目标。不能把讲者的示例直接定为个人运动量。",
+      "ip_fit": "中年功能／力量与耐力可用于澜心 IP 表达或课程结构研究。可靠回答和制作条件待核。",
+      "evidence_limit": "只核发布者同集逐字稿列明段落，未观看全片。"
+    },
+    {
+      "current_goal": null,
+      "comparable_baseline": null,
+      "performance": "待判断。缺同类媒介、账号量级和相近观察窗的可比基线。",
+      "id": "YTR-20261219-01/B10",
+      "source_id": "QKCczc7M0b8",
+      "platform": "youtube",
+      "title": "High-Intensity Interval Training: A HIIT for Everyone | Katie Lawton, MEd",
+      "title_zh": "间歇训练的强度如何解释？",
+      "author": "Cleveland Clinic",
+      "published_at": "2023-09-27",
+      "observed_at": "2026-12-19T03:06:45+08:00",
+      "topic": "中年功能／运动强度",
+      "format": "B 访谈",
+      "source_url": "https://www.youtube.com/watch?v=QKCczc7M0b8",
+      "evidence_url": "https://my.clevelandclinic.org/podcasts/health-essentials/high-intensity-interval-training-a-hiit-for-everyone-with-katie-lawton-med",
+      "reading_scope": "发布者同集英文逐字稿网页行 36–47、78、108、132–135",
+      "fully_read_text": false,
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-19/DR-20261219-01/youtube.md#y10",
+      "metrics": {
+        "views": {
+          "value": 14579,
+          "display_raw": "14,579",
+          "source": "https://www.youtube.com/watch?v=QKCczc7M0b8",
+          "observed_at": "2026-12-19T03:06:45+08:00",
+          "precision": "原生公开整数"
+        },
+        "likes": {
+          "value": 91,
+          "display_raw": "91",
+          "source": "https://www.youtube.com/watch?v=QKCczc7M0b8",
+          "observed_at": "2026-12-19T03:06:45+08:00",
+          "precision": "原生公开整数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当次原生页面未读到该公开数字"
+        },
+        "saves": {
+          "value": null,
+          "reason": "当次原生页面未读到该公开数字"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当次原生页面未读到该公开数字"
+        }
+      },
+      "structure": "用对个人而言的强度和步行速度举例，说明起点差异与实践环境。标题的人群覆盖和训练收益须另核。",
+      "ip_fit": "中年功能／运动强度可用于澜心 IP 表达或课程结构研究。可靠回答和制作条件待核。",
+      "evidence_limit": "只核发布者同集逐字稿列明段落，未观看全片。"
+    },
+    {
+      "current_goal": null,
+      "comparable_baseline": null,
+      "performance": "待判断。缺同类媒介、账号量级和相近观察窗的可比基线。",
+      "id": "YTR-20261219-01/B11",
+      "source_id": "BBv4-ZjMIIk",
+      "platform": "youtube",
+      "title": "Work It Out: How to Pick Equipment for Your Home Gym | Chris Dempers, ACSM EP-C",
+      "title_zh": "如何根据空间和习惯配置居家运动？",
+      "author": "Cleveland Clinic",
+      "published_at": "2024-12-04",
+      "observed_at": "2026-12-19T03:06:44+08:00",
+      "topic": "中年功能／居家空间",
+      "format": "B 访谈",
+      "source_url": "https://www.youtube.com/watch?v=BBv4-ZjMIIk",
+      "evidence_url": "https://my.clevelandclinic.org/podcasts/health-essentials/work-it-out-how-to-pick-equipment-for-your-home-gym-with-chris-dempers-acsm-ep-c",
+      "reading_scope": "发布者同集英文逐字稿网页行 41–55、76、89–100、123、140",
+      "fully_read_text": false,
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-19/DR-20261219-01/youtube.md#y11",
+      "metrics": {
+        "views": {
+          "value": 1013,
+          "display_raw": "1,013",
+          "source": "https://www.youtube.com/watch?v=BBv4-ZjMIIk",
+          "observed_at": "2026-12-19T03:06:44+08:00",
+          "precision": "原生公开整数"
+        },
+        "likes": {
+          "value": 15,
+          "display_raw": "15",
+          "source": "https://www.youtube.com/watch?v=BBv4-ZjMIIk",
+          "observed_at": "2026-12-19T03:06:44+08:00",
+          "precision": "原生公开整数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当次原生页面未读到该公开数字"
+        },
+        "saves": {
+          "value": null,
+          "reason": "当次原生页面未读到该公开数字"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当次原生页面未读到该公开数字"
+        }
+      },
+      "structure": "从房间、已有水平与能否安全活动讨论设备。适合表达场地先于清单的组织方式，具体重量不沿用。",
+      "ip_fit": "中年功能／居家空间可用于澜心 IP 表达或课程结构研究。可靠回答和制作条件待核。",
+      "evidence_limit": "只核发布者同集逐字稿列明段落，未观看全片。"
+    },
+    {
+      "current_goal": null,
+      "comparable_baseline": null,
+      "performance": "待判断。缺同类媒介、账号量级和相近观察窗的可比基线。",
+      "id": "YTR-20261219-01/B12",
+      "source_id": "Tz6Qu-WOAIc",
+      "platform": "youtube",
+      "title": "Exploring Endometriosis & Menopause",
+      "title_zh": "子宫内膜异位症和更年期有哪些就医讨论？",
+      "author": "Cleveland Clinic",
+      "published_at": "2025-09-09",
+      "observed_at": "2026-12-19T03:06:57+08:00",
+      "topic": "女性健康／诊疗协作",
+      "format": "B 访谈",
+      "source_url": "https://www.youtube.com/watch?v=Tz6Qu-WOAIc",
+      "evidence_url": "https://www.youtube.com/watch?v=Tz6Qu-WOAIc",
+      "reading_scope": "原生 YouTube 英文字幕起始定位 09:34–10:14、21:23–22:07、35:14–35:51、46:14–46:50",
+      "fully_read_text": false,
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-19/DR-20261219-01/youtube.md#y12",
+      "metrics": {
+        "views": {
+          "value": 1100,
+          "display_raw": "1.1K",
+          "source": "https://www.youtube.com/watch?v=Tz6Qu-WOAIc",
+          "observed_at": "2026-12-19T03:06:57+08:00",
+          "precision": "原生缩写折算，约数"
+        },
+        "likes": {
+          "value": 21,
+          "display_raw": "21",
+          "source": "https://www.youtube.com/watch?v=Tz6Qu-WOAIc",
+          "observed_at": "2026-12-19T03:06:57+08:00",
+          "precision": "原生公开整数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当次原生页面未读到该公开数字"
+        },
+        "saves": {
+          "value": null,
+          "reason": "当次原生页面未读到该公开数字"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当次原生页面未读到该公开数字"
+        }
+      },
+      "structure": "跨专科嘉宾先谈诊断证据限制和团队分工，再谈激素选择的个体差别。只用于求助沟通结构，字幕未复听。",
+      "ip_fit": "女性健康／诊疗协作可用于澜心 IP 表达或课程结构研究。可靠回答和制作条件待核。",
+      "evidence_limit": "只核报告所列原生字幕片段。字幕轨道生成方式未核、未听全片。"
+    },
+    {
+      "current_goal": null,
+      "comparable_baseline": null,
+      "performance": "待判断。缺同类媒介、账号量级和相近观察窗的可比基线。",
+      "id": "YTR-20261219-01/A01",
+      "source_id": "JfelTmW9B34",
+      "platform": "youtube",
+      "title": "Mayo Clinic Minute: Constipation concerns and women",
+      "title_zh": "女性排便困扰如何解释盆底协调？",
+      "author": "Mayo Clinic",
+      "published_at": null,
+      "observed_at": "2026-12-19T03:08:13+08:00",
+      "topic": "盆底／放松与协调",
+      "format": "A 普通短视频",
+      "source_url": "https://www.youtube.com/watch?v=JfelTmW9B34",
+      "evidence_url": "https://newsnetwork.mayoclinic.org/n7-mcnn/7bcc9724adf7b803/uploads/2017/05/Constipation-concerns-and-women.pdf",
+      "reading_scope": "发布者同集音频稿，00:00–00:57，自开场至署名全部核读。",
+      "fully_read_text": true,
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-19/DR-20261219-01/youtube.md#y13",
+      "metrics": {
+        "views": {
+          "value": 11000,
+          "display_raw": "11K",
+          "source": "https://www.youtube.com/watch?v=JfelTmW9B34",
+          "observed_at": "2026-12-19T03:08:13+08:00",
+          "precision": "原生缩写折算，约数"
+        },
+        "likes": {
+          "value": 37,
+          "display_raw": "37",
+          "source": "https://www.youtube.com/watch?v=JfelTmW9B34",
+          "observed_at": "2026-12-19T03:08:13+08:00",
+          "precision": "原生公开整数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当次原生页面未读到该公开数字"
+        },
+        "saves": {
+          "value": null,
+          "reason": "当次原生页面未读到该公开数字"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当次原生页面未读到该公开数字"
+        }
+      },
+      "structure": "从常见困扰过渡到放松和协调，使用熟悉动作举例。只作为解释结构，临床原因、患病数和动作适应性另核。",
+      "ip_fit": "盆底／放松与协调可用于澜心 IP 表达或课程结构研究。可靠回答和制作条件待核。",
+      "evidence_limit": "完整阅读指发布方同集音频稿，未通核影像。"
+    },
+    {
+      "current_goal": null,
+      "comparable_baseline": null,
+      "performance": "待判断。缺同类媒介、账号量级和相近观察窗的可比基线。",
+      "id": "YTR-20261219-01/A02",
+      "source_id": "W0FOqEtG1R8",
+      "platform": "youtube",
+      "title": "Mayo Clinic Minute - Tips for sticking to a holiday season health routine",
+      "title_zh": "节日前后如何维持可行的日常习惯？",
+      "author": "Mayo Clinic",
+      "published_at": null,
+      "observed_at": "2026-12-19T03:08:13+08:00",
+      "topic": "女性成长／生活节律",
+      "format": "A 普通短视频",
+      "source_url": "https://www.youtube.com/watch?v=W0FOqEtG1R8",
+      "evidence_url": "https://newsnetwork.mayoclinic.org/n7-mcnn/7bcc9724adf7b803/uploads/2022/12/SCRIPT_Mayo-Clinic-Minute-Healthy-Holiday-Tips.pdf",
+      "reading_scope": "发布者同集音频稿，00:00–00:58，自开场至署名全部核读。",
+      "fully_read_text": true,
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-19/DR-20261219-01/youtube.md#y14",
+      "metrics": {
+        "views": {
+          "value": 1100,
+          "display_raw": "1.1K",
+          "source": "https://www.youtube.com/watch?v=W0FOqEtG1R8",
+          "observed_at": "2026-12-19T03:08:13+08:00",
+          "precision": "原生缩写折算，约数"
+        },
+        "likes": {
+          "value": 32,
+          "display_raw": "32",
+          "source": "https://www.youtube.com/watch?v=W0FOqEtG1R8",
+          "observed_at": "2026-12-19T03:08:13+08:00",
+          "precision": "原生公开整数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当次原生页面未读到该公开数字"
+        },
+        "saves": {
+          "value": null,
+          "reason": "当次原生页面未读到该公开数字"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当次原生页面未读到该公开数字"
+        }
+      },
+      "structure": "按餐桌、活动机会和出行中的睡眠来组织现实选择。适合比较从计划到场景的短片表达，数字不沿用。",
+      "ip_fit": "女性成长／生活节律可用于澜心 IP 表达或课程结构研究。可靠回答和制作条件待核。",
+      "evidence_limit": "完整阅读指发布方同集音频稿，未通核影像。"
+    },
+    {
+      "current_goal": null,
+      "comparable_baseline": null,
+      "performance": "待判断。缺同类媒介、账号量级和相近观察窗的可比基线。",
+      "id": "YTR-20261219-01/A03",
+      "source_id": "BQbahtfM-SM",
+      "platform": "youtube",
+      "title": "Mayo Clinic Minute: Tips to beat holiday depression",
+      "title_zh": "节日期待与现实不符时，如何谈支持？",
+      "author": "Mayo Clinic",
+      "published_at": null,
+      "observed_at": "2026-12-19T03:08:12+08:00",
+      "topic": "女性成长／支持与恢复",
+      "format": "A 普通短视频",
+      "source_url": "https://www.youtube.com/watch?v=BQbahtfM-SM",
+      "evidence_url": "https://newsnetwork.mayoclinic.org/n7-mcnn/7bcc9724adf7b803/uploads/2018/12/MCM-Holiday-depression.pdf",
+      "reading_scope": "发布者同集音频稿，00:00–01:00，自开场至署名全部核读。",
+      "fully_read_text": true,
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-19/DR-20261219-01/youtube.md#y15",
+      "metrics": {
+        "views": {
+          "value": 3300,
+          "display_raw": "3.3K",
+          "source": "https://www.youtube.com/watch?v=BQbahtfM-SM",
+          "observed_at": "2026-12-19T03:08:12+08:00",
+          "precision": "原生缩写折算，约数"
+        },
+        "likes": {
+          "value": 26,
+          "display_raw": "26",
+          "source": "https://www.youtube.com/watch?v=BQbahtfM-SM",
+          "observed_at": "2026-12-19T03:08:12+08:00",
+          "precision": "原生公开整数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当次原生页面未读到该公开数字"
+        },
+        "saves": {
+          "value": null,
+          "reason": "当次原生页面未读到该公开数字"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当次原生页面未读到该公开数字"
+        }
+      },
+      "structure": "由节日期待落差进入联结、感官注意和善意行动。只作非诊疗表达参考，不能暗示可替代专业支持。",
+      "ip_fit": "女性成长／支持与恢复可用于澜心 IP 表达或课程结构研究。可靠回答和制作条件待核。",
+      "evidence_limit": "完整阅读指发布方同集音频稿，未通核影像。"
+    },
+    {
+      "current_goal": null,
+      "comparable_baseline": null,
+      "performance": "待判断。缺同类媒介、账号量级和相近观察窗的可比基线。",
+      "id": "YTR-20261219-01/A04",
+      "source_id": "BqRB_sxuLhw",
+      "platform": "youtube",
+      "title": "Mayo Clinic Minute: Benefits of being socially connected",
+      "title_zh": "日常社会联结有哪些生活切口？",
+      "author": "Mayo Clinic",
+      "published_at": null,
+      "observed_at": "2026-12-19T03:08:23+08:00",
+      "topic": "女性成长／社会联结",
+      "format": "A 普通短视频",
+      "source_url": "https://www.youtube.com/watch?v=BqRB_sxuLhw",
+      "evidence_url": "https://newsnetwork.mayoclinic.org/n7-mcnn/7bcc9724adf7b803/uploads/2019/04/Benefits-of-being-socially-connected.pdf",
+      "reading_scope": "发布者同集音频稿，00:00–00:59，自开场至署名全部核读。",
+      "fully_read_text": true,
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-19/DR-20261219-01/youtube.md#y16",
+      "metrics": {
+        "views": {
+          "value": 9200,
+          "display_raw": "9.2K",
+          "source": "https://www.youtube.com/watch?v=BqRB_sxuLhw",
+          "observed_at": "2026-12-19T03:08:23+08:00",
+          "precision": "原生缩写折算，约数"
+        },
+        "likes": {
+          "value": 36,
+          "display_raw": "36",
+          "source": "https://www.youtube.com/watch?v=BqRB_sxuLhw",
+          "observed_at": "2026-12-19T03:08:23+08:00",
+          "precision": "原生公开整数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当次原生页面未读到该公开数字"
+        },
+        "saves": {
+          "value": null,
+          "reason": "当次原生页面未读到该公开数字"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当次原生页面未读到该公开数字"
+        }
+      },
+      "structure": "用短对话和远程联系示例降低联结门槛，再区分触达条件。节目中的健康效应须独立核实。",
+      "ip_fit": "女性成长／社会联结可用于澜心 IP 表达或课程结构研究。可靠回答和制作条件待核。",
+      "evidence_limit": "完整阅读指发布方同集音频稿，未通核影像。"
+    },
+    {
+      "current_goal": null,
+      "comparable_baseline": null,
+      "performance": "待判断。缺同类媒介、账号量级和相近观察窗的可比基线。",
+      "id": "YTR-20261219-01/A05",
+      "source_id": "4KDsX1ZirvY",
+      "platform": "youtube",
+      "title": "Mayo Clinic Minute: Why you should be optimistic and 3 ways to do it",
+      "title_zh": "怎样讲解视角切换与当下注意？",
+      "author": "Mayo Clinic",
+      "published_at": null,
+      "observed_at": "2026-12-19T03:08:23+08:00",
+      "topic": "女性成长／视角切换",
+      "format": "A 普通短视频",
+      "source_url": "https://www.youtube.com/watch?v=4KDsX1ZirvY",
+      "evidence_url": "https://newsnetwork.mayoclinic.org/n7-mcnn/7bcc9724adf7b803/uploads/2017/11/Why-you-should-be-optimistic-and-3-ways-to-do-it.pdf",
+      "reading_scope": "发布者同集音频稿，00:00–01:00，自开场至署名全部核读。",
+      "fully_read_text": true,
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-19/DR-20261219-01/youtube.md#y17",
+      "metrics": {
+        "views": {
+          "value": 1600,
+          "display_raw": "1.6K",
+          "source": "https://www.youtube.com/watch?v=4KDsX1ZirvY",
+          "observed_at": "2026-12-19T03:08:23+08:00",
+          "precision": "原生缩写折算，约数"
+        },
+        "likes": {
+          "value": 19,
+          "display_raw": "19",
+          "source": "https://www.youtube.com/watch?v=4KDsX1ZirvY",
+          "observed_at": "2026-12-19T03:08:23+08:00",
+          "precision": "原生公开整数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当次原生页面未读到该公开数字"
+        },
+        "saves": {
+          "value": null,
+          "reason": "当次原生页面未读到该公开数字"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当次原生页面未读到该公开数字"
+        }
+      },
+      "structure": "把寻求支持、调整看问题的尺度和集中于当下依次展开。仅学习方法解释，健康因果不转述。",
+      "ip_fit": "女性成长／视角切换可用于澜心 IP 表达或课程结构研究。可靠回答和制作条件待核。",
+      "evidence_limit": "完整阅读指发布方同集音频稿，未通核影像。"
+    },
+    {
+      "current_goal": null,
+      "comparable_baseline": null,
+      "performance": "待判断。缺同类媒介、账号量级和相近观察窗的可比基线。",
+      "id": "YTR-20261219-01/A06",
+      "source_id": "tn7yPOzw2Ew",
+      "platform": "youtube",
+      "title": "Mayo Clinic Minute: 2 tips to find more holiday joy",
+      "title_zh": "给节日行程留出恢复时间的两种思路",
+      "author": "Mayo Clinic",
+      "published_at": "2016-12-12",
+      "observed_at": "2026-12-19T03:08:24+08:00",
+      "topic": "女性成长／安排休息",
+      "format": "A 普通短视频",
+      "source_url": "https://www.youtube.com/watch?v=tn7yPOzw2Ew",
+      "evidence_url": "https://newsnetwork.mayoclinic.org/n7-mcnn/7bcc9724adf7b803/uploads/2016/12/Mayo-Clinic-Minute-2-easy-ways-to-find-more-holiday-joy.pdf",
+      "reading_scope": "发布者同集音频稿，00:00–00:59，自开场至署名全部核读。",
+      "fully_read_text": true,
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-19/DR-20261219-01/youtube.md#y18",
+      "metrics": {
+        "views": {
+          "value": 928,
+          "display_raw": "928",
+          "source": "https://www.youtube.com/watch?v=tn7yPOzw2Ew",
+          "observed_at": "2026-12-19T03:08:24+08:00",
+          "precision": "原生公开整数"
+        },
+        "likes": {
+          "value": 6,
+          "display_raw": "6",
+          "source": "https://www.youtube.com/watch?v=tn7yPOzw2Ew",
+          "observed_at": "2026-12-19T03:08:24+08:00",
+          "precision": "原生公开整数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当次原生页面未读到该公开数字"
+        },
+        "saves": {
+          "value": null,
+          "reason": "当次原生页面未读到该公开数字"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当次原生页面未读到该公开数字"
+        }
+      },
+      "structure": "从行程拥挤切入，说明保留休息和删减非必要任务。可学生活负荷表达，午睡时长和个体效果不采用。",
+      "ip_fit": "女性成长／安排休息可用于澜心 IP 表达或课程结构研究。可靠回答和制作条件待核。",
+      "evidence_limit": "完整阅读指发布方同集音频稿，未通核影像。"
+    },
+    {
+      "current_goal": null,
+      "comparable_baseline": null,
+      "performance": "待判断。缺同类媒介、账号量级和相近观察窗的可比基线。",
+      "id": "YTR-20261219-01/B13",
+      "source_id": "ByDttRQtihs",
+      "platform": "youtube",
+      "title": "What are the habits that add healthy years to your life? | Ep.4: Health Compass Podcast",
+      "title_zh": "哪些生活习惯值得放进健康长寿的讨论？",
+      "author": "Stanford Medicine",
+      "published_at": null,
+      "observed_at": "2026-12-19T03:08:38+08:00",
+      "topic": "中年健康／功能与长期习惯",
+      "format": "B 访谈",
+      "source_url": "https://www.youtube.com/watch?v=ByDttRQtihs",
+      "evidence_url": "https://med.stanford.edu/health-compass-podcast/healthy-aging..html",
+      "reading_scope": "发布者同集英文逐字稿网页行 84、91–98、122、133–136",
+      "fully_read_text": false,
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-19/DR-20261219-01/youtube.md#y19",
+      "metrics": {
+        "views": {
+          "value": 12000,
+          "display_raw": "12K",
+          "source": "https://www.youtube.com/watch?v=ByDttRQtihs",
+          "observed_at": "2026-12-19T03:08:38+08:00",
+          "precision": "原生缩写折算，约数"
+        },
+        "likes": {
+          "value": null,
+          "reason": "当次原生页面未读到该公开数字"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当次原生页面未读到该公开数字"
+        },
+        "saves": {
+          "value": null,
+          "reason": "当次原生页面未读到该公开数字"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当次原生页面未读到该公开数字"
+        }
+      },
+      "structure": "先讲运动、睡眠和社会联结等不同要素，再把习惯放进每天的任务。练习和健康年限的因果须另核。",
+      "ip_fit": "中年健康／功能与长期习惯可用于澜心 IP 表达或课程结构研究。可靠回答和制作条件待核。",
+      "evidence_limit": "只核发布者同集逐字稿列明段落，未观看全片。"
+    },
+    {
+      "current_goal": null,
+      "comparable_baseline": null,
+      "performance": "待判断。缺同类媒介、账号量级和相近观察窗的可比基线。",
+      "id": "YTR-20261219-01/B14",
+      "source_id": "kjy0E1_tySQ",
+      "platform": "youtube",
+      "title": "What's giving us hope amid a global mental health crisis? | Ep. 5: Health Compass Podcast",
+      "title_zh": "压力与心理健康支持的公众访谈",
+      "author": "Stanford Medicine",
+      "published_at": null,
+      "observed_at": "2026-12-19T03:08:38+08:00",
+      "topic": "女性成长／日常功能与求助",
+      "format": "B 访谈",
+      "source_url": "https://www.youtube.com/watch?v=kjy0E1_tySQ",
+      "evidence_url": "https://med.stanford.edu/content/sm/health-compass-podcast/mental-health-crisis.html",
+      "reading_scope": "发布者同集英文逐字稿网页行 57–64、91–92、119、134–135",
+      "fully_read_text": false,
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-19/DR-20261219-01/youtube.md#y20",
+      "metrics": {
+        "views": {
+          "value": 1800,
+          "display_raw": "1.8K",
+          "source": "https://www.youtube.com/watch?v=kjy0E1_tySQ",
+          "observed_at": "2026-12-19T03:08:38+08:00",
+          "precision": "原生缩写折算，约数"
+        },
+        "likes": {
+          "value": null,
+          "reason": "当次原生页面未读到该公开数字"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当次原生页面未读到该公开数字"
+        },
+        "saves": {
+          "value": null,
+          "reason": "当次原生页面未读到该公开数字"
+        },
+        "shares": {
+          "value": null,
+          "reason": "当次原生页面未读到该公开数字"
+        }
+      },
+      "structure": "分别讨论长期负荷、日常功能和支持可及性。只保留成人日常表达角度，无法作筛查、青少年材料或个体诊断。",
+      "ip_fit": "女性成长／日常功能与求助可用于澜心 IP 表达或课程结构研究。可靠回答和制作条件待核。",
+      "evidence_limit": "只核发布者同集逐字稿列明段落，未观看全片。"
+    }
+  ]
+}
