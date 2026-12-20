@@ -5,11 +5,15 @@ repository: https://github.com/lanxichen4134-bit/001-.git
 branch: main
 remote: origin
 visibility: public
-stage: "12 月 20 日两平台各 20 条有效"
-last_updated: "2026-12-20"
-last_execution: "Work 云端双平台日研，YouTube 原生播放和点赞覆盖 20 条"
-last_remote_verification: "开工固定 SHA 67ca8a2991ca66ecff3934e27b077b690c36c3a4 的当日索引和 RUN 缺失。实际成果提交及回读见 Work 同会话回执。"
+stage: "12 月 21 日两平台各 20 条有效，YouTube 原生指标缺失"
+last_updated: "2026-12-21"
+last_execution: "Work 云端双平台日研，YouTube 使用发布方同集完整稿"
+last_remote_verification: "开工固定 SHA 1bbe0c3dcae7d1354ab97d636d75aa15feca32eb 下当日索引和 RUN 缺失。成果提交及回读见 Work 同会话回执。"
 ---
+
+# 2026-12-21｜Work 双平台日研
+
+[当日索引](../Content/研究资料/每日研究/2026-12-21/index.json)登记 DR-20261221-01。小红书 20 条有效并核读作者全文。YouTube 20 条均为已与原片匹配的同集正式播出稿正文，原生播放页验证受限，原生指标留空。两平台无同类分级。既有 Chat 可按索引读取。
 
 # 2026-12-20｜Work 双平台日研
 
