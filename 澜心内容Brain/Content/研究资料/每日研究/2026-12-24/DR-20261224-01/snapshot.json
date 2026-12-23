@@ -1,0 +1,2284 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-24",
+  "run_id": "DR-20261224-01",
+  "status": "partial",
+  "observed_at": "2026-12-24T03:11:30+08:00",
+  "platforms": {
+    "xiaohongshu": {
+      "status": "complete",
+      "reason": "20 条有效，均完整核读作者文字。",
+      "discovered": 285,
+      "discovered_unique": 271,
+      "attempted": 65,
+      "collected": 44,
+      "deduplicated": 44,
+      "full_read": 34,
+      "full_read_effective": 20,
+      "effective": 20,
+      "graded": 0,
+      "gap": 0,
+      "elapsed_seconds": 301,
+      "elapsed_window": "02:58:18–03:03:19，首末成功采集相隔 5 分 01 秒，搜索准备与终审另计",
+      "batches": [
+        [
+          "第一批",
+          "排尿日记、Flowwise 髋腿、围绝经骨骼、关系拒答、冬季精力",
+          96,
+          19
+        ],
+        [
+          "第二批",
+          "女性排尿记录、张希龙髋与楼梯、医生骨科、请求界限、睡眠记录",
+          94,
+          12
+        ],
+        [
+          "第三批",
+          "就医记录、Flowwise 熟龄楼梯、骨量检查、亲友请求、休息图文",
+          95,
+          13
+        ]
+      ],
+      "new_to_checked_archive": 20,
+      "report": "澜心内容Brain/Content/研究资料/每日研究/2026-12-24/DR-20261224-01/xiaohongshu.md",
+      "metric_coverage": {
+        "likes": 19,
+        "saves": 18,
+        "comments": 9,
+        "views": 0,
+        "shares": 0
+      }
+    },
+    "youtube": {
+      "status": "partial",
+      "reason": "20 条有效，均核读正式同集播出稿；原生指标及音画受验证限制。",
+      "discovered": 130,
+      "discovered_unique": 116,
+      "native_attempted": 5,
+      "native_collected": 0,
+      "publisher_collected": 50,
+      "collected": 50,
+      "deduplicated": 46,
+      "full_read": 23,
+      "full_read_effective": 20,
+      "effective": 20,
+      "graded": 0,
+      "gap": 0,
+      "elapsed_seconds": 679,
+      "elapsed_window": "03:00:11–03:11:30，原生限制确认至同集筛查、全文终审并整理归档，初步检索另计",
+      "batches": [
+        [
+          "发现",
+          "HSS、Nuffield Health、Scripps Health、Cleveland Clinic、Mayo Clinic、Kristin Neff；膀胱、骨与活动、睡眠、关系",
+          80,
+          0
+        ],
+        [
+          "同集补读",
+          "Mayo Clinic News Network；髋腿、工作日活动、季节节律、女性就医、习惯与自我照顾",
+          50,
+          50
+        ]
+      ],
+      "new_to_checked_archive": 20,
+      "report": "澜心内容Brain/Content/研究资料/每日研究/2026-12-24/DR-20261224-01/youtube.md",
+      "metric_coverage": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "saves": 0,
+        "shares": 0,
+        "retention": 0
+      }
+    }
+  },
+  "candidates": [
+    {
+      "id": "DR-20261224-01/X01",
+      "source_id": "6a83022e000000002402d3c5",
+      "platform": "xiaohongshu",
+      "title": "不想回答私人问题，怎么体面拒绝？",
+      "title_zh": "不想回答私人问题，怎么体面拒绝？",
+      "author": "Bella",
+      "published_at": null,
+      "published_display": "08-17",
+      "observed_at": "2026-12-24T02:58:18+08:00",
+      "format": "公开笔记作者文字",
+      "topic": "关系界限",
+      "batch": 1,
+      "source_url": "https://www.xiaohongshu.com/explore/6a83022e000000002402d3c5",
+      "evidence_url": "https://www.xiaohongshu.com/explore/6a83022e000000002402d3c5",
+      "reading_scope": "小红书原生详情作者文字自首段至末段。图像、影音和评论正文未用作证据。",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-24/DR-20261224-01/xiaohongshu.md#x01",
+      "metrics": {
+        "likes": {
+          "value": 9,
+          "display_raw": "9",
+          "precision": "原生显示整数",
+          "source": "https://www.xiaohongshu.com/explore/6a83022e000000002402d3c5",
+          "observed_at": "2026-12-24T02:58:18+08:00"
+        },
+        "saves": {
+          "value": 11,
+          "display_raw": "11",
+          "precision": "原生显示整数",
+          "source": "https://www.xiaohongshu.com/explore/6a83022e000000002402d3c5",
+          "observed_at": "2026-12-24T02:58:18+08:00"
+        },
+        "comments": {
+          "value": null,
+          "reason": "原生详情本轮未取得可确认的该项数值"
+        },
+        "views": {
+          "value": null,
+          "reason": "原生详情本轮未取得可确认的该项数值"
+        },
+        "shares": {
+          "value": null,
+          "reason": "原生详情本轮未取得可确认的该项数值"
+        }
+      },
+      "structure": "双语对话从保留隐私、提醒越界到转换话题",
+      "study": "练习具体场合的拒答表达",
+      "evidence_limit": "示例须自写。原作入口仍受平台访问条件影响。",
+      "fully_read_text": true,
+      "ip_fit": "仅学习观察。练习具体场合的拒答表达；面向 30+ 女性，实际需求强度待证。",
+      "performance": "有原生数值，无同账号、同形式、相近发布年龄的基线，未分级",
+      "comparable_baseline": null,
+      "current_goal": null,
+      "archive_identity": "历史日研清单未见同一原生作品 ID"
+    },
+    {
+      "id": "DR-20261224-01/X02",
+      "source_id": "6b2bc6d30000000014021f13",
+      "platform": "xiaohongshu",
+      "title": "冬天比别人更累，不是你的错觉",
+      "title_zh": "冬天比别人更累，不是你的错觉",
+      "author": "🌱沐新",
+      "published_at": null,
+      "published_display": "昨天 21:04",
+      "observed_at": "2026-12-24T02:58:18+08:00",
+      "format": "公开笔记作者文字",
+      "topic": "冬季精力",
+      "batch": 1,
+      "source_url": "https://www.xiaohongshu.com/explore/6b2bc6d30000000014021f13",
+      "evidence_url": "https://www.xiaohongshu.com/explore/6b2bc6d30000000014021f13",
+      "reading_scope": "小红书原生详情作者文字自首段至末段。图像、影音和评论正文未用作证据。",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-24/DR-20261224-01/xiaohongshu.md#x02",
+      "metrics": {
+        "likes": {
+          "value": 3,
+          "display_raw": "3",
+          "precision": "原生显示整数",
+          "source": "https://www.xiaohongshu.com/explore/6b2bc6d30000000014021f13",
+          "observed_at": "2026-12-24T02:58:18+08:00"
+        },
+        "saves": {
+          "value": 2,
+          "display_raw": "2",
+          "precision": "原生显示整数",
+          "source": "https://www.xiaohongshu.com/explore/6b2bc6d30000000014021f13",
+          "observed_at": "2026-12-24T02:58:18+08:00"
+        },
+        "comments": {
+          "value": 1,
+          "display_raw": "1",
+          "precision": "原生显示整数",
+          "source": "https://www.xiaohongshu.com/explore/6b2bc6d30000000014021f13",
+          "observed_at": "2026-12-24T02:58:18+08:00"
+        },
+        "views": {
+          "value": null,
+          "reason": "原生详情本轮未取得可确认的该项数值"
+        },
+        "shares": {
+          "value": null,
+          "reason": "原生详情本轮未取得可确认的该项数值"
+        }
+      },
+      "structure": "由季节和年底日程进入，收尾把安排拆为休息、睡眠、饮食、活动",
+      "study": "把日程负担和休息放在同一叙事",
+      "evidence_limit": "光照与生理机制不采信。原作入口仍受平台访问条件影响。",
+      "fully_read_text": true,
+      "ip_fit": "仅学习观察。把日程负担和休息放在同一叙事；面向 30+ 女性，实际需求强度待证。",
+      "performance": "有原生数值，无同账号、同形式、相近发布年龄的基线，未分级",
+      "comparable_baseline": null,
+      "current_goal": null,
+      "archive_identity": "历史日研清单未见同一原生作品 ID"
+    },
+    {
+      "id": "DR-20261224-01/X03",
+      "source_id": "6ae1e918000000002b001010",
+      "platform": "xiaohongshu",
+      "title": "髋的训练逻辑｜灵活、稳定、力量，一步都不能少",
+      "title_zh": "髋的训练逻辑｜灵活、稳定、力量，一步都不能少",
+      "author": "张希龙运动体能康复师",
+      "published_at": null,
+      "published_display": "10-28",
+      "observed_at": "2026-12-24T02:58:19+08:00",
+      "format": "公开笔记作者文字",
+      "topic": "活动能力",
+      "batch": 1,
+      "source_url": "https://www.xiaohongshu.com/explore/6ae1e918000000002b001010",
+      "evidence_url": "https://www.xiaohongshu.com/explore/6ae1e918000000002b001010",
+      "reading_scope": "小红书原生详情作者文字自首段至末段。图像、影音和评论正文未用作证据。",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-24/DR-20261224-01/xiaohongshu.md#x03",
+      "metrics": {
+        "likes": {
+          "value": 443,
+          "display_raw": "443",
+          "precision": "原生显示整数",
+          "source": "https://www.xiaohongshu.com/explore/6ae1e918000000002b001010",
+          "observed_at": "2026-12-24T02:58:19+08:00"
+        },
+        "saves": {
+          "value": 890,
+          "display_raw": "890",
+          "precision": "原生显示整数",
+          "source": "https://www.xiaohongshu.com/explore/6ae1e918000000002b001010",
+          "observed_at": "2026-12-24T02:58:19+08:00"
+        },
+        "comments": {
+          "value": 2,
+          "display_raw": "2",
+          "precision": "原生显示整数",
+          "source": "https://www.xiaohongshu.com/explore/6ae1e918000000002b001010",
+          "observed_at": "2026-12-24T02:58:19+08:00"
+        },
+        "views": {
+          "value": null,
+          "reason": "原生详情本轮未取得可确认的该项数值"
+        },
+        "shares": {
+          "value": null,
+          "reason": "原生详情本轮未取得可确认的该项数值"
+        }
+      },
+      "structure": "按活动范围、动态稳定及专项力量拆分髋部训练",
+      "study": "参照能力拆解来讲日常活动",
+      "evidence_limit": "训练顺序、疼痛归因和效果另核。原作入口仍受平台访问条件影响。",
+      "fully_read_text": true,
+      "ip_fit": "仅学习观察。参照能力拆解来讲日常活动；面向 30+ 女性，实际需求强度待证。",
+      "performance": "有原生数值，无同账号、同形式、相近发布年龄的基线，未分级",
+      "comparable_baseline": null,
+      "current_goal": null,
+      "archive_identity": "历史日研清单未见同一原生作品 ID"
+    },
+    {
+      "id": "DR-20261224-01/X04",
+      "source_id": "6a631485000000001c0112ac",
+      "platform": "xiaohongshu",
+      "title": "不撕破脸表达边界的10句话🫧",
+      "title_zh": "不撕破脸表达边界的10句话🫧",
+      "author": "楠姐说情感",
+      "published_at": null,
+      "published_display": "编辑于 07-24",
+      "observed_at": "2026-12-24T02:58:32+08:00",
+      "format": "公开笔记作者文字",
+      "topic": "关系界限",
+      "batch": 1,
+      "source_url": "https://www.xiaohongshu.com/explore/6a631485000000001c0112ac",
+      "evidence_url": "https://www.xiaohongshu.com/explore/6a631485000000001c0112ac",
+      "reading_scope": "小红书原生详情作者文字自首段至末段。图像、影音和评论正文未用作证据。",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-24/DR-20261224-01/xiaohongshu.md#x04",
+      "metrics": {
+        "likes": {
+          "value": 9,
+          "display_raw": "9",
+          "precision": "原生显示整数",
+          "source": "https://www.xiaohongshu.com/explore/6a631485000000001c0112ac",
+          "observed_at": "2026-12-24T02:58:32+08:00"
+        },
+        "saves": {
+          "value": 13,
+          "display_raw": "13",
+          "precision": "原生显示整数",
+          "source": "https://www.xiaohongshu.com/explore/6a631485000000001c0112ac",
+          "observed_at": "2026-12-24T02:58:32+08:00"
+        },
+        "comments": {
+          "value": null,
+          "reason": "原生详情本轮未取得可确认的该项数值"
+        },
+        "views": {
+          "value": null,
+          "reason": "原生详情本轮未取得可确认的该项数值"
+        },
+        "shares": {
+          "value": null,
+          "reason": "原生详情本轮未取得可确认的该项数值"
+        }
+      },
+      "structure": "以打听、临时邀约与临时工作说明选择、缓冲时间、预先告知",
+      "study": "按关系和场合解释边界",
+      "evidence_limit": "仅用可见作者文字，未用其他图示例句。原作入口仍受平台访问条件影响。",
+      "fully_read_text": true,
+      "ip_fit": "仅学习观察。按关系和场合解释边界；面向 30+ 女性，实际需求强度待证。",
+      "performance": "有原生数值，无同账号、同形式、相近发布年龄的基线，未分级",
+      "comparable_baseline": null,
+      "current_goal": null,
+      "archive_identity": "历史日研清单未见同一原生作品 ID"
+    },
+    {
+      "id": "DR-20261224-01/X05",
+      "source_id": "6a6c6a300000000027022e55",
+      "platform": "xiaohongshu",
+      "title": "下肢功能性训练 单侧腿力量稳定训练",
+      "title_zh": "下肢功能性训练 单侧腿力量稳定训练",
+      "author": "闲不住的吴",
+      "published_at": null,
+      "published_display": "编辑于 07-31",
+      "observed_at": "2026-12-24T02:58:47+08:00",
+      "format": "公开笔记作者文字",
+      "topic": "活动能力",
+      "batch": 1,
+      "source_url": "https://www.xiaohongshu.com/explore/6a6c6a300000000027022e55",
+      "evidence_url": "https://www.xiaohongshu.com/explore/6a6c6a300000000027022e55",
+      "reading_scope": "小红书原生详情作者文字自首段至末段。图像、影音和评论正文未用作证据。",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-24/DR-20261224-01/xiaohongshu.md#x05",
+      "metrics": {
+        "likes": {
+          "value": 1039,
+          "display_raw": "1039",
+          "precision": "原生显示整数",
+          "source": "https://www.xiaohongshu.com/explore/6a6c6a300000000027022e55",
+          "observed_at": "2026-12-24T02:58:47+08:00"
+        },
+        "saves": {
+          "value": 1556,
+          "display_raw": "1556",
+          "precision": "原生显示整数",
+          "source": "https://www.xiaohongshu.com/explore/6a6c6a300000000027022e55",
+          "observed_at": "2026-12-24T02:58:47+08:00"
+        },
+        "comments": {
+          "value": 39,
+          "display_raw": "39",
+          "precision": "原生显示整数",
+          "source": "https://www.xiaohongshu.com/explore/6a6c6a300000000027022e55",
+          "observed_at": "2026-12-24T02:58:47+08:00"
+        },
+        "views": {
+          "value": null,
+          "reason": "原生详情本轮未取得可确认的该项数值"
+        },
+        "shares": {
+          "value": null,
+          "reason": "原生详情本轮未取得可确认的该项数值"
+        }
+      },
+      "structure": "从运动训练中的一侧承重，讲到步行等日常动作",
+      "study": "让功能练习先回答生活用途",
+      "evidence_limit": "演示、间歇和运动成绩不采用。原作入口仍受平台访问条件影响。",
+      "fully_read_text": true,
+      "ip_fit": "仅学习观察。让功能练习先回答生活用途；面向 30+ 女性，实际需求强度待证。",
+      "performance": "有原生数值，无同账号、同形式、相近发布年龄的基线，未分级",
+      "comparable_baseline": null,
+      "current_goal": null,
+      "archive_identity": "历史日研清单未见同一原生作品 ID"
+    },
+    {
+      "id": "DR-20261224-01/X06",
+      "source_id": "69f8be5f000000001f004e85",
+      "platform": "xiaohongshu",
+      "title": "高情商拒绝：怎样清晰设立个人边界？",
+      "title_zh": "高情商拒绝：怎样清晰设立个人边界？",
+      "author": "好好活着计划",
+      "published_at": null,
+      "published_display": "编辑于 05-05",
+      "observed_at": "2026-12-24T02:58:47+08:00",
+      "format": "公开笔记作者文字",
+      "topic": "关系界限",
+      "batch": 1,
+      "source_url": "https://www.xiaohongshu.com/explore/69f8be5f000000001f004e85",
+      "evidence_url": "https://www.xiaohongshu.com/explore/69f8be5f000000001f004e85",
+      "reading_scope": "小红书原生详情作者文字自首段至末段。图像、影音和评论正文未用作证据。",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-24/DR-20261224-01/xiaohongshu.md#x06",
+      "metrics": {
+        "likes": {
+          "value": 39,
+          "display_raw": "39",
+          "precision": "原生显示整数",
+          "source": "https://www.xiaohongshu.com/explore/69f8be5f000000001f004e85",
+          "observed_at": "2026-12-24T02:58:47+08:00"
+        },
+        "saves": {
+          "value": 37,
+          "display_raw": "37",
+          "precision": "原生显示整数",
+          "source": "https://www.xiaohongshu.com/explore/69f8be5f000000001f004e85",
+          "observed_at": "2026-12-24T02:58:47+08:00"
+        },
+        "comments": {
+          "value": null,
+          "reason": "原生详情本轮未取得可确认的该项数值"
+        },
+        "views": {
+          "value": null,
+          "reason": "原生详情本轮未取得可确认的该项数值"
+        },
+        "shares": {
+          "value": null,
+          "reason": "原生详情本轮未取得可确认的该项数值"
+        }
+      },
+      "structure": "从对方反复给替代方案的场景讲明确决定",
+      "study": "辨别解释选择与表达选择的作用",
+      "evidence_limit": "原作措辞较硬，话术适用性待核。原作入口仍受平台访问条件影响。",
+      "fully_read_text": true,
+      "ip_fit": "仅学习观察。辨别解释选择与表达选择的作用；面向 30+ 女性，实际需求强度待证。",
+      "performance": "有原生数值，无同账号、同形式、相近发布年龄的基线，未分级",
+      "comparable_baseline": null,
+      "current_goal": null,
+      "archive_identity": "历史日研清单未见同一原生作品 ID"
+    },
+    {
+      "id": "DR-20261224-01/X07",
+      "source_id": "6b2be042000000001b0284a8",
+      "platform": "xiaohongshu",
+      "title": "38岁，边上班边带娃，越忙精力越足的秘诀✨",
+      "title_zh": "38岁，边上班边带娃，越忙精力越足的秘诀✨",
+      "author": "知禾慢养",
+      "published_at": null,
+      "published_display": "编辑于 昨天 23:16",
+      "observed_at": "2026-12-24T02:58:49+08:00",
+      "format": "公开笔记作者文字",
+      "topic": "冬季精力",
+      "batch": 1,
+      "source_url": "https://www.xiaohongshu.com/explore/6b2be042000000001b0284a8",
+      "evidence_url": "https://www.xiaohongshu.com/explore/6b2be042000000001b0284a8",
+      "reading_scope": "小红书原生详情作者文字自首段至末段。图像、影音和评论正文未用作证据。",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-24/DR-20261224-01/xiaohongshu.md#x07",
+      "metrics": {
+        "likes": {
+          "value": 3,
+          "display_raw": "3",
+          "precision": "原生显示整数",
+          "source": "https://www.xiaohongshu.com/explore/6b2be042000000001b0284a8",
+          "observed_at": "2026-12-24T02:58:49+08:00"
+        },
+        "saves": {
+          "value": null,
+          "reason": "原生详情本轮未取得可确认的该项数值"
+        },
+        "comments": {
+          "value": null,
+          "reason": "原生详情本轮未取得可确认的该项数值"
+        },
+        "views": {
+          "value": null,
+          "reason": "原生详情本轮未取得可确认的该项数值"
+        },
+        "shares": {
+          "value": null,
+          "reason": "原生详情本轮未取得可确认的该项数值"
+        }
+      },
+      "structure": "以时间轴串联通勤、照顾与个人休息，转入给自己留时间",
+      "study": "呈现多重角色和生活限制",
+      "evidence_limit": "个案健康变化不推广。原作入口仍受平台访问条件影响。",
+      "fully_read_text": true,
+      "ip_fit": "仅学习观察。呈现多重角色和生活限制；面向 30+ 女性，实际需求强度待证。",
+      "performance": "有原生数值，无同账号、同形式、相近发布年龄的基线，未分级",
+      "comparable_baseline": null,
+      "current_goal": null,
+      "archive_identity": "历史日研清单未见同一原生作品 ID"
+    },
+    {
+      "id": "DR-20261224-01/X08",
+      "source_id": "6b0e56d7000000002c037065",
+      "platform": "xiaohongshu",
+      "title": "早上天都亮了，人还没从冬天里醒过来",
+      "title_zh": "早上天都亮了，人还没从冬天里醒过来",
+      "author": "迹物慢生活",
+      "published_at": null,
+      "published_display": "12-02",
+      "observed_at": "2026-12-24T02:58:58+08:00",
+      "format": "公开笔记作者文字",
+      "topic": "冬季精力",
+      "batch": 1,
+      "source_url": "https://www.xiaohongshu.com/explore/6b0e56d7000000002c037065",
+      "evidence_url": "https://www.xiaohongshu.com/explore/6b0e56d7000000002c037065",
+      "reading_scope": "小红书原生详情作者文字自首段至末段。图像、影音和评论正文未用作证据。",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-24/DR-20261224-01/xiaohongshu.md#x08",
+      "metrics": {
+        "likes": {
+          "value": 5,
+          "display_raw": "5",
+          "precision": "原生显示整数",
+          "source": "https://www.xiaohongshu.com/explore/6b0e56d7000000002c037065",
+          "observed_at": "2026-12-24T02:58:58+08:00"
+        },
+        "saves": {
+          "value": 1,
+          "display_raw": "1",
+          "precision": "原生显示整数",
+          "source": "https://www.xiaohongshu.com/explore/6b0e56d7000000002c037065",
+          "observed_at": "2026-12-24T02:58:58+08:00"
+        },
+        "comments": {
+          "value": null,
+          "reason": "原生详情本轮未取得可确认的该项数值"
+        },
+        "views": {
+          "value": null,
+          "reason": "原生详情本轮未取得可确认的该项数值"
+        },
+        "shares": {
+          "value": null,
+          "reason": "原生详情本轮未取得可确认的该项数值"
+        }
+      },
+      "structure": "用窗边光线、烧水和停顿描述冬日晨间状态",
+      "study": "学习用日常动作承载身体感受",
+      "evidence_limit": "生活叙事无法证明疲劳成因。原作入口仍受平台访问条件影响。",
+      "fully_read_text": true,
+      "ip_fit": "仅学习观察。学习用日常动作承载身体感受；面向 30+ 女性，实际需求强度待证。",
+      "performance": "有原生数值，无同账号、同形式、相近发布年龄的基线，未分级",
+      "comparable_baseline": null,
+      "current_goal": null,
+      "archive_identity": "历史日研清单未见同一原生作品 ID"
+    },
+    {
+      "id": "DR-20261224-01/X09",
+      "source_id": "6b1cb8ca000000002a00fc83",
+      "platform": "xiaohongshu",
+      "title": "总难开口说“不”？试试三步建立边界",
+      "title_zh": "总难开口说“不”？试试三步建立边界",
+      "author": "简的生命智慧",
+      "published_at": null,
+      "published_display": "编辑于 12-12",
+      "observed_at": "2026-12-24T02:59:00+08:00",
+      "format": "公开笔记作者文字",
+      "topic": "关系界限",
+      "batch": 1,
+      "source_url": "https://www.xiaohongshu.com/explore/6b1cb8ca000000002a00fc83",
+      "evidence_url": "https://www.xiaohongshu.com/explore/6b1cb8ca000000002a00fc83",
+      "reading_scope": "小红书原生详情作者文字自首段至末段。图像、影音和评论正文未用作证据。",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-24/DR-20261224-01/xiaohongshu.md#x09",
+      "metrics": {
+        "likes": {
+          "value": 1,
+          "display_raw": "1",
+          "precision": "原生显示整数",
+          "source": "https://www.xiaohongshu.com/explore/6b1cb8ca000000002a00fc83",
+          "observed_at": "2026-12-24T02:59:00+08:00"
+        },
+        "saves": {
+          "value": 1,
+          "display_raw": "1",
+          "precision": "原生显示整数",
+          "source": "https://www.xiaohongshu.com/explore/6b1cb8ca000000002a00fc83",
+          "observed_at": "2026-12-24T02:59:00+08:00"
+        },
+        "comments": {
+          "value": null,
+          "reason": "原生详情本轮未取得可确认的该项数值"
+        },
+        "views": {
+          "value": null,
+          "reason": "原生详情本轮未取得可确认的该项数值"
+        },
+        "shares": {
+          "value": null,
+          "reason": "原生详情本轮未取得可确认的该项数值"
+        }
+      },
+      "structure": "先说明怕冲突的处境，再拆成暂停、考虑和表达",
+      "study": "将考虑时间纳入沟通",
+      "evidence_limit": "不用于高冲突关系干预。原作入口仍受平台访问条件影响。",
+      "fully_read_text": true,
+      "ip_fit": "仅学习观察。将考虑时间纳入沟通；面向 30+ 女性，实际需求强度待证。",
+      "performance": "有原生数值，无同账号、同形式、相近发布年龄的基线，未分级",
+      "comparable_baseline": null,
+      "current_goal": null,
+      "archive_identity": "历史日研清单未见同一原生作品 ID"
+    },
+    {
+      "id": "DR-20261224-01/X10",
+      "source_id": "6b29214b000000001b028a68",
+      "platform": "xiaohongshu",
+      "title": "睡到自然醒，是周末最大的骗局",
+      "title_zh": "睡到自然醒，是周末最大的骗局",
+      "author": "小y｜都市女轻养手帐",
+      "published_at": null,
+      "published_display": "2天前",
+      "observed_at": "2026-12-24T02:59:07+08:00",
+      "format": "公开笔记作者文字",
+      "topic": "冬季精力",
+      "batch": 1,
+      "source_url": "https://www.xiaohongshu.com/explore/6b29214b000000001b028a68",
+      "evidence_url": "https://www.xiaohongshu.com/explore/6b29214b000000001b028a68",
+      "reading_scope": "小红书原生详情作者文字自首段至末段。图像、影音和评论正文未用作证据。",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-24/DR-20261224-01/xiaohongshu.md#x10",
+      "metrics": {
+        "likes": {
+          "value": 1,
+          "display_raw": "1",
+          "precision": "原生显示整数",
+          "source": "https://www.xiaohongshu.com/explore/6b29214b000000001b028a68",
+          "observed_at": "2026-12-24T02:59:07+08:00"
+        },
+        "saves": {
+          "value": 1,
+          "display_raw": "1",
+          "precision": "原生显示整数",
+          "source": "https://www.xiaohongshu.com/explore/6b29214b000000001b028a68",
+          "observed_at": "2026-12-24T02:59:07+08:00"
+        },
+        "comments": {
+          "value": 2,
+          "display_raw": "2",
+          "precision": "原生显示整数",
+          "source": "https://www.xiaohongshu.com/explore/6b29214b000000001b028a68",
+          "observed_at": "2026-12-24T02:59:07+08:00"
+        },
+        "views": {
+          "value": null,
+          "reason": "原生详情本轮未取得可确认的该项数值"
+        },
+        "shares": {
+          "value": null,
+          "reason": "原生详情本轮未取得可确认的该项数值"
+        }
+      },
+      "structure": "周末熬夜与补觉引出难以保留自己的时间，再通向改变安排",
+      "study": "将作息和个人资源放进同一情境",
+      "evidence_limit": "个体健康信息和标题判断不引用。原作入口仍受平台访问条件影响。",
+      "fully_read_text": true,
+      "ip_fit": "仅学习观察。将作息和个人资源放进同一情境；面向 30+ 女性，实际需求强度待证。",
+      "performance": "有原生数值，无同账号、同形式、相近发布年龄的基线，未分级",
+      "comparable_baseline": null,
+      "current_goal": null,
+      "archive_identity": "历史日研清单未见同一原生作品 ID"
+    },
+    {
+      "id": "DR-20261224-01/X11",
+      "source_id": "6b1a63d3000000001201f84e",
+      "platform": "xiaohongshu",
+      "title": "女性！学会拒绝是你的权利",
+      "title_zh": "女性！学会拒绝是你的权利",
+      "author": "管他的呢～",
+      "published_at": null,
+      "published_display": "12-10",
+      "observed_at": "2026-12-24T02:59:07+08:00",
+      "format": "公开笔记作者文字",
+      "topic": "关系界限",
+      "batch": 1,
+      "source_url": "https://www.xiaohongshu.com/explore/6b1a63d3000000001201f84e",
+      "evidence_url": "https://www.xiaohongshu.com/explore/6b1a63d3000000001201f84e",
+      "reading_scope": "小红书原生详情作者文字自首段至末段。图像、影音和评论正文未用作证据。",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-24/DR-20261224-01/xiaohongshu.md#x11",
+      "metrics": {
+        "likes": {
+          "value": 3,
+          "display_raw": "3",
+          "precision": "原生显示整数",
+          "source": "https://www.xiaohongshu.com/explore/6b1a63d3000000001201f84e",
+          "observed_at": "2026-12-24T02:59:07+08:00"
+        },
+        "saves": {
+          "value": 1,
+          "display_raw": "1",
+          "precision": "原生显示整数",
+          "source": "https://www.xiaohongshu.com/explore/6b1a63d3000000001201f84e",
+          "observed_at": "2026-12-24T02:59:07+08:00"
+        },
+        "comments": {
+          "value": null,
+          "reason": "原生详情本轮未取得可确认的该项数值"
+        },
+        "views": {
+          "value": null,
+          "reason": "原生详情本轮未取得可确认的该项数值"
+        },
+        "shares": {
+          "value": null,
+          "reason": "原生详情本轮未取得可确认的该项数值"
+        }
+      },
+      "structure": "按选择权、及早表达和语气组织短文",
+      "study": "从人的选择讨论边界",
+      "evidence_limit": "缺真实需求与成效证据。原作入口仍受平台访问条件影响。",
+      "fully_read_text": true,
+      "ip_fit": "仅学习观察。从人的选择讨论边界；面向 30+ 女性，实际需求强度待证。",
+      "performance": "有原生数值，无同账号、同形式、相近发布年龄的基线，未分级",
+      "comparable_baseline": null,
+      "current_goal": null,
+      "archive_identity": "历史日研清单未见同一原生作品 ID"
+    },
+    {
+      "id": "DR-20261224-01/X12",
+      "source_id": "6b128afb000000000901799a",
+      "platform": "xiaohongshu",
+      "title": "真正厉害的人，都在管理自己的精力",
+      "title_zh": "真正厉害的人，都在管理自己的精力",
+      "author": "小圆慢慢来",
+      "published_at": null,
+      "published_display": "12-07",
+      "observed_at": "2026-12-24T03:01:00+08:00",
+      "format": "公开笔记作者文字",
+      "topic": "精力管理",
+      "batch": 2,
+      "source_url": "https://www.xiaohongshu.com/explore/6b128afb000000000901799a",
+      "evidence_url": "https://www.xiaohongshu.com/explore/6b128afb000000000901799a",
+      "reading_scope": "小红书原生详情作者文字自首段至末段。图像、影音和评论正文未用作证据。",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-24/DR-20261224-01/xiaohongshu.md#x12",
+      "metrics": {
+        "likes": {
+          "value": 43,
+          "display_raw": "43",
+          "precision": "原生显示整数",
+          "source": "https://www.xiaohongshu.com/explore/6b128afb000000000901799a",
+          "observed_at": "2026-12-24T03:01:00+08:00"
+        },
+        "saves": {
+          "value": 41,
+          "display_raw": "41",
+          "precision": "原生显示整数",
+          "source": "https://www.xiaohongshu.com/explore/6b128afb000000000901799a",
+          "observed_at": "2026-12-24T03:01:00+08:00"
+        },
+        "comments": {
+          "value": null,
+          "reason": "原生详情本轮未取得可确认的该项数值"
+        },
+        "views": {
+          "value": null,
+          "reason": "原生详情本轮未取得可确认的该项数值"
+        },
+        "shares": {
+          "value": null,
+          "reason": "原生详情本轮未取得可确认的该项数值"
+        }
+      },
+      "structure": "把书中的精力类别整理成记录、分类、匹配和调整",
+      "study": "把主观精力作为日程观察维度",
+      "evidence_limit": "书籍个人理解需独立对照。原作入口仍受平台访问条件影响。",
+      "fully_read_text": true,
+      "ip_fit": "仅学习观察。把主观精力作为日程观察维度；面向 30+ 女性，实际需求强度待证。",
+      "performance": "有原生数值，无同账号、同形式、相近发布年龄的基线，未分级",
+      "comparable_baseline": null,
+      "current_goal": null,
+      "archive_identity": "历史日研清单未见同一原生作品 ID"
+    },
+    {
+      "id": "DR-20261224-01/X13",
+      "source_id": "6b140a7c000000000f02a062",
+      "platform": "xiaohongshu",
+      "title": "吃的东西，骨量都记得🦴",
+      "title_zh": "吃的东西，骨量都记得🦴",
+      "author": "老编辑读配料表",
+      "published_at": null,
+      "published_display": "编辑于 3天前",
+      "observed_at": "2026-12-24T03:01:07+08:00",
+      "format": "公开笔记作者文字",
+      "topic": "骨骼健康",
+      "batch": 2,
+      "source_url": "https://www.xiaohongshu.com/explore/6b140a7c000000000f02a062",
+      "evidence_url": "https://www.xiaohongshu.com/explore/6b140a7c000000000f02a062",
+      "reading_scope": "小红书原生详情作者文字自首段至末段。图像、影音和评论正文未用作证据。",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-24/DR-20261224-01/xiaohongshu.md#x13",
+      "metrics": {
+        "likes": {
+          "value": 595,
+          "display_raw": "595",
+          "precision": "原生显示整数",
+          "source": "https://www.xiaohongshu.com/explore/6b140a7c000000000f02a062",
+          "observed_at": "2026-12-24T03:01:07+08:00"
+        },
+        "saves": {
+          "value": 407,
+          "display_raw": "407",
+          "precision": "原生显示整数",
+          "source": "https://www.xiaohongshu.com/explore/6b140a7c000000000f02a062",
+          "observed_at": "2026-12-24T03:01:07+08:00"
+        },
+        "comments": {
+          "value": 38,
+          "display_raw": "38",
+          "precision": "原生显示整数",
+          "source": "https://www.xiaohongshu.com/explore/6b140a7c000000000f02a062",
+          "observed_at": "2026-12-24T03:01:07+08:00"
+        },
+        "views": {
+          "value": null,
+          "reason": "原生详情本轮未取得可确认的该项数值"
+        },
+        "shares": {
+          "value": null,
+          "reason": "原生详情本轮未取得可确认的该项数值"
+        }
+      },
+      "structure": "由餐桌对照过渡到长期结构，结尾交代示意图边界",
+      "study": "在通俗图解内交代适用性",
+      "evidence_limit": "图示未核，食物和骨量的直接对应不采纳。原作入口仍受平台访问条件影响。",
+      "fully_read_text": true,
+      "ip_fit": "仅学习观察。在通俗图解内交代适用性；面向 30+ 女性，实际需求强度待证。",
+      "performance": "有原生数值，无同账号、同形式、相近发布年龄的基线，未分级",
+      "comparable_baseline": null,
+      "current_goal": null,
+      "archive_identity": "历史日研清单未见同一原生作品 ID"
+    },
+    {
+      "id": "DR-20261224-01/X14",
+      "source_id": "6af459d6000000002b007828",
+      "platform": "xiaohongshu",
+      "title": "现在练腹，是为70岁还能自在旅行",
+      "title_zh": "现在练腹，是为70岁还能自在旅行",
+      "author": "张希龙运动体能康复师",
+      "published_at": null,
+      "published_display": "11-11",
+      "observed_at": "2026-12-24T03:01:09+08:00",
+      "format": "公开笔记作者文字",
+      "topic": "活动能力",
+      "batch": 2,
+      "source_url": "https://www.xiaohongshu.com/explore/6af459d6000000002b007828",
+      "evidence_url": "https://www.xiaohongshu.com/explore/6af459d6000000002b007828",
+      "reading_scope": "小红书原生详情作者文字自首段至末段。图像、影音和评论正文未用作证据。",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-24/DR-20261224-01/xiaohongshu.md#x14",
+      "metrics": {
+        "likes": {
+          "value": 28000,
+          "display_raw": "2.8万",
+          "precision": "原生显示约数",
+          "source": "https://www.xiaohongshu.com/explore/6af459d6000000002b007828",
+          "observed_at": "2026-12-24T03:01:09+08:00"
+        },
+        "saves": {
+          "value": 34000,
+          "display_raw": "3.4万",
+          "precision": "原生显示约数",
+          "source": "https://www.xiaohongshu.com/explore/6af459d6000000002b007828",
+          "observed_at": "2026-12-24T03:01:09+08:00"
+        },
+        "comments": {
+          "value": 129,
+          "display_raw": "129",
+          "precision": "原生显示整数",
+          "source": "https://www.xiaohongshu.com/explore/6af459d6000000002b007828",
+          "observed_at": "2026-12-24T03:01:09+08:00"
+        },
+        "views": {
+          "value": null,
+          "reason": "原生详情本轮未取得可确认的该项数值"
+        },
+        "shares": {
+          "value": null,
+          "reason": "原生详情本轮未取得可确认的该项数值"
+        }
+      },
+      "structure": "用旅行、久坐和楼梯解释为何关注髋部能力",
+      "study": "以想保有的生活自由串起功能问题",
+      "evidence_limit": "标题和正文重点有差别，动作剂量和疗效不采用。原作入口仍受平台访问条件影响。",
+      "fully_read_text": true,
+      "ip_fit": "仅学习观察。以想保有的生活自由串起功能问题；面向 30+ 女性，实际需求强度待证。",
+      "performance": "有原生数值，无同账号、同形式、相近发布年龄的基线，未分级",
+      "comparable_baseline": null,
+      "current_goal": null,
+      "archive_identity": "历史日研清单未见同一原生作品 ID"
+    },
+    {
+      "id": "DR-20261224-01/X15",
+      "source_id": "6b23b9c4000000000d032681",
+      "platform": "xiaohongshu",
+      "title": "85年，41岁，让我保持高精力的5个微习惯",
+      "title_zh": "85年，41岁，让我保持高精力的5个微习惯",
+      "author": "安安成长之路",
+      "published_at": null,
+      "published_display": "6天前",
+      "observed_at": "2026-12-24T03:01:11+08:00",
+      "format": "公开笔记作者文字",
+      "topic": "精力管理",
+      "batch": 2,
+      "source_url": "https://www.xiaohongshu.com/explore/6b23b9c4000000000d032681",
+      "evidence_url": "https://www.xiaohongshu.com/explore/6b23b9c4000000000d032681",
+      "reading_scope": "小红书原生详情作者文字自首段至末段。图像、影音和评论正文未用作证据。",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-24/DR-20261224-01/xiaohongshu.md#x15",
+      "metrics": {
+        "likes": {
+          "value": 17,
+          "display_raw": "17",
+          "precision": "原生显示整数",
+          "source": "https://www.xiaohongshu.com/explore/6b23b9c4000000000d032681",
+          "observed_at": "2026-12-24T03:01:11+08:00"
+        },
+        "saves": {
+          "value": 6,
+          "display_raw": "6",
+          "precision": "原生显示整数",
+          "source": "https://www.xiaohongshu.com/explore/6b23b9c4000000000d032681",
+          "observed_at": "2026-12-24T03:01:11+08:00"
+        },
+        "comments": {
+          "value": 24,
+          "display_raw": "24",
+          "precision": "原生显示整数",
+          "source": "https://www.xiaohongshu.com/explore/6b23b9c4000000000d032681",
+          "observed_at": "2026-12-24T03:01:11+08:00"
+        },
+        "views": {
+          "value": null,
+          "reason": "原生详情本轮未取得可确认的该项数值"
+        },
+        "shares": {
+          "value": null,
+          "reason": "原生详情本轮未取得可确认的该项数值"
+        }
+      },
+      "structure": "起床、睡前、任务堆积与额外请求各有一个情境",
+      "study": "比较可选小习惯的生活入口",
+      "evidence_limit": "只保留叙事结构。原作入口仍受平台访问条件影响。",
+      "fully_read_text": true,
+      "ip_fit": "仅学习观察。比较可选小习惯的生活入口；面向 30+ 女性，实际需求强度待证。",
+      "performance": "有原生数值，无同账号、同形式、相近发布年龄的基线，未分级",
+      "comparable_baseline": null,
+      "current_goal": null,
+      "archive_identity": "历史日研清单未见同一原生作品 ID"
+    },
+    {
+      "id": "DR-20261224-01/X16",
+      "source_id": "6a715c8f000000002500a389",
+      "platform": "xiaohongshu",
+      "title": "什么都不如好好休息",
+      "title_zh": "什么都不如好好休息",
+      "author": "可可的治愈日记",
+      "published_at": null,
+      "published_display": "08-04",
+      "observed_at": "2026-12-24T03:02:32+08:00",
+      "format": "公开笔记作者文字",
+      "topic": "精力管理",
+      "batch": 3,
+      "source_url": "https://www.xiaohongshu.com/explore/6a715c8f000000002500a389",
+      "evidence_url": "https://www.xiaohongshu.com/explore/6a715c8f000000002500a389",
+      "reading_scope": "小红书原生详情作者文字自首段至末段。图像、影音和评论正文未用作证据。",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-24/DR-20261224-01/xiaohongshu.md#x16",
+      "metrics": {
+        "likes": {
+          "value": 13000,
+          "display_raw": "1.3万",
+          "precision": "原生显示约数",
+          "source": "https://www.xiaohongshu.com/explore/6a715c8f000000002500a389",
+          "observed_at": "2026-12-24T03:02:32+08:00"
+        },
+        "saves": {
+          "value": 5851,
+          "display_raw": "5851",
+          "precision": "原生显示整数",
+          "source": "https://www.xiaohongshu.com/explore/6a715c8f000000002500a389",
+          "observed_at": "2026-12-24T03:02:32+08:00"
+        },
+        "comments": {
+          "value": 135,
+          "display_raw": "135",
+          "precision": "原生显示整数",
+          "source": "https://www.xiaohongshu.com/explore/6a715c8f000000002500a389",
+          "observed_at": "2026-12-24T03:02:32+08:00"
+        },
+        "views": {
+          "value": null,
+          "reason": "原生详情本轮未取得可确认的该项数值"
+        },
+        "shares": {
+          "value": null,
+          "reason": "原生详情本轮未取得可确认的该项数值"
+        }
+      },
+      "structure": "按身体、注意、感官、社交等体验列休息情境",
+      "study": "比较不同场合的恢复需求",
+      "evidence_limit": "引述体系未对照原作。原作入口仍受平台访问条件影响。",
+      "fully_read_text": true,
+      "ip_fit": "仅学习观察。比较不同场合的恢复需求；面向 30+ 女性，实际需求强度待证。",
+      "performance": "有原生数值，无同账号、同形式、相近发布年龄的基线，未分级",
+      "comparable_baseline": null,
+      "current_goal": null,
+      "archive_identity": "历史日研清单未见同一原生作品 ID"
+    },
+    {
+      "id": "DR-20261224-01/X17",
+      "source_id": "6ab6540a000000000f03b99d",
+      "platform": "xiaohongshu",
+      "title": "下楼总觉得腿软？这6个动作专门练“下楼能力”",
+      "title_zh": "下楼总觉得腿软？这6个动作专门练“下楼能力”",
+      "author": "Flowwise",
+      "published_at": null,
+      "published_display": "09-25",
+      "observed_at": "2026-12-24T03:02:32+08:00",
+      "format": "公开笔记作者文字",
+      "topic": "活动能力",
+      "batch": 3,
+      "source_url": "https://www.xiaohongshu.com/explore/6ab6540a000000000f03b99d",
+      "evidence_url": "https://www.xiaohongshu.com/explore/6ab6540a000000000f03b99d",
+      "reading_scope": "小红书原生详情作者文字自首段至末段。图像、影音和评论正文未用作证据。",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-24/DR-20261224-01/xiaohongshu.md#x17",
+      "metrics": {
+        "likes": {
+          "value": 18,
+          "display_raw": "18",
+          "precision": "原生显示整数",
+          "source": "https://www.xiaohongshu.com/explore/6ab6540a000000000f03b99d",
+          "observed_at": "2026-12-24T03:02:32+08:00"
+        },
+        "saves": {
+          "value": 24,
+          "display_raw": "24",
+          "precision": "原生显示整数",
+          "source": "https://www.xiaohongshu.com/explore/6ab6540a000000000f03b99d",
+          "observed_at": "2026-12-24T03:02:32+08:00"
+        },
+        "comments": {
+          "value": null,
+          "reason": "原生详情本轮未取得可确认的该项数值"
+        },
+        "views": {
+          "value": null,
+          "reason": "原生详情本轮未取得可确认的该项数值"
+        },
+        "shares": {
+          "value": null,
+          "reason": "原生详情本轮未取得可确认的该项数值"
+        }
+      },
+      "structure": "以熟龄女性下楼困扰拆解控制和支撑，末尾列停止与求助条件",
+      "study": "把生活安全写进功能说明",
+      "evidence_limit": "剂量和影音未核。原作入口仍受平台访问条件影响。",
+      "fully_read_text": true,
+      "ip_fit": "仅学习观察。把生活安全写进功能说明；面向 30+ 女性，实际需求强度待证。",
+      "performance": "有原生数值，无同账号、同形式、相近发布年龄的基线，未分级",
+      "comparable_baseline": null,
+      "current_goal": null,
+      "archive_identity": "历史日研清单未见同一原生作品 ID"
+    },
+    {
+      "id": "DR-20261224-01/X18",
+      "source_id": "6b0a6aa50000000024032e98",
+      "platform": "xiaohongshu",
+      "title": "不随便借钱，怎么礼貌拒绝？",
+      "title_zh": "不随便借钱，怎么礼貌拒绝？",
+      "author": "日子慢慢好",
+      "published_at": null,
+      "published_display": "12-04",
+      "observed_at": "2026-12-24T03:02:32+08:00",
+      "format": "公开笔记作者文字",
+      "topic": "关系界限",
+      "batch": 3,
+      "source_url": "https://www.xiaohongshu.com/explore/6b0a6aa50000000024032e98",
+      "evidence_url": "https://www.xiaohongshu.com/explore/6b0a6aa50000000024032e98",
+      "reading_scope": "小红书原生详情作者文字自首段至末段。图像、影音和评论正文未用作证据。",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-24/DR-20261224-01/xiaohongshu.md#x18",
+      "metrics": {
+        "likes": {
+          "value": null,
+          "reason": "原生详情本轮未取得可确认的该项数值"
+        },
+        "saves": {
+          "value": null,
+          "reason": "原生详情本轮未取得可确认的该项数值"
+        },
+        "comments": {
+          "value": null,
+          "reason": "原生详情本轮未取得可确认的该项数值"
+        },
+        "views": {
+          "value": null,
+          "reason": "原生详情本轮未取得可确认的该项数值"
+        },
+        "shares": {
+          "value": null,
+          "reason": "原生详情本轮未取得可确认的该项数值"
+        }
+      },
+      "structure": "同一亲友请求下比较温和、简短和被继续劝说时的表达",
+      "study": "从沟通压力区分回应选择",
+      "evidence_limit": "不保存私人收支资料。原作入口仍受平台访问条件影响。",
+      "fully_read_text": true,
+      "ip_fit": "仅学习观察。从沟通压力区分回应选择；面向 30+ 女性，实际需求强度待证。",
+      "performance": "原生指标和可比基线均缺，未分级",
+      "comparable_baseline": null,
+      "current_goal": null,
+      "archive_identity": "历史日研清单未见同一原生作品 ID"
+    },
+    {
+      "id": "DR-20261224-01/X19",
+      "source_id": "6ab115e9000000003803565b",
+      "platform": "xiaohongshu",
+      "title": "35岁后只取不存，你的\"骨量存款\"还剩多少？",
+      "title_zh": "35岁后只取不存，你的\"骨量存款\"还剩多少？",
+      "author": "兰酱的笔记",
+      "published_at": null,
+      "published_display": "09-21",
+      "observed_at": "2026-12-24T03:02:40+08:00",
+      "format": "公开笔记作者文字",
+      "topic": "骨骼健康",
+      "batch": 3,
+      "source_url": "https://www.xiaohongshu.com/explore/6ab115e9000000003803565b",
+      "evidence_url": "https://www.xiaohongshu.com/explore/6ab115e9000000003803565b",
+      "reading_scope": "小红书原生详情作者文字自首段至末段。图像、影音和评论正文未用作证据。",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-24/DR-20261224-01/xiaohongshu.md#x19",
+      "metrics": {
+        "likes": {
+          "value": 30,
+          "display_raw": "30",
+          "precision": "原生显示整数",
+          "source": "https://www.xiaohongshu.com/explore/6ab115e9000000003803565b",
+          "observed_at": "2026-12-24T03:02:40+08:00"
+        },
+        "saves": {
+          "value": 31,
+          "display_raw": "31",
+          "precision": "原生显示整数",
+          "source": "https://www.xiaohongshu.com/explore/6ab115e9000000003803565b",
+          "observed_at": "2026-12-24T03:02:40+08:00"
+        },
+        "comments": {
+          "value": 15,
+          "display_raw": "15",
+          "precision": "原生显示整数",
+          "source": "https://www.xiaohongshu.com/explore/6ab115e9000000003803565b",
+          "observed_at": "2026-12-24T03:02:40+08:00"
+        },
+        "views": {
+          "value": null,
+          "reason": "原生详情本轮未取得可确认的该项数值"
+        },
+        "shares": {
+          "value": null,
+          "reason": "原生详情本轮未取得可确认的该项数值"
+        }
+      },
+      "structure": "用储蓄比喻进入检查目的、过程和报告阅读",
+      "study": "把功能解释与结果解释分开",
+      "evidence_limit": "年龄、阈值和补充剂建议均不采用。原作入口仍受平台访问条件影响。",
+      "fully_read_text": true,
+      "ip_fit": "仅学习观察。把功能解释与结果解释分开；面向 30+ 女性，实际需求强度待证。",
+      "performance": "有原生数值，无同账号、同形式、相近发布年龄的基线，未分级",
+      "comparable_baseline": null,
+      "current_goal": null,
+      "archive_identity": "历史日研清单未见同一原生作品 ID"
+    },
+    {
+      "id": "DR-20261224-01/X20",
+      "source_id": "6b092a44000000001603ec1a",
+      "platform": "xiaohongshu",
+      "title": "不想借钱，怎么开口拒绝",
+      "title_zh": "不想借钱，怎么开口拒绝",
+      "author": "话到嘴边",
+      "published_at": null,
+      "published_display": "11-27",
+      "observed_at": "2026-12-24T03:03:17+08:00",
+      "format": "公开笔记作者文字",
+      "topic": "关系界限",
+      "batch": 3,
+      "source_url": "https://www.xiaohongshu.com/explore/6b092a44000000001603ec1a",
+      "evidence_url": "https://www.xiaohongshu.com/explore/6b092a44000000001603ec1a",
+      "reading_scope": "小红书原生详情作者文字自首段至末段。图像、影音和评论正文未用作证据。",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-24/DR-20261224-01/xiaohongshu.md#x20",
+      "metrics": {
+        "likes": {
+          "value": 9,
+          "display_raw": "9",
+          "precision": "原生显示整数",
+          "source": "https://www.xiaohongshu.com/explore/6b092a44000000001603ec1a",
+          "observed_at": "2026-12-24T03:03:17+08:00"
+        },
+        "saves": {
+          "value": 6,
+          "display_raw": "6",
+          "precision": "原生显示整数",
+          "source": "https://www.xiaohongshu.com/explore/6b092a44000000001603ec1a",
+          "observed_at": "2026-12-24T03:03:17+08:00"
+        },
+        "comments": {
+          "value": null,
+          "reason": "原生详情本轮未取得可确认的该项数值"
+        },
+        "views": {
+          "value": null,
+          "reason": "原生详情本轮未取得可确认的该项数值"
+        },
+        "shares": {
+          "value": null,
+          "reason": "原生详情本轮未取得可确认的该项数值"
+        }
+      },
+      "structure": "按直接说明、其他帮助与追问分情境",
+      "study": "看关系距离如何影响表达",
+      "evidence_limit": "不采用虚构理由和攻击性回应。原作入口仍受平台访问条件影响。",
+      "fully_read_text": true,
+      "ip_fit": "仅学习观察。看关系距离如何影响表达；面向 30+ 女性，实际需求强度待证。",
+      "performance": "有原生数值，无同账号、同形式、相近发布年龄的基线，未分级",
+      "comparable_baseline": null,
+      "current_goal": null,
+      "archive_identity": "历史日研清单未见同一原生作品 ID"
+    },
+    {
+      "id": "YTR-20261224-01/A01",
+      "source_id": "5hJNo9w_Aic",
+      "platform": "youtube",
+      "title": "Mayo Clinic Minute: What is hip preservation?",
+      "title_zh": "年轻与熟龄之间的保髋诊疗",
+      "author": "Mayo Clinic（发布者官网确认）",
+      "published_at": null,
+      "published_display": "YouTube 发布日未核。发布者页面日期 June 24, 2024",
+      "observed_at": "2026-12-24T03:03:47+08:00",
+      "format": "A 出版方一分钟短片，原生 Shorts 分类未核",
+      "topic": "活动能力与求助",
+      "source_url": "https://www.youtube.com/watch?v=5hJNo9w_Aic",
+      "evidence_url": "https://newsnetwork.mayoclinic.org/n7-mcnn/7bcc9724adf7b803/uploads/2024/06/SCRIPT-MCM-jthEDITS_HIp-Preservation-reviewed.pdf",
+      "episode_verification_url": "https://newsnetwork.mayoclinic.org/discussion/mayo-clinic-minute-what-is-hip-preservation/",
+      "reading_scope": "Mayo Clinic News Network 同集正式英文播出稿，第 1 页，L0–L29。节目播出正文从首句至收尾。",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-24/DR-20261224-01/youtube.md#a01",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        },
+        "likes": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        },
+        "comments": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        },
+        "saves": {
+          "value": null,
+          "reason": "YouTube 公开收藏指标未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        },
+        "retention": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        }
+      },
+      "structure": "由成人髋部不适可能涉及既往结构差异引入，讲中间年龄人群如何获得专业评估，再交代手术适用性",
+      "study": "学习按人群差别说明求助",
+      "evidence_limit": "结构解释和具体手术不作本人建议。未核原生音画、字幕和指标。",
+      "fully_read_text": true,
+      "ip_fit": "仅学习观察。学习按人群差别说明求助；面向 30+ 女性，实际需求强度待证。",
+      "performance": "原生指标和可比基线均缺，未分级",
+      "comparable_baseline": null,
+      "current_goal": null,
+      "archive_identity": "历史日研清单未见同一原生作品 ID"
+    },
+    {
+      "id": "YTR-20261224-01/A02",
+      "source_id": "54kYEtvieUk",
+      "platform": "youtube",
+      "title": "Mayo Clinic Minute: Solving back pain problems",
+      "title_zh": "为什么背痛需要分层判断",
+      "author": "Mayo Clinic（发布者官网确认）",
+      "published_at": null,
+      "published_display": "YouTube 发布日未核。发布者页面日期 October 14, 2022",
+      "observed_at": "2026-12-24T03:03:47+08:00",
+      "format": "A 出版方一分钟短片，原生 Shorts 分类未核",
+      "topic": "活动能力与求助",
+      "source_url": "https://www.youtube.com/watch?v=54kYEtvieUk",
+      "evidence_url": "https://newsnetwork.mayoclinic.org/n7-mcnn/7bcc9724adf7b803/uploads/2021/10/Mayo-Clinic-Minute-Solving-back-pain-problems.pdf",
+      "episode_verification_url": "https://newsnetwork.mayoclinic.org/discussion/mayo-clinic-minute-solving-back-pain-problems/",
+      "reading_scope": "Mayo Clinic News Network 同集正式英文播出稿，第 1–2 页，L0–L42。节目播出正文从首句至收尾。",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-24/DR-20261224-01/youtube.md#a02",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        },
+        "likes": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        },
+        "comments": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        },
+        "saves": {
+          "value": null,
+          "reason": "YouTube 公开收藏指标未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        },
+        "retention": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        }
+      },
+      "structure": "从常见困扰进入多来源和查因难点，再讲不同层级的评估思路",
+      "study": "先解释为什么同一症状需要分层沟通",
+      "evidence_limit": "比例、疗效、冰热敷和手术适用性不采用。未核原生音画、字幕和指标。",
+      "fully_read_text": true,
+      "ip_fit": "仅学习观察。先解释为什么同一症状需要分层沟通；面向 30+ 女性，实际需求强度待证。",
+      "performance": "原生指标和可比基线均缺，未分级",
+      "comparable_baseline": null,
+      "current_goal": null,
+      "archive_identity": "历史日研清单未见同一原生作品 ID"
+    },
+    {
+      "id": "YTR-20261224-01/A03",
+      "source_id": "oF32NlxH-R0",
+      "platform": "youtube",
+      "title": "Mayo Clinic Minute: Fighting arthritis with food",
+      "title_zh": "关节困扰和饮食怎么讲",
+      "author": "Mayo Clinic（发布者官网确认）",
+      "published_at": null,
+      "published_display": "YouTube 发布日未核。发布者页面日期 November 5, 2019",
+      "observed_at": "2026-12-24T03:03:47+08:00",
+      "format": "A 出版方一分钟短片，原生 Shorts 分类未核",
+      "topic": "活动能力与生活",
+      "source_url": "https://www.youtube.com/watch?v=oF32NlxH-R0",
+      "evidence_url": "https://newsnetwork.mayoclinic.org/n7-mcnn/7bcc9724adf7b803/uploads/2019/10/MCM-Fighting-arthritis-with-food.pdf",
+      "episode_verification_url": "https://newsnetwork.mayoclinic.org/discussion/mayo-clinic-minute-fighting-arthritis-with-food/",
+      "reading_scope": "Mayo Clinic News Network 同集正式英文播出稿，第 1 页，L0–L29。节目播出正文从首句至收尾。",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-24/DR-20261224-01/youtube.md#a03",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        },
+        "likes": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        },
+        "comments": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        },
+        "saves": {
+          "value": null,
+          "reason": "YouTube 公开收藏指标未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        },
+        "retention": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        }
+      },
+      "structure": "从熟悉食物提出疑问，转到关节炎不同类型及饮食在多因素管理中的位置",
+      "study": "用生活选择替代单一归因",
+      "evidence_limit": "饮食、体重、炎症和疼痛主张须独立核证。未核原生音画、字幕和指标。",
+      "fully_read_text": true,
+      "ip_fit": "仅学习观察。用生活选择替代单一归因；面向 30+ 女性，实际需求强度待证。",
+      "performance": "原生指标和可比基线均缺，未分级",
+      "comparable_baseline": null,
+      "current_goal": null,
+      "archive_identity": "历史日研清单未见同一原生作品 ID"
+    },
+    {
+      "id": "YTR-20261224-01/A04",
+      "source_id": "irTG3UHjU7I",
+      "platform": "youtube",
+      "title": "Mayo Clinic Minute: 3 tips for healthy fitness during winter",
+      "title_zh": "寒天户外活动怎么准备",
+      "author": "Mayo Clinic（发布者官网确认）",
+      "published_at": null,
+      "published_display": "YouTube 发布日未核。发布者页面日期 February 9, 2018",
+      "observed_at": "2026-12-24T03:03:47+08:00",
+      "format": "A 出版方一分钟短片，原生 Shorts 分类未核",
+      "topic": "冬季活动",
+      "source_url": "https://www.youtube.com/watch?v=irTG3UHjU7I",
+      "evidence_url": "https://newsnetwork.mayoclinic.org/n7-mcnn/7bcc9724adf7b803/uploads/2018/02/MCM-3-tips-for-healthy-fitness-during-winter-SCRIPT.pdf",
+      "episode_verification_url": "https://newsnetwork.mayoclinic.org/discussion/mayo-clinic-minute-3-tips-for-healthy-fitness-during-winter/",
+      "reading_scope": "Mayo Clinic News Network 同集正式英文播出稿，第 1–2 页，L0–L45。节目播出正文从首句至收尾。",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-24/DR-20261224-01/youtube.md#a04",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        },
+        "likes": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        },
+        "comments": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        },
+        "saves": {
+          "value": null,
+          "reason": "YouTube 公开收藏指标未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        },
+        "retention": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        }
+      },
+      "structure": "按天气、分层衣物和对水分的留意组织，并用运动结束后体感作为收尾",
+      "study": "学习活动前、中、后的观察顺序",
+      "evidence_limit": "原稿气候和运动场景国外，剂量及个体风险未核。未核原生音画、字幕和指标。",
+      "fully_read_text": true,
+      "ip_fit": "仅学习观察。学习活动前、中、后的观察顺序；面向 30+ 女性，实际需求强度待证。",
+      "performance": "原生指标和可比基线均缺，未分级",
+      "comparable_baseline": null,
+      "current_goal": null,
+      "archive_identity": "历史日研清单未见同一原生作品 ID"
+    },
+    {
+      "id": "YTR-20261224-01/A05",
+      "source_id": "B7AFVPAu448",
+      "platform": "youtube",
+      "title": "Mayo Clinic Minute: Why wrists are a common casualty of winter",
+      "title_zh": "冬天滑倒为何常涉及手腕",
+      "author": "Mayo Clinic（发布者官网确认）",
+      "published_at": null,
+      "published_display": "YouTube 发布日未核。发布者页面日期 January 11, 2023",
+      "observed_at": "2026-12-24T03:03:58+08:00",
+      "format": "A 出版方一分钟短片，原生 Shorts 分类未核",
+      "topic": "冬季活动",
+      "source_url": "https://www.youtube.com/watch?v=B7AFVPAu448",
+      "evidence_url": "https://newsnetwork.mayoclinic.org/n7-mcnn/7bcc9724adf7b803/uploads/2023/01/Script-MCM-Why-wrists-are-a-common-casualty-of-winter.pdf",
+      "episode_verification_url": "https://newsnetwork.mayoclinic.org/discussion/mayo-clinic-minute-why-wrists-are-a-common-casualty-of-winter/",
+      "reading_scope": "Mayo Clinic News Network 同集正式英文播出稿，第 1 页，L0–L37。节目播出正文从首句至收尾。",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-24/DR-20261224-01/youtube.md#a05",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        },
+        "likes": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        },
+        "comments": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        },
+        "saves": {
+          "value": null,
+          "reason": "YouTube 公开收藏指标未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        },
+        "retention": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        }
+      },
+      "structure": "从冰雪滑倒和身体本能支撑切入，讲熟龄风险分层并落到环境支撑",
+      "study": "用一个动作解释生活安全为何值得提前考虑",
+      "evidence_limit": "骨折照护与时限不采用。未核原生音画、字幕和指标。",
+      "fully_read_text": true,
+      "ip_fit": "仅学习观察。用一个动作解释生活安全为何值得提前考虑；面向 30+ 女性，实际需求强度待证。",
+      "performance": "原生指标和可比基线均缺，未分级",
+      "comparable_baseline": null,
+      "current_goal": null,
+      "archive_identity": "历史日研清单未见同一原生作品 ID"
+    },
+    {
+      "id": "YTR-20261224-01/A06",
+      "source_id": "r-x5QZ-OmSI",
+      "platform": "youtube",
+      "title": "Mayo Clinic Minute: Practical tips for a healthier winter",
+      "title_zh": "冬天可以怎么保持活动与照顾自己",
+      "author": "Mayo Clinic（发布者官网确认）",
+      "published_at": null,
+      "published_display": "YouTube 发布日未核。发布者页面日期 January 22, 2020",
+      "observed_at": "2026-12-24T03:03:58+08:00",
+      "format": "A 出版方一分钟短片，原生 Shorts 分类未核",
+      "topic": "冬季活动",
+      "source_url": "https://www.youtube.com/watch?v=r-x5QZ-OmSI",
+      "evidence_url": "https://newsnetwork.mayoclinic.org/n7-mcnn/7bcc9724adf7b803/uploads/2020/01/Practical-tips-for-a-healthier-winter-1.pdf",
+      "episode_verification_url": "https://newsnetwork.mayoclinic.org/discussion/mayo-clinic-minute-practical-tips-for-a-healthier-winter/",
+      "reading_scope": "Mayo Clinic News Network 同集正式英文播出稿，第 1–2 页，L0–L39。节目播出正文从首句至收尾。",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-24/DR-20261224-01/youtube.md#a06",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        },
+        "likes": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        },
+        "comments": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        },
+        "saves": {
+          "value": null,
+          "reason": "YouTube 公开收藏指标未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        },
+        "retention": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        }
+      },
+      "structure": "从冬天想少出门写到室内外活动选择，再带出家居环境与求助情境",
+      "study": "学习把活动提示分成有条件的选择",
+      "evidence_limit": "湿度、营养补充、呼吸道风险均需另核。未核原生音画、字幕和指标。",
+      "fully_read_text": true,
+      "ip_fit": "仅学习观察。学习把活动提示分成有条件的选择；面向 30+ 女性，实际需求强度待证。",
+      "performance": "原生指标和可比基线均缺，未分级",
+      "comparable_baseline": null,
+      "current_goal": null,
+      "archive_identity": "历史日研清单未见同一原生作品 ID"
+    },
+    {
+      "id": "YTR-20261224-01/A07",
+      "source_id": "H08ugUwD_Xw",
+      "platform": "youtube",
+      "title": "Mayo Clinic Minute: Safety tips to keep you out of the emergency department this winter",
+      "title_zh": "冬季急诊医生如何讲生活风险",
+      "author": "Mayo Clinic（发布者官网确认）",
+      "published_at": null,
+      "published_display": "YouTube 发布日未核。发布者页面日期 December 21, 2022",
+      "observed_at": "2026-12-24T03:03:58+08:00",
+      "format": "A 出版方一分钟短片，原生 Shorts 分类未核",
+      "topic": "冬季活动",
+      "source_url": "https://www.youtube.com/watch?v=H08ugUwD_Xw",
+      "evidence_url": "https://newsnetwork.mayoclinic.org/n7-mcnn/7bcc9724adf7b803/uploads/2020/01/MCM-Winter-Safety.pdf",
+      "episode_verification_url": "https://newsnetwork.mayoclinic.org/discussion/mayo-clinic-minute-safety-tips-to-keep-you-out-of-the-emergency-department-this-winter/",
+      "reading_scope": "Mayo Clinic News Network 同集正式英文播出稿，第 1 页，L0–L28。节目播出正文从首句至收尾。",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-24/DR-20261224-01/youtube.md#a07",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        },
+        "likes": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        },
+        "comments": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        },
+        "saves": {
+          "value": null,
+          "reason": "YouTube 公开收藏指标未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        },
+        "retention": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        }
+      },
+      "structure": "以户外劳动、室内环境和上下车跌倒区分三类情景",
+      "study": "学习把风险提示放在具体动作与地点",
+      "evidence_limit": "应急处置、报警和医学判断不作为本文建议。未核原生音画、字幕和指标。",
+      "fully_read_text": true,
+      "ip_fit": "仅学习观察。学习把风险提示放在具体动作与地点；面向 30+ 女性，实际需求强度待证。",
+      "performance": "原生指标和可比基线均缺，未分级",
+      "comparable_baseline": null,
+      "current_goal": null,
+      "archive_identity": "历史日研清单未见同一原生作品 ID"
+    },
+    {
+      "id": "YTR-20261224-01/A08",
+      "source_id": "3QfMXwHGsKc",
+      "platform": "youtube",
+      "title": "Mayo Clinic Minute: 5 exercises you can do without leaving your desk",
+      "title_zh": "如何把活动放进工位日常",
+      "author": "Mayo Clinic（发布者官网确认）",
+      "published_at": null,
+      "published_display": "YouTube 发布日未核。发布者页面日期 November 30, 2022",
+      "observed_at": "2026-12-24T03:04:08+08:00",
+      "format": "A 出版方一分钟短片，原生 Shorts 分类未核",
+      "topic": "活动能力与生活",
+      "source_url": "https://www.youtube.com/watch?v=3QfMXwHGsKc",
+      "evidence_url": "https://newsnetwork.mayoclinic.org/n7-mcnn/7bcc9724adf7b803/uploads/2020/10/MCM-5-exercises-you-can-do-at-your-desk-SCRIPT.pdf",
+      "episode_verification_url": "https://newsnetwork.mayoclinic.org/discussion/mayo-clinic-minute-5-exercises-you-can-do-without-leaving-your-desk/",
+      "reading_scope": "Mayo Clinic News Network 同集正式英文播出稿，第 1 页，L0–L30。节目播出正文从首句至收尾。",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-24/DR-20261224-01/youtube.md#a08",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        },
+        "likes": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        },
+        "comments": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        },
+        "saves": {
+          "value": null,
+          "reason": "YouTube 公开收藏指标未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        },
+        "retention": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        }
+      },
+      "structure": "从时间和空间受限切入，用家具旁的动作类别说明间歇活动的设计",
+      "study": "把久坐话题落到可识别的空间限制",
+      "evidence_limit": "训练频率、动作细节及适用性未核。未核原生音画、字幕和指标。",
+      "fully_read_text": true,
+      "ip_fit": "仅学习观察。把久坐话题落到可识别的空间限制；面向 30+ 女性，实际需求强度待证。",
+      "performance": "原生指标和可比基线均缺，未分级",
+      "comparable_baseline": null,
+      "current_goal": null,
+      "archive_identity": "历史日研清单未见同一原生作品 ID"
+    },
+    {
+      "id": "YTR-20261224-01/A09",
+      "source_id": "L4z4-rhGrWY",
+      "platform": "youtube",
+      "title": "Mayo Clinic Minute: Prescribing nature for mental, physical health",
+      "title_zh": "把自然接触写进自我照顾",
+      "author": "Mayo Clinic（发布者官网确认）",
+      "published_at": null,
+      "published_display": "YouTube 发布日未核。发布者页面日期 April 21, 2024",
+      "observed_at": "2026-12-24T03:04:08+08:00",
+      "format": "A 出版方一分钟短片，原生 Shorts 分类未核",
+      "topic": "精力与情绪",
+      "source_url": "https://www.youtube.com/watch?v=L4z4-rhGrWY",
+      "evidence_url": "https://newsnetwork.mayoclinic.org/n7-mcnn/7bcc9724adf7b803/uploads/2022/08/MCM_Prescribing-nature-for-mental-physical-health.pdf",
+      "episode_verification_url": "https://newsnetwork.mayoclinic.org/discussion/mayo-clinic-minute-prescribing-nature-for-mental-physical-health/",
+      "reading_scope": "Mayo Clinic News Network 同集正式英文播出稿，第 1 页，L0–L41。节目播出正文从首句至收尾。",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-24/DR-20261224-01/youtube.md#a09",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        },
+        "likes": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        },
+        "comments": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        },
+        "saves": {
+          "value": null,
+          "reason": "YouTube 公开收藏指标未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        },
+        "retention": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        }
+      },
+      "structure": "解释自然连接的概念，介绍户外或室内的不同入口",
+      "study": "表现资源不同时仍有可选择的生活情境",
+      "evidence_limit": "不采用剂量和心身疗效主张。未核原生音画、字幕和指标。",
+      "fully_read_text": true,
+      "ip_fit": "仅学习观察。表现资源不同时仍有可选择的生活情境；面向 30+ 女性，实际需求强度待证。",
+      "performance": "原生指标和可比基线均缺，未分级",
+      "comparable_baseline": null,
+      "current_goal": null,
+      "archive_identity": "历史日研清单未见同一原生作品 ID"
+    },
+    {
+      "id": "YTR-20261224-01/A10",
+      "source_id": "d3ySCLBD-j4",
+      "platform": "youtube",
+      "title": "Mayo Clinic Minute: How change in sunlight can affect your mood",
+      "title_zh": "日照变化时怎样观察精力与情绪",
+      "author": "Mayo Clinic（发布者官网确认）",
+      "published_at": null,
+      "published_display": "YouTube 发布日未核。发布者页面日期 October 31, 2024",
+      "observed_at": "2026-12-24T03:04:20+08:00",
+      "format": "A 出版方一分钟短片，原生 Shorts 分类未核",
+      "topic": "精力与情绪",
+      "source_url": "https://www.youtube.com/watch?v=d3ySCLBD-j4",
+      "evidence_url": "https://newsnetwork.mayoclinic.org/n7-mcnn/7bcc9724adf7b803/uploads/2023/10/SCRIPT-MCM-Change-in-sunlight-affect-mood-FINAL29.pdf",
+      "episode_verification_url": "https://newsnetwork.mayoclinic.org/discussion/mayo-clinic-minute-how-change-in-sunlight-can-affect-your-mood/",
+      "reading_scope": "Mayo Clinic News Network 同集正式英文播出稿，第 1–3 页，L0–L34（播出正文）。节目播出正文从首句至收尾。",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-24/DR-20261224-01/youtube.md#a10",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        },
+        "likes": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        },
+        "comments": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        },
+        "saves": {
+          "value": null,
+          "reason": "YouTube 公开收藏指标未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        },
+        "retention": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        }
+      },
+      "structure": "以早晚天光变化切入，再区分精力、睡眠和生活安排",
+      "study": "学习从季节变化进入多维观察",
+      "evidence_limit": "只用播出正文，原稿另附素材链接未用；光疗和生理解释另核。未核原生音画、字幕和指标。",
+      "fully_read_text": true,
+      "ip_fit": "仅学习观察。学习从季节变化进入多维观察；面向 30+ 女性，实际需求强度待证。",
+      "performance": "原生指标和可比基线均缺，未分级",
+      "comparable_baseline": null,
+      "current_goal": null,
+      "archive_identity": "历史日研清单未见同一原生作品 ID"
+    },
+    {
+      "id": "YTR-20261224-01/A11",
+      "source_id": "ya3t8bJZrrQ",
+      "platform": "youtube",
+      "title": "Mayo Clinic Minute: Daylight saving time can affect your health",
+      "title_zh": "作息变化后为何感觉不在状态",
+      "author": "Mayo Clinic（发布者官网确认）",
+      "published_at": null,
+      "published_display": "YouTube 发布日未核。发布者页面日期 March 5, 2020",
+      "observed_at": "2026-12-24T03:04:20+08:00",
+      "format": "A 出版方一分钟短片，原生 Shorts 分类未核",
+      "topic": "睡眠节律",
+      "source_url": "https://www.youtube.com/watch?v=ya3t8bJZrrQ",
+      "evidence_url": "https://newsnetwork.mayoclinic.org/n7-mcnn/7bcc9724adf7b803/uploads/2018/03/Mayo-Clinic-Minute-How-losing-an-hour-of-sleep-can-affect-your-health-SCRIPT.pdf",
+      "episode_verification_url": "https://newsnetwork.mayoclinic.org/discussion/mayo-clinic-minute-daylight-saving-time-can-affect-your-health/",
+      "reading_scope": "Mayo Clinic News Network 同集正式英文播出稿，第 1 页，L0–L42。节目播出正文从首句至收尾。",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-24/DR-20261224-01/youtube.md#a11",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        },
+        "likes": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        },
+        "comments": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        },
+        "saves": {
+          "value": null,
+          "reason": "YouTube 公开收藏指标未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        },
+        "retention": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        }
+      },
+      "structure": "借夏令时与旅行时差说明外在钟点与身体习惯可能错位，并讲如何为变化留时间",
+      "study": "用情境解释作息变化的感受",
+      "evidence_limit": "国别时间安排、驾车风险和固定调整值不宜直接迁移。未核原生音画、字幕和指标。",
+      "fully_read_text": true,
+      "ip_fit": "仅学习观察。用情境解释作息变化的感受；面向 30+ 女性，实际需求强度待证。",
+      "performance": "原生指标和可比基线均缺，未分级",
+      "comparable_baseline": null,
+      "current_goal": null,
+      "archive_identity": "历史日研清单未见同一原生作品 ID"
+    },
+    {
+      "id": "YTR-20261224-01/A12",
+      "source_id": "LVjJkjHPXbU",
+      "platform": "youtube",
+      "title": "Mayo Clinic Minute: When surgery for endometriosis is the answer",
+      "title_zh": "怎样讲盆腔不适对日常生活的影响",
+      "author": "Mayo Clinic（发布者官网确认）",
+      "published_at": null,
+      "published_display": "YouTube 发布日未核。发布者页面日期 March 19, 2024",
+      "observed_at": "2026-12-24T03:04:48+08:00",
+      "format": "A 出版方一分钟短片，原生 Shorts 分类未核",
+      "topic": "盆底与就医",
+      "source_url": "https://www.youtube.com/watch?v=LVjJkjHPXbU",
+      "evidence_url": "https://newsnetwork.mayoclinic.org/n7-mcnn/7bcc9724adf7b803/uploads/2022/09/SCRIPT_MCM-endometriosis-surgery62.pdf",
+      "episode_verification_url": "https://newsnetwork.mayoclinic.org/discussion/mayo-clinic-minute-when-surgery-for-endometriosis-is-the-answer/",
+      "reading_scope": "Mayo Clinic News Network 同集正式英文播出稿，第 1 页，L0–L31。节目播出正文从首句至收尾。",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-24/DR-20261224-01/youtube.md#a12",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        },
+        "likes": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        },
+        "comments": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        },
+        "saves": {
+          "value": null,
+          "reason": "YouTube 公开收藏指标未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        },
+        "retention": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        }
+      },
+      "structure": "播出稿先介绍疾病可能影响生活，再从经期、如厕和其他困扰进入诊疗沟通。",
+      "study": "学习把私人健康困扰转为脱敏求助线索",
+      "evidence_limit": "诊断、患病率、手术与疗效不得从这一稿推导。未核原生音画、字幕和指标。",
+      "fully_read_text": true,
+      "ip_fit": "仅学习观察。学习把私人健康困扰转为脱敏求助线索；面向 30+ 女性，实际需求强度待证。",
+      "performance": "原生指标和可比基线均缺，未分级",
+      "comparable_baseline": null,
+      "current_goal": null,
+      "archive_identity": "历史日研清单未见同一原生作品 ID"
+    },
+    {
+      "id": "YTR-20261224-01/A13",
+      "source_id": "SET8mLDq3_0",
+      "platform": "youtube",
+      "title": "Mayo Clinic Minute: Gardening grows benefits for body and mind",
+      "title_zh": "园艺如何成为可选择的轻活动",
+      "author": "Mayo Clinic（发布者官网确认）",
+      "published_at": null,
+      "published_display": "YouTube 发布日未核。发布者页面日期 May 26, 2022",
+      "observed_at": "2026-12-24T03:06:22+08:00",
+      "format": "A 出版方一分钟短片，原生 Shorts 分类未核",
+      "topic": "精力与情绪",
+      "source_url": "https://www.youtube.com/watch?v=SET8mLDq3_0",
+      "evidence_url": "https://newsnetwork.mayoclinic.org/n7-mcnn/7bcc9724adf7b803/uploads/2022/04/MCM-Gardening-grows-benefits-for-body-and-mind.pdf",
+      "episode_verification_url": "https://newsnetwork.mayoclinic.org/discussion/mayo-clinic-minute-gardening-grows-benefits-for-body-and-mind/",
+      "reading_scope": "Mayo Clinic News Network 同集正式英文播出稿，第 1 页，L0–L30。节目播出正文从首句至收尾。",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-24/DR-20261224-01/youtube.md#a13",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        },
+        "likes": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        },
+        "comments": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        },
+        "saves": {
+          "value": null,
+          "reason": "YouTube 公开收藏指标未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        },
+        "retention": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        }
+      },
+      "structure": "从播种到收获，连接轻活动、日常感受和餐桌，再用不同蔬菜举例",
+      "study": "学习让日常活动形成完整生活场景",
+      "evidence_limit": "营养成分和身心效益不作结论。未核原生音画、字幕和指标。",
+      "fully_read_text": true,
+      "ip_fit": "仅学习观察。学习让日常活动形成完整生活场景；面向 30+ 女性，实际需求强度待证。",
+      "performance": "原生指标和可比基线均缺，未分级",
+      "comparable_baseline": null,
+      "current_goal": null,
+      "archive_identity": "历史日研清单未见同一原生作品 ID"
+    },
+    {
+      "id": "YTR-20261224-01/A14",
+      "source_id": "w-XWFuSwUX4",
+      "platform": "youtube",
+      "title": "Mayo Clinic Minute: Ditch your resolutions day? No way",
+      "title_zh": "如何把新年计划变成能持续的小事",
+      "author": "Mayo Clinic（发布者官网确认）",
+      "published_at": null,
+      "published_display": "YouTube 发布日未核。发布者页面日期 January 17, 2017",
+      "observed_at": "2026-12-24T03:06:22+08:00",
+      "format": "A 出版方一分钟短片，原生 Shorts 分类未核",
+      "topic": "习惯与选择",
+      "source_url": "https://www.youtube.com/watch?v=w-XWFuSwUX4",
+      "evidence_url": "https://newsnetwork.mayoclinic.org/n7-mcnn/7bcc9724adf7b803/uploads/2017/01/Ditch-your-resolutions-day_-No-way.pdf",
+      "episode_verification_url": "https://newsnetwork.mayoclinic.org/discussion/mayo-clinic-minute-ditch-your-resolutions-day-no-way/",
+      "reading_scope": "Mayo Clinic News Network 同集正式英文播出稿，第 1 页，L0–L33。节目播出正文从首句至收尾。",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-24/DR-20261224-01/youtube.md#a14",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        },
+        "likes": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        },
+        "comments": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        },
+        "saves": {
+          "value": null,
+          "reason": "YouTube 公开收藏指标未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        },
+        "retention": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        }
+      },
+      "structure": "从难以维持跨年目标进入，先问能否持续，再举饮食与活动变化",
+      "study": "学习用可达的一步替代一整套要求",
+      "evidence_limit": "旧作，不迁移减重数值和长期成效。未核原生音画、字幕和指标。",
+      "fully_read_text": true,
+      "ip_fit": "仅学习观察。学习用可达的一步替代一整套要求；面向 30+ 女性，实际需求强度待证。",
+      "performance": "原生指标和可比基线均缺，未分级",
+      "comparable_baseline": null,
+      "current_goal": null,
+      "archive_identity": "历史日研清单未见同一原生作品 ID"
+    },
+    {
+      "id": "YTR-20261224-01/A15",
+      "source_id": "nR-biL5MVSw",
+      "platform": "youtube",
+      "title": "Mayo Clinic Minute: How to make healthy holiday food choices",
+      "title_zh": "节日聚餐有哪些可选安排",
+      "author": "Mayo Clinic（发布者官网确认）",
+      "published_at": null,
+      "published_display": "YouTube 发布日未核。发布者页面日期 November 22, 2024",
+      "observed_at": "2026-12-24T03:06:22+08:00",
+      "format": "A 出版方一分钟短片，原生 Shorts 分类未核",
+      "topic": "习惯与选择",
+      "source_url": "https://www.youtube.com/watch?v=nR-biL5MVSw",
+      "evidence_url": "https://newsnetwork.mayoclinic.org/n7-mcnn/7bcc9724adf7b803/uploads/2023/11/SCRIPT-MCM-Making-Healthy-Holiday-Food-Choices.pdf",
+      "episode_verification_url": "https://newsnetwork.mayoclinic.org/discussion/mayo-clinic-minute-how-to-make-healthy-holiday-food-choices/",
+      "reading_scope": "Mayo Clinic News Network 同集正式英文播出稿，第 1 页，L0–L29。节目播出正文从首句至收尾。",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-24/DR-20261224-01/youtube.md#a15",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        },
+        "likes": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        },
+        "comments": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        },
+        "saves": {
+          "value": null,
+          "reason": "YouTube 公开收藏指标未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        },
+        "retention": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        }
+      },
+      "structure": "先认可节日体验，再以同一道菜和搭配份量作为选择例子",
+      "study": "学习在社交情境保留选择空间",
+      "evidence_limit": "不把体检结果归因到某一餐。未核原生音画、字幕和指标。",
+      "fully_read_text": true,
+      "ip_fit": "仅学习观察。学习在社交情境保留选择空间；面向 30+ 女性，实际需求强度待证。",
+      "performance": "原生指标和可比基线均缺，未分级",
+      "comparable_baseline": null,
+      "current_goal": null,
+      "archive_identity": "历史日研清单未见同一原生作品 ID"
+    },
+    {
+      "id": "YTR-20261224-01/A16",
+      "source_id": "aNno0RNCAnk",
+      "platform": "youtube",
+      "title": "Mayo Clinic Minute: Reset your eating habits for a new year",
+      "title_zh": "节后怎样逐步回到原有节奏",
+      "author": "Mayo Clinic（发布者官网确认）",
+      "published_at": null,
+      "published_display": "YouTube 发布日未核。发布者页面日期 January 10, 2025",
+      "observed_at": "2026-12-24T03:06:22+08:00",
+      "format": "A 出版方一分钟短片，原生 Shorts 分类未核",
+      "topic": "习惯与选择",
+      "source_url": "https://www.youtube.com/watch?v=aNno0RNCAnk",
+      "evidence_url": "https://newsnetwork.mayoclinic.org/n7-mcnn/7bcc9724adf7b803/uploads/2023/12/SCRIPT-MCM-Reset-your-eating-habits-after-the-holiday.pdf",
+      "episode_verification_url": "https://newsnetwork.mayoclinic.org/discussion/mayo-clinic-minute-reset-your-eating-habits-after-the-holiday/",
+      "reading_scope": "Mayo Clinic News Network 同集正式英文播出稿，第 1 页，L0–L26。节目播出正文从首句至收尾。",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-24/DR-20261224-01/youtube.md#a16",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        },
+        "likes": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        },
+        "comments": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        },
+        "saves": {
+          "value": null,
+          "reason": "YouTube 公开收藏指标未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        },
+        "retention": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        }
+      },
+      "structure": "从冰箱剩菜进入，再讲逐步恢复餐桌搭配和留弹性",
+      "study": "学习以一个日常触发点讲清如何回到节奏",
+      "evidence_limit": "食物、份量及适用人群另核。未核原生音画、字幕和指标。",
+      "fully_read_text": true,
+      "ip_fit": "仅学习观察。学习以一个日常触发点讲清如何回到节奏；面向 30+ 女性，实际需求强度待证。",
+      "performance": "原生指标和可比基线均缺，未分级",
+      "comparable_baseline": null,
+      "current_goal": null,
+      "archive_identity": "历史日研清单未见同一原生作品 ID"
+    },
+    {
+      "id": "YTR-20261224-01/A17",
+      "source_id": "54g9pMm-9vE",
+      "platform": "youtube",
+      "title": "Mayo Clinic Minute: How to End Negative Thinking",
+      "title_zh": "怎样表达反复出现的消极念头",
+      "author": "Mayo Clinic（发布者官网确认）",
+      "published_at": null,
+      "published_display": "YouTube 发布日未核。发布者页面日期 August 29, 2016",
+      "observed_at": "2026-12-24T03:06:22+08:00",
+      "format": "A 出版方一分钟短片，原生 Shorts 分类未核",
+      "topic": "精力与情绪",
+      "source_url": "https://www.youtube.com/watch?v=54g9pMm-9vE",
+      "evidence_url": "https://newsnetwork.mayoclinic.org/n7-mcnn/7bcc9724adf7b803/uploads/2016/05/Mayo-Clinic-Minute-Sood-Year-of-Tweets-script.pdf",
+      "episode_verification_url": "https://newsnetwork.mayoclinic.org/discussion/mayo-clinic-minute-how-to-end-negative-thinking/",
+      "reading_scope": "Mayo Clinic News Network 同集正式英文播出稿，第 1–2 页，L0–L43。节目播出正文从首句至收尾。",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-24/DR-20261224-01/youtube.md#a17",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        },
+        "likes": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        },
+        "comments": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        },
+        "saves": {
+          "value": null,
+          "reason": "YouTube 公开收藏指标未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        },
+        "retention": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        }
+      },
+      "structure": "用水波比喻连续的念头，再展示短提醒如何引入自我观察",
+      "study": "学习用一个具体比喻解释注意变化",
+      "evidence_limit": "不复制原比喻和句子，不作为心理干预。未核原生音画、字幕和指标。",
+      "fully_read_text": true,
+      "ip_fit": "仅学习观察。学习用一个具体比喻解释注意变化；面向 30+ 女性，实际需求强度待证。",
+      "performance": "原生指标和可比基线均缺，未分级",
+      "comparable_baseline": null,
+      "current_goal": null,
+      "archive_identity": "历史日研清单未见同一原生作品 ID"
+    },
+    {
+      "id": "YTR-20261224-01/A18",
+      "source_id": "N1HVV4DhKSg",
+      "platform": "youtube",
+      "title": "Mayo Clinic Minute: Tips to prepare for a sensitive medical appointment",
+      "title_zh": "难开口的女性健康问题怎么准备就诊",
+      "author": "Mayo Clinic（发布者官网确认）",
+      "published_at": null,
+      "published_display": "YouTube 发布日未核。发布者页面日期 September 30, 2024",
+      "observed_at": "2026-12-24T03:06:33+08:00",
+      "format": "A 出版方一分钟短片，原生 Shorts 分类未核",
+      "topic": "盆底与就医",
+      "source_url": "https://www.youtube.com/watch?v=N1HVV4DhKSg",
+      "evidence_url": "https://newsnetwork.mayoclinic.org/n7-mcnn/7bcc9724adf7b803/uploads/2024/09/Script-Mayo-Clinic-Minute-Tips-to-prepare-for-a-sensitive-medical-appointment.pdf",
+      "episode_verification_url": "https://newsnetwork.mayoclinic.org/discussion/mayo-clinic-minute-tips-to-prepare-for-a-sensitive-medical-appointment/",
+      "reading_scope": "Mayo Clinic News Network 同集正式英文播出稿，第 1–2 页，L0–L30（含节目末尾补充）。节目播出正文从首句至收尾。",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-24/DR-20261224-01/youtube.md#a18",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        },
+        "likes": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        },
+        "comments": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        },
+        "saves": {
+          "value": null,
+          "reason": "YouTube 公开收藏指标未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        },
+        "retention": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        }
+      },
+      "structure": "从私密部位困扰难开口讲到找可信的专业人员、准备既往资料和继续问诊",
+      "study": "学习列出可自主准备的就医沟通步骤",
+      "evidence_limit": "保留资料自主原则，公共报告不留任何病历或个人原话。未核原生音画、字幕和指标。",
+      "fully_read_text": true,
+      "ip_fit": "仅学习观察。学习列出可自主准备的就医沟通步骤；面向 30+ 女性，实际需求强度待证。",
+      "performance": "原生指标和可比基线均缺，未分级",
+      "comparable_baseline": null,
+      "current_goal": null,
+      "archive_identity": "历史日研清单未见同一原生作品 ID"
+    },
+    {
+      "id": "YTR-20261224-01/A19",
+      "source_id": "S2_xmAETDEA",
+      "platform": "youtube",
+      "title": "Mayo Clinic Minute: Healthy aging with interval training",
+      "title_zh": "如何讲活动能力随年龄变化",
+      "author": "Mayo Clinic（发布者官网确认）",
+      "published_at": null,
+      "published_display": "YouTube 发布日未核。发布者页面日期 September 4, 2017",
+      "observed_at": "2026-12-24T03:06:47+08:00",
+      "format": "A 出版方一分钟短片，原生 Shorts 分类未核",
+      "topic": "活动能力与生活",
+      "source_url": "https://www.youtube.com/watch?v=S2_xmAETDEA",
+      "evidence_url": "https://newsnetwork.mayoclinic.org/n7-mcnn/7bcc9724adf7b803/uploads/2017/04/Interval-training-fights-aging.pdf",
+      "episode_verification_url": "https://newsnetwork.mayoclinic.org/discussion/mayo-clinic-minute-healthy-aging-with-interval-training/",
+      "reading_scope": "Mayo Clinic News Network 同集正式英文播出稿，第 1 页，L0–L33。节目播出正文从首句至收尾。",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-24/DR-20261224-01/youtube.md#a19",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        },
+        "likes": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        },
+        "comments": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        },
+        "saves": {
+          "value": null,
+          "reason": "YouTube 公开收藏指标未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        },
+        "retention": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        }
+      },
+      "structure": "由活动能力进入间歇训练研究，再把初学者与已经活动的人区分开",
+      "study": "学习解释运动水平差别及起步条件",
+      "evidence_limit": "旧作夸张衰老措辞和强度均不采用。未核原生音画、字幕和指标。",
+      "fully_read_text": true,
+      "ip_fit": "仅学习观察。学习解释运动水平差别及起步条件；面向 30+ 女性，实际需求强度待证。",
+      "performance": "原生指标和可比基线均缺，未分级",
+      "comparable_baseline": null,
+      "current_goal": null,
+      "archive_identity": "历史日研清单未见同一原生作品 ID"
+    },
+    {
+      "id": "YTR-20261224-01/A20",
+      "source_id": "xRBBuDnWsyQ",
+      "platform": "youtube",
+      "title": "Mayo Clinic Minute: Why social media is a bad place to measure your self-worth",
+      "title_zh": "社交比较如何影响自我评价",
+      "author": "Mayo Clinic（发布者官网确认）",
+      "published_at": null,
+      "published_display": "YouTube 发布日未核。发布者页面日期 April 5, 2018",
+      "observed_at": "2026-12-24T03:06:47+08:00",
+      "format": "A 出版方一分钟短片，原生 Shorts 分类未核",
+      "topic": "关系界限",
+      "source_url": "https://www.youtube.com/watch?v=xRBBuDnWsyQ",
+      "evidence_url": "https://newsnetwork.mayoclinic.org/n7-mcnn/7bcc9724adf7b803/uploads/2018/03/Mayo-Clinic-Minute-Why-social-media-is-a-bad-place-to-measure-your-self-worth-SCRIPT.pdf",
+      "episode_verification_url": "https://newsnetwork.mayoclinic.org/discussion/mayo-clinic-minute-why-social-media-is-a-bad-place-to-measure-your-self-worth/",
+      "reading_scope": "Mayo Clinic News Network 同集正式英文播出稿，第 1 页，L0–L40。节目播出正文从首句至收尾。",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-24/DR-20261224-01/youtube.md#a20",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        },
+        "likes": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        },
+        "comments": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        },
+        "saves": {
+          "value": null,
+          "reason": "YouTube 公开收藏指标未取得"
+        },
+        "shares": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        },
+        "retention": {
+          "value": null,
+          "reason": "本轮遇 YouTube 播放验证，未取得原生数值"
+        }
+      },
+      "structure": "区分社交平台的可见呈现和真实生活，再讲信息使用的选择",
+      "study": "学习解释比较对象为何有选择性",
+      "evidence_limit": "没有复核心理效果，不复制推文与台词。未核原生音画、字幕和指标。",
+      "fully_read_text": true,
+      "ip_fit": "仅学习观察。学习解释比较对象为何有选择性；面向 30+ 女性，实际需求强度待证。",
+      "performance": "原生指标和可比基线均缺，未分级",
+      "comparable_baseline": null,
+      "current_goal": null,
+      "archive_identity": "历史日研清单未见同一原生作品 ID"
+    }
+  ],
+  "scope": "供已有 08:00 Chat 读取的后台研究快照",
+  "current_goal": null,
+  "manifest": "manifest.json",
+  "receipt": "receipt.md",
+  "reports": {
+    "xiaohongshu": "xiaohongshu.md",
+    "youtube": "youtube.md"
+  }
+}
