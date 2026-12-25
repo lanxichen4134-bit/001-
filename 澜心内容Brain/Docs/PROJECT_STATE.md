@@ -5,11 +5,15 @@ repository: https://github.com/lanxichen4134-bit/001-.git
 branch: main
 remote: origin
 visibility: public
-stage: "12 月 25 日两平台各 20 条有效，YouTube 原生播放、点赞及逐字稿可读"
-last_updated: "2026-12-25"
-last_execution: "Work 云端日研，两平台核原生正文与公开数据"
-last_remote_verification: "开工父提交 2f4909171ce994f9867bc0ab3756fbfa14591c8b 下无当日索引和 RUN。实际提交与读回见 Work 会话回执。"
+stage: "12 月 26 日两平台各 20 条有效，核读原生作者文字和 YouTube 英文转写"
+last_updated: "2026-12-26"
+last_execution: "Work 云端日研，核对两平台正文、作品 ID 与可见公开指标"
+last_remote_verification: "开工父提交 9a6842c4fad26d47a628aeae24343046cd0f1379 下无当日索引和 RUN。实际提交与读回见 Work 会话回执。"
 ---
+
+# 2026-12-26｜Work 双平台日研
+
+[当日索引](../Content/研究资料/每日研究/2026-12-26/index.json)登记 DR-20261226-01。小红书和 YouTube 各 20 条有效，两平台无可比基线，分级留空。已归档公开原作入口、核读范围与原生指标，供现有 08:00 Chat 读取。
 
 # 2026-12-25｜Work 双平台研究
 
