@@ -1,0 +1,2932 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-27",
+  "run_id": "DR-20261227-01",
+  "status": "complete",
+  "observed_at": "2026-12-27T03:17:00+08:00",
+  "platforms": {
+    "xiaohongshu": {
+      "status": "complete",
+      "reason": "20 篇原生作者文字核读并去重。",
+      "report": "澜心内容Brain/Content/研究资料/每日研究/2026-12-27/DR-20261227-01/xiaohongshu.md",
+      "discovered": 375,
+      "discovered_unique": 303,
+      "attempted": 60,
+      "collected": 50,
+      "deduplicated": 50,
+      "full_read": 40,
+      "full_read_effective": 20,
+      "effective": 20,
+      "graded": 0,
+      "gap": 0,
+      "new_to_checked_archive": 20,
+      "elapsed_seconds": 272,
+      "elapsed_window": "03:08:22–03:12:54",
+      "batches": [
+        [
+          "一",
+          "尿急与排尿日记、Flowwise 台阶、围绝经夜醒、家务分担、下班留白",
+          93,
+          15,
+          12
+        ],
+        [
+          "二",
+          "漏尿与评估、Flowwise 坐站、热醒记录、倾听方式、照顾自己",
+          95,
+          15,
+          13
+        ],
+        [
+          "三",
+          "盆底呼吸、Flowwise 下楼、日间疲惫、复述与少建议、低成本休息",
+          97,
+          15,
+          13
+        ],
+        [
+          "四",
+          "排尿记录、扶椅运动、门诊准备、深听、自我关怀",
+          90,
+          15,
+          12
+        ]
+      ],
+      "exclusions": [
+        [
+          "历史 ID 重复",
+          [
+            "6b14b2d60000000028012df8",
+            "6abd518a000000001a020750",
+            "6aa526ea000000002502c95f",
+            "6ad733c200000000260094cd",
+            "6b213f3a00000000150254e2",
+            "6a47bda000000000210206bc",
+            "6ace0033000000001501618a",
+            "6aba3bf3000000001401c3c4",
+            "69cd11540000000023007f9f",
+            "6ad1ff52000000001b01f49f",
+            "6aef3cea0000000016004b46",
+            "6aa269fb000000000d00968c",
+            "6abfa3ec0000000014001495",
+            "6ab6540a000000000f03b99d"
+          ]
+        ],
+        [
+          "作者正文为空、仅为引子或核心材料需看未读的图像／音画",
+          [
+            "6a98ec2a0000000026014764",
+            "684adb6f000000000303d7c9",
+            "6af3debd0000000025012a3a",
+            "6acb1170000000001a028b55",
+            "6ae8895e0000000033039e13",
+            "693e00ce000000001e02f34f",
+            "6a90395500000000260019da",
+            "69c4ec59000000001a0261cd",
+            "6b1d4b83000000002a012607",
+            "6aa2096100000000260095b7"
+          ]
+        ],
+        [
+          "正文读完后排除，原因涉及私人健康经历、过度标签化、关键医疗条件未核、或以动作名称为主",
+          [
+            "6b2fdeff00000000040267c0",
+            "6ae9d11f000000000300bff8",
+            "6b19587e000000000c00c13d",
+            "6af31d7e0000000026024b91",
+            "6b1fe240000000001b02ae29",
+            "6a5fef43000000000c033c00"
+          ]
+        ],
+        [
+          "点击或路由未可靠完成，原件身份未核实",
+          [
+            "6a8d690300000000250124d6",
+            "6b1d4208000000001401e97a",
+            "6933f10e000000001b03390e",
+            "6aa92a3f000000002900f094",
+            "6b129335000000002a0103fa",
+            "6b0aab8d0000000023012085",
+            "6b1156e0000000002a010af6",
+            "69fa70f700000000360023dc",
+            "6af97b0e0000000016033980",
+            "69b50caa000000001a035eb0"
+          ]
+        ]
+      ],
+      "metric_coverage": {
+        "likes": 15,
+        "saves": 16,
+        "comments": 10,
+        "views": 0,
+        "shares": 0
+      }
+    },
+    "youtube": {
+      "status": "complete",
+      "reason": "20 部原生正文字幕核读并去重。",
+      "report": "澜心内容Brain/Content/研究资料/每日研究/2026-12-27/DR-20261227-01/youtube.md",
+      "discovered": 42,
+      "discovered_unique": 42,
+      "attempted": 28,
+      "collected": 27,
+      "deduplicated": 27,
+      "full_read": 21,
+      "full_read_effective": 20,
+      "effective": 20,
+      "graded": 0,
+      "gap": 0,
+      "new_to_checked_archive": 20,
+      "elapsed_seconds": 225,
+      "elapsed_window": "03:08:38–03:12:23",
+      "batches": [
+        [
+          "一",
+          "Mayo Clinic、UCLA Health、UCLH 的盆底与围绝经",
+          4,
+          4
+        ],
+        [
+          "二",
+          "Mayo Proceedings、Kristin Neff 等，盆底与觉察",
+          4,
+          4
+        ],
+        [
+          "三",
+          "Royal Osteoporosis Society、Gottman、MHFA，平衡与倾听",
+          4,
+          3
+        ],
+        [
+          "四",
+          "居家平衡、倾听与自我关怀",
+          4,
+          4
+        ],
+        [
+          "五",
+          "HSS、英国物理治疗协会、BHF、VHA 的平衡与日常功能",
+          4,
+          4
+        ],
+        [
+          "六",
+          "倾听、自我关怀、日本医院居家运动",
+          4,
+          4
+        ],
+        [
+          "七",
+          "NHS、Royal Osteoporosis Society 等，骨健康与膀胱",
+          4,
+          4
+        ]
+      ],
+      "exclusions": [
+        [
+          "搜索题名与最终视频标题不一致，未认作已核作品",
+          [
+            "SIuwJ7kb3EA"
+          ]
+        ],
+        [
+          "只取得一条字幕或未取得可用字幕",
+          [
+            "J3qQrxPEhHA",
+            "w3tSpvsWd80"
+          ]
+        ],
+        [
+          "未完整核读较长字幕",
+          [
+            "h_LnMtLodVA",
+            "cK2lBuhCN3Q",
+            "VAt26oBKm6A",
+            "1jMCcrjn1S8"
+          ]
+        ],
+        [
+          "完整文字主要为推广，附带私人家庭健康细节",
+          [
+            "vbGstykZuTw"
+          ]
+        ]
+      ],
+      "metric_coverage": {
+        "views": 20,
+        "likes": 18,
+        "comments": 13,
+        "saves": 0,
+        "shares": 0,
+        "retention": 0
+      }
+    }
+  },
+  "candidates": [
+    {
+      "id": "DR-20261227-01/X01",
+      "source_id": "6a89b263000000001602a58c",
+      "title": "上台阶总靠后脚蹬？让后脚只轻点",
+      "title_zh": "上台阶总靠后脚蹬？让后脚只轻点",
+      "author": "这样练不粗腿",
+      "published_at": null,
+      "published_display": "08-22",
+      "observed_at": "2026-12-27T03:08:22+08:00",
+      "batch": 1,
+      "format": "公开笔记作者文字",
+      "platform": "xiaohongshu",
+      "topic": "日常力量与平衡",
+      "source_url": "https://www.xiaohongshu.com/explore/6a89b263000000001602a58c",
+      "reading_scope": "小红书原生作者可见文字，首段至末段。图片、音画和评论正文未核。无参数作品入口可能要求平台合规会话。",
+      "metrics": {
+        "likes": {
+          "value": 9,
+          "display_raw": "9",
+          "precision": "原生页面明确整数",
+          "source": "https://www.xiaohongshu.com/explore/6a89b263000000001602a58c",
+          "observed_at": "2026-12-27T03:08:22+08:00"
+        },
+        "saves": {
+          "value": 7,
+          "display_raw": "7",
+          "precision": "原生页面明确整数",
+          "source": "https://www.xiaohongshu.com/explore/6a89b263000000001602a58c",
+          "observed_at": "2026-12-27T03:08:22+08:00"
+        },
+        "comments": {
+          "value": 1,
+          "display_raw": "1",
+          "precision": "原生页面明确整数",
+          "source": "https://www.xiaohongshu.com/explore/6a89b263000000001602a58c",
+          "observed_at": "2026-12-27T03:08:22+08:00"
+        },
+        "views": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        },
+        "shares": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        }
+      },
+      "structure": "用台阶上步中后脚借力的细节说明，怎样看见动作质量与难度不合适。",
+      "study": "学习一次讲清一个可观察变量，台阶高度、次数及疼痛处置需专业复核。",
+      "evidence_limit": "核读作者文字，内容主张与效果仍需独立证实。",
+      "evidence_url": "https://www.xiaohongshu.com/explore/6a89b263000000001602a58c",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-27/DR-20261227-01/xiaohongshu.md#x01",
+      "fully_read_text": true,
+      "performance": "原值见指标。同账号或频道、相近形式、时长和发布年龄的可比组未核，分级留空。",
+      "ip_fit": "仅学习观察。学习一次讲清一个可观察变量，台阶高度、次数及疼痛处置需专业复核。目标人群需求待独立验证。",
+      "five_gates": {
+        "source": "通过。原生 ID、作者和文字匹配。",
+        "direction": "通过。可观察日常力量与平衡的表达。",
+        "reliable_answer": "待补证。平台作品只支持观察表达，临床及因果主张需独立证据。",
+        "original_production": "仅观察结构。内容场景、表达、例子与画面需另写。",
+        "ethics_and_risk": "待补证。原创、专业适用及隐私边界需再核。"
+      },
+      "comparable_baseline": null,
+      "grade": null,
+      "current_goal": null
+    },
+    {
+      "id": "DR-20261227-01/X02",
+      "source_id": "6adf41c10000000018017a76",
+      "title": "人到中年，下班之后才真正属于自己",
+      "title_zh": "人到中年，下班之后才真正属于自己",
+      "author": "岁月里的真心话✨",
+      "published_at": null,
+      "published_display": "10-26",
+      "observed_at": "2026-12-27T03:08:22+08:00",
+      "batch": 1,
+      "format": "公开笔记作者文字",
+      "platform": "xiaohongshu",
+      "topic": "自我关怀与休息",
+      "source_url": "https://www.xiaohongshu.com/explore/6adf41c10000000018017a76",
+      "reading_scope": "小红书原生作者可见文字，首段至末段。图片、音画和评论正文未核。无参数作品入口可能要求平台合规会话。",
+      "metrics": {
+        "likes": {
+          "value": 1,
+          "display_raw": "1",
+          "precision": "原生页面明确整数",
+          "source": "https://www.xiaohongshu.com/explore/6adf41c10000000018017a76",
+          "observed_at": "2026-12-27T03:08:22+08:00"
+        },
+        "saves": {
+          "value": 2,
+          "display_raw": "2",
+          "precision": "原生页面明确整数",
+          "source": "https://www.xiaohongshu.com/explore/6adf41c10000000018017a76",
+          "observed_at": "2026-12-27T03:08:22+08:00"
+        },
+        "comments": {
+          "value": 1,
+          "display_raw": "1",
+          "precision": "原生页面明确整数",
+          "source": "https://www.xiaohongshu.com/explore/6adf41c10000000018017a76",
+          "observed_at": "2026-12-27T03:08:22+08:00"
+        },
+        "views": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        },
+        "shares": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        }
+      },
+      "structure": "从通勤、回家和面对家务之间的缝隙切入，给出散步、坐一会儿等可自主选择的过渡。",
+      "study": "可研究熟龄女性的角色切换表达，不推定所有家庭和女性感受相同。",
+      "evidence_limit": "核读作者文字，内容主张与效果仍需独立证实。",
+      "evidence_url": "https://www.xiaohongshu.com/explore/6adf41c10000000018017a76",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-27/DR-20261227-01/xiaohongshu.md#x02",
+      "fully_read_text": true,
+      "performance": "原值见指标。同账号或频道、相近形式、时长和发布年龄的可比组未核，分级留空。",
+      "ip_fit": "仅学习观察。可研究熟龄女性的角色切换表达，不推定所有家庭和女性感受相同。目标人群需求待独立验证。",
+      "five_gates": {
+        "source": "通过。原生 ID、作者和文字匹配。",
+        "direction": "通过。可观察自我关怀与休息的表达。",
+        "reliable_answer": "待补证。平台作品只支持观察表达，临床及因果主张需独立证据。",
+        "original_production": "仅观察结构。内容场景、表达、例子与画面需另写。",
+        "ethics_and_risk": "待补证。原创、专业适用及隐私边界需再核。"
+      },
+      "comparable_baseline": null,
+      "grade": null,
+      "current_goal": null
+    },
+    {
+      "id": "DR-20261227-01/X03",
+      "source_id": "6ad02ddb000000001b0309a8",
+      "title": "家务为什么总要等另一半开口？",
+      "title_zh": "家务为什么总要等另一半开口？",
+      "author": "佩奇慢慢养",
+      "published_at": null,
+      "published_display": "10-16",
+      "observed_at": "2026-12-27T03:08:22+08:00",
+      "batch": 1,
+      "format": "公开笔记作者文字",
+      "platform": "xiaohongshu",
+      "topic": "倾听、修复与家务分担",
+      "source_url": "https://www.xiaohongshu.com/explore/6ad02ddb000000001b0309a8",
+      "reading_scope": "小红书原生作者可见文字，首段至末段。图片、音画和评论正文未核。无参数作品入口可能要求平台合规会话。",
+      "metrics": {
+        "likes": {
+          "value": 64,
+          "display_raw": "64",
+          "precision": "原生页面明确整数",
+          "source": "https://www.xiaohongshu.com/explore/6ad02ddb000000001b0309a8",
+          "observed_at": "2026-12-27T03:08:22+08:00"
+        },
+        "saves": {
+          "value": 37,
+          "display_raw": "37",
+          "precision": "原生页面明确整数",
+          "source": "https://www.xiaohongshu.com/explore/6ad02ddb000000001b0309a8",
+          "observed_at": "2026-12-27T03:08:22+08:00"
+        },
+        "comments": {
+          "value": 8,
+          "display_raw": "8",
+          "precision": "原生页面明确整数",
+          "source": "https://www.xiaohongshu.com/explore/6ad02ddb000000001b0309a8",
+          "observed_at": "2026-12-27T03:08:22+08:00"
+        },
+        "views": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        },
+        "shares": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        }
+      },
+      "structure": "用倒垃圾和日用品补货拆开发现、记住、安排、动手的责任，提出高频任务可设负责人。",
+      "study": "可学说明隐性劳动和完成条件，另写独立例子，避免替对方判断动机。",
+      "evidence_limit": "核读作者文字，内容主张与效果仍需独立证实。",
+      "evidence_url": "https://www.xiaohongshu.com/explore/6ad02ddb000000001b0309a8",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-27/DR-20261227-01/xiaohongshu.md#x03",
+      "fully_read_text": true,
+      "performance": "原值见指标。同账号或频道、相近形式、时长和发布年龄的可比组未核，分级留空。",
+      "ip_fit": "仅学习观察。可学说明隐性劳动和完成条件，另写独立例子，避免替对方判断动机。目标人群需求待独立验证。",
+      "five_gates": {
+        "source": "通过。原生 ID、作者和文字匹配。",
+        "direction": "通过。可观察倾听、修复与家务分担的表达。",
+        "reliable_answer": "待补证。平台作品只支持观察表达，临床及因果主张需独立证据。",
+        "original_production": "仅观察结构。内容场景、表达、例子与画面需另写。",
+        "ethics_and_risk": "待补证。原创、专业适用及隐私边界需再核。"
+      },
+      "comparable_baseline": null,
+      "grade": null,
+      "current_goal": null
+    },
+    {
+      "id": "DR-20261227-01/X04",
+      "source_id": "6b13f8ef000000000e001620",
+      "title": "为什么明明很累，却越来越难睡好？",
+      "title_zh": "为什么明明很累，却越来越难睡好？",
+      "author": "LX运动实验室",
+      "published_at": null,
+      "published_display": "12-05",
+      "observed_at": "2026-12-27T03:08:22+08:00",
+      "batch": 1,
+      "format": "公开笔记作者文字",
+      "platform": "xiaohongshu",
+      "topic": "围绝经睡眠与就诊准备",
+      "source_url": "https://www.xiaohongshu.com/explore/6b13f8ef000000000e001620",
+      "reading_scope": "小红书原生作者可见文字，首段至末段。图片、音画和评论正文未核。无参数作品入口可能要求平台合规会话。",
+      "metrics": {
+        "likes": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        },
+        "saves": {
+          "value": 1,
+          "display_raw": "1",
+          "precision": "原生页面明确整数",
+          "source": "https://www.xiaohongshu.com/explore/6b13f8ef000000000e001620",
+          "observed_at": "2026-12-27T03:08:22+08:00"
+        },
+        "comments": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        },
+        "views": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        },
+        "shares": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        }
+      },
+      "structure": "从夜醒与白天疲惫的差别进入，按观察时段、生活影响和何时求助组织内容。",
+      "study": "学习把疲惫与睡眠变化具体化，激素机制、固定周期和数据另核。",
+      "evidence_limit": "核读作者文字，内容主张与效果仍需独立证实。",
+      "evidence_url": "https://www.xiaohongshu.com/explore/6b13f8ef000000000e001620",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-27/DR-20261227-01/xiaohongshu.md#x04",
+      "fully_read_text": true,
+      "performance": "原值见指标。同账号或频道、相近形式、时长和发布年龄的可比组未核，分级留空。",
+      "ip_fit": "仅学习观察。学习把疲惫与睡眠变化具体化，激素机制、固定周期和数据另核。目标人群需求待独立验证。",
+      "five_gates": {
+        "source": "通过。原生 ID、作者和文字匹配。",
+        "direction": "通过。可观察围绝经睡眠与就诊准备的表达。",
+        "reliable_answer": "待补证。平台作品只支持观察表达，临床及因果主张需独立证据。",
+        "original_production": "仅观察结构。内容场景、表达、例子与画面需另写。",
+        "ethics_and_risk": "待补证。原创、专业适用及隐私边界需再核。"
+      },
+      "comparable_baseline": null,
+      "grade": null,
+      "current_goal": null
+    },
+    {
+      "id": "DR-20261227-01/X05",
+      "source_id": "6b2cb62b0000000029010f12",
+      "title": "安静的独处，是给自己的一次修复",
+      "title_zh": "安静的独处，是给自己的一次修复",
+      "author": "FF",
+      "published_at": null,
+      "published_display": "昨天 13:57",
+      "observed_at": "2026-12-27T03:08:58+08:00",
+      "batch": 1,
+      "format": "公开笔记作者文字",
+      "platform": "xiaohongshu",
+      "topic": "自我关怀与休息",
+      "source_url": "https://www.xiaohongshu.com/explore/6b2cb62b0000000029010f12",
+      "reading_scope": "小红书原生作者可见文字，首段至末段。图片、音画和评论正文未核。无参数作品入口可能要求平台合规会话。",
+      "metrics": {
+        "likes": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        },
+        "saves": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        },
+        "comments": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        },
+        "views": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        },
+        "shares": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        }
+      },
+      "structure": "从接连照料工作与他人切入，给阅读、短暂停留和暂时放下手机等选择。",
+      "study": "只研究自我照料的入口，正文中的修复含义不得作疗效。",
+      "evidence_limit": "核读作者文字，内容主张与效果仍需独立证实。",
+      "evidence_url": "https://www.xiaohongshu.com/explore/6b2cb62b0000000029010f12",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-27/DR-20261227-01/xiaohongshu.md#x05",
+      "fully_read_text": true,
+      "performance": "原值见指标。同账号或频道、相近形式、时长和发布年龄的可比组未核，分级留空。",
+      "ip_fit": "仅学习观察。只研究自我照料的入口，正文中的修复含义不得作疗效。目标人群需求待独立验证。",
+      "five_gates": {
+        "source": "通过。原生 ID、作者和文字匹配。",
+        "direction": "通过。可观察自我关怀与休息的表达。",
+        "reliable_answer": "待补证。平台作品只支持观察表达，临床及因果主张需独立证据。",
+        "original_production": "仅观察结构。内容场景、表达、例子与画面需另写。",
+        "ethics_and_risk": "待补证。原创、专业适用及隐私边界需再核。"
+      },
+      "comparable_baseline": null,
+      "grade": null,
+      "current_goal": null
+    },
+    {
+      "id": "DR-20261227-01/X06",
+      "source_id": "6afd6051000000002b03c943",
+      "title": "我愿意分担，但不想每次都由我提醒",
+      "title_zh": "我愿意分担，但不想每次都由我提醒",
+      "author": "今天也想你懂我",
+      "published_at": null,
+      "published_display": "11-18",
+      "observed_at": "2026-12-27T03:09:18+08:00",
+      "batch": 1,
+      "format": "公开笔记作者文字",
+      "platform": "xiaohongshu",
+      "topic": "倾听、修复与家务分担",
+      "source_url": "https://www.xiaohongshu.com/explore/6afd6051000000002b03c943",
+      "reading_scope": "小红书原生作者可见文字，首段至末段。图片、音画和评论正文未核。无参数作品入口可能要求平台合规会话。",
+      "metrics": {
+        "likes": {
+          "value": 5,
+          "display_raw": "5",
+          "precision": "原生页面明确整数",
+          "source": "https://www.xiaohongshu.com/explore/6afd6051000000002b03c943",
+          "observed_at": "2026-12-27T03:09:18+08:00"
+        },
+        "saves": {
+          "value": 4,
+          "display_raw": "4",
+          "precision": "原生页面明确整数",
+          "source": "https://www.xiaohongshu.com/explore/6afd6051000000002b03c943",
+          "observed_at": "2026-12-27T03:09:18+08:00"
+        },
+        "comments": {
+          "value": 2,
+          "display_raw": "2",
+          "precision": "原生页面明确整数",
+          "source": "https://www.xiaohongshu.com/explore/6afd6051000000002b03c943",
+          "observed_at": "2026-12-27T03:09:18+08:00"
+        },
+        "views": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        },
+        "shares": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        }
+      },
+      "structure": "从家务提醒的累切入，说明共同确认谁负责记住与做到，并允许提前提出调整。",
+      "study": "可观察双向协商的具体语言，另写示例并尊重当事人的选择。",
+      "evidence_limit": "核读作者文字，内容主张与效果仍需独立证实。",
+      "evidence_url": "https://www.xiaohongshu.com/explore/6afd6051000000002b03c943",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-27/DR-20261227-01/xiaohongshu.md#x06",
+      "fully_read_text": true,
+      "performance": "原值见指标。同账号或频道、相近形式、时长和发布年龄的可比组未核，分级留空。",
+      "ip_fit": "仅学习观察。可观察双向协商的具体语言，另写示例并尊重当事人的选择。目标人群需求待独立验证。",
+      "five_gates": {
+        "source": "通过。原生 ID、作者和文字匹配。",
+        "direction": "通过。可观察倾听、修复与家务分担的表达。",
+        "reliable_answer": "待补证。平台作品只支持观察表达，临床及因果主张需独立证据。",
+        "original_production": "仅观察结构。内容场景、表达、例子与画面需另写。",
+        "ethics_and_risk": "待补证。原创、专业适用及隐私边界需再核。"
+      },
+      "comparable_baseline": null,
+      "grade": null,
+      "current_goal": null
+    },
+    {
+      "id": "DR-20261227-01/X07",
+      "source_id": "6ad600e0000000002a006149",
+      "title": "职场｜下班后给自己一个低刺激的晚上",
+      "title_zh": "职场｜下班后给自己一个低刺激的晚上",
+      "author": "Evomind清醒笔记",
+      "published_at": null,
+      "published_display": "10-19",
+      "observed_at": "2026-12-27T03:09:58+08:00",
+      "batch": 2,
+      "format": "公开笔记作者文字",
+      "platform": "xiaohongshu",
+      "topic": "自我关怀与休息",
+      "source_url": "https://www.xiaohongshu.com/explore/6ad600e0000000002a006149",
+      "reading_scope": "小红书原生作者可见文字，首段至末段。图片、音画和评论正文未核。无参数作品入口可能要求平台合规会话。",
+      "metrics": {
+        "likes": {
+          "value": 18,
+          "display_raw": "18",
+          "precision": "原生页面明确整数",
+          "source": "https://www.xiaohongshu.com/explore/6ad600e0000000002a006149",
+          "observed_at": "2026-12-27T03:09:58+08:00"
+        },
+        "saves": {
+          "value": 9,
+          "display_raw": "9",
+          "precision": "原生页面明确整数",
+          "source": "https://www.xiaohongshu.com/explore/6ad600e0000000002a006149",
+          "observed_at": "2026-12-27T03:09:58+08:00"
+        },
+        "comments": {
+          "value": 2,
+          "display_raw": "2",
+          "precision": "原生页面明确整数",
+          "source": "https://www.xiaohongshu.com/explore/6ad600e0000000002a006149",
+          "observed_at": "2026-12-27T03:09:58+08:00"
+        },
+        "views": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        },
+        "shares": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        }
+      },
+      "structure": "按进门、吃饭、少选一件事和设收尾时间，说明怎样为仍有照护责任的晚上保留空隙。",
+      "study": "可学给有限选项并承认现实责任，不能据此定义疲劳或睡眠问题。",
+      "evidence_limit": "核读作者文字，内容主张与效果仍需独立证实。",
+      "evidence_url": "https://www.xiaohongshu.com/explore/6ad600e0000000002a006149",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-27/DR-20261227-01/xiaohongshu.md#x07",
+      "fully_read_text": true,
+      "performance": "原值见指标。同账号或频道、相近形式、时长和发布年龄的可比组未核，分级留空。",
+      "ip_fit": "仅学习观察。可学给有限选项并承认现实责任，不能据此定义疲劳或睡眠问题。目标人群需求待独立验证。",
+      "five_gates": {
+        "source": "通过。原生 ID、作者和文字匹配。",
+        "direction": "通过。可观察自我关怀与休息的表达。",
+        "reliable_answer": "待补证。平台作品只支持观察表达，临床及因果主张需独立证据。",
+        "original_production": "仅观察结构。内容场景、表达、例子与画面需另写。",
+        "ethics_and_risk": "待补证。原创、专业适用及隐私边界需再核。"
+      },
+      "comparable_baseline": null,
+      "grade": null,
+      "current_goal": null
+    },
+    {
+      "id": "DR-20261227-01/X08",
+      "source_id": "6ad7a9ba000000000d008829",
+      "title": "存肌肉｜50+女性一周练腿计划，椅子就够了！💪",
+      "title_zh": "存肌肉｜50+女性一周练腿计划，椅子就够了！💪",
+      "author": "Flowwise",
+      "published_at": null,
+      "published_display": "10-26",
+      "observed_at": "2026-12-27T03:10:12+08:00",
+      "batch": 2,
+      "format": "公开笔记作者文字",
+      "platform": "xiaohongshu",
+      "topic": "日常力量与平衡",
+      "source_url": "https://www.xiaohongshu.com/explore/6ad7a9ba000000000d008829",
+      "reading_scope": "小红书原生作者可见文字，首段至末段。图片、音画和评论正文未核。无参数作品入口可能要求平台合规会话。",
+      "metrics": {
+        "likes": {
+          "value": 13,
+          "display_raw": "13",
+          "precision": "原生页面明确整数",
+          "source": "https://www.xiaohongshu.com/explore/6ad7a9ba000000000d008829",
+          "observed_at": "2026-12-27T03:10:12+08:00"
+        },
+        "saves": {
+          "value": 17,
+          "display_raw": "17",
+          "precision": "原生页面明确整数",
+          "source": "https://www.xiaohongshu.com/explore/6ad7a9ba000000000d008829",
+          "observed_at": "2026-12-27T03:10:12+08:00"
+        },
+        "comments": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        },
+        "views": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        },
+        "shares": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        }
+      },
+      "structure": "用椅子把起身和扶稳练习与日常功能联系起来，同时安排活动与恢复。",
+      "study": "可学就地取材和分层表达，不照搬数值、动作处方或结果保证。",
+      "evidence_limit": "核读作者文字，内容主张与效果仍需独立证实。",
+      "evidence_url": "https://www.xiaohongshu.com/explore/6ad7a9ba000000000d008829",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-27/DR-20261227-01/xiaohongshu.md#x08",
+      "fully_read_text": true,
+      "performance": "原值见指标。同账号或频道、相近形式、时长和发布年龄的可比组未核，分级留空。",
+      "ip_fit": "仅学习观察。可学就地取材和分层表达，不照搬数值、动作处方或结果保证。目标人群需求待独立验证。",
+      "five_gates": {
+        "source": "通过。原生 ID、作者和文字匹配。",
+        "direction": "通过。可观察日常力量与平衡的表达。",
+        "reliable_answer": "待补证。平台作品只支持观察表达，临床及因果主张需独立证据。",
+        "original_production": "仅观察结构。内容场景、表达、例子与画面需另写。",
+        "ethics_and_risk": "待补证。原创、专业适用及隐私边界需再核。"
+      },
+      "comparable_baseline": null,
+      "grade": null,
+      "current_goal": null
+    },
+    {
+      "id": "DR-20261227-01/X09",
+      "source_id": "6af5250b0000000016019dc6",
+      "title": "半夜醒、潮热、想哭？先记3行再去医院",
+      "title_zh": "半夜醒、潮热、想哭？先记3行再去医院",
+      "author": "四十五岁以后",
+      "published_at": null,
+      "published_display": "11-13",
+      "observed_at": "2026-12-27T03:10:12+08:00",
+      "batch": 2,
+      "format": "公开笔记作者文字",
+      "platform": "xiaohongshu",
+      "topic": "围绝经睡眠与就诊准备",
+      "source_url": "https://www.xiaohongshu.com/explore/6af5250b0000000016019dc6",
+      "reading_scope": "小红书原生作者可见文字，首段至末段。图片、音画和评论正文未核。无参数作品入口可能要求平台合规会话。",
+      "metrics": {
+        "likes": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        },
+        "saves": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        },
+        "comments": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        },
+        "views": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        },
+        "shares": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        }
+      },
+      "structure": "从就诊时描述模糊切入，把夜间醒来、潮热时段和感受分开记录。",
+      "study": "只学习信息组织，帖子中的诊疗阈值、咖啡因解释及个人案例不迁移。",
+      "evidence_limit": "核读作者文字，内容主张与效果仍需独立证实。",
+      "evidence_url": "https://www.xiaohongshu.com/explore/6af5250b0000000016019dc6",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-27/DR-20261227-01/xiaohongshu.md#x09",
+      "fully_read_text": true,
+      "performance": "原值见指标。同账号或频道、相近形式、时长和发布年龄的可比组未核，分级留空。",
+      "ip_fit": "仅学习观察。只学习信息组织，帖子中的诊疗阈值、咖啡因解释及个人案例不迁移。目标人群需求待独立验证。",
+      "five_gates": {
+        "source": "通过。原生 ID、作者和文字匹配。",
+        "direction": "通过。可观察围绝经睡眠与就诊准备的表达。",
+        "reliable_answer": "待补证。平台作品只支持观察表达，临床及因果主张需独立证据。",
+        "original_production": "仅观察结构。内容场景、表达、例子与画面需另写。",
+        "ethics_and_risk": "待补证。原创、专业适用及隐私边界需再核。"
+      },
+      "comparable_baseline": null,
+      "grade": null,
+      "current_goal": null
+    },
+    {
+      "id": "DR-20261227-01/X10",
+      "source_id": "69d4fcd3000000001b0203eb",
+      "title": "哄睡孩子后，职场妈妈的10分钟自我疗愈",
+      "title_zh": "哄睡孩子后，职场妈妈的10分钟自我疗愈",
+      "author": "热辣的辣",
+      "published_at": null,
+      "published_display": "编辑于 04-07",
+      "observed_at": "2026-12-27T03:10:12+08:00",
+      "batch": 2,
+      "format": "公开笔记作者文字",
+      "platform": "xiaohongshu",
+      "topic": "自我关怀与休息",
+      "source_url": "https://www.xiaohongshu.com/explore/69d4fcd3000000001b0203eb",
+      "reading_scope": "小红书原生作者可见文字，首段至末段。图片、音画和评论正文未核。无参数作品入口可能要求平台合规会话。",
+      "metrics": {
+        "likes": {
+          "value": 4,
+          "display_raw": "4",
+          "precision": "原生页面明确整数",
+          "source": "https://www.xiaohongshu.com/explore/69d4fcd3000000001b0203eb",
+          "observed_at": "2026-12-27T03:10:12+08:00"
+        },
+        "saves": {
+          "value": 1,
+          "display_raw": "1",
+          "precision": "原生页面明确整数",
+          "source": "https://www.xiaohongshu.com/explore/69d4fcd3000000001b0203eb",
+          "observed_at": "2026-12-27T03:10:12+08:00"
+        },
+        "comments": {
+          "value": 2,
+          "display_raw": "2",
+          "precision": "原生页面明确整数",
+          "source": "https://www.xiaohongshu.com/explore/69d4fcd3000000001b0203eb",
+          "observed_at": "2026-12-27T03:10:12+08:00"
+        },
+        "views": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        },
+        "shares": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        }
+      },
+      "structure": "列出忙碌后短时间可任选的活动，包括记录当日积极片段和为明天留一句话。",
+      "study": "可观察低负担的休息选项，个人经验不代表普遍效果。",
+      "evidence_limit": "核读作者文字，内容主张与效果仍需独立证实。",
+      "evidence_url": "https://www.xiaohongshu.com/explore/69d4fcd3000000001b0203eb",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-27/DR-20261227-01/xiaohongshu.md#x10",
+      "fully_read_text": true,
+      "performance": "原值见指标。同账号或频道、相近形式、时长和发布年龄的可比组未核，分级留空。",
+      "ip_fit": "仅学习观察。可观察低负担的休息选项，个人经验不代表普遍效果。目标人群需求待独立验证。",
+      "five_gates": {
+        "source": "通过。原生 ID、作者和文字匹配。",
+        "direction": "通过。可观察自我关怀与休息的表达。",
+        "reliable_answer": "待补证。平台作品只支持观察表达，临床及因果主张需独立证据。",
+        "original_production": "仅观察结构。内容场景、表达、例子与画面需另写。",
+        "ethics_and_risk": "待补证。原创、专业适用及隐私边界需再核。"
+      },
+      "comparable_baseline": null,
+      "grade": null,
+      "current_goal": null
+    },
+    {
+      "id": "DR-20261227-01/X11",
+      "source_id": "6aa8a0a900000000260208f7",
+      "title": "存肌肉｜父母每天散步，为什么还要练力量？",
+      "title_zh": "存肌肉｜父母每天散步，为什么还要练力量？",
+      "author": "小豪｜健康老化探索",
+      "published_at": null,
+      "published_display": "09-15",
+      "observed_at": "2026-12-27T03:10:30+08:00",
+      "batch": 2,
+      "format": "公开笔记作者文字",
+      "platform": "xiaohongshu",
+      "topic": "日常力量与平衡",
+      "source_url": "https://www.xiaohongshu.com/explore/6aa8a0a900000000260208f7",
+      "reading_scope": "小红书原生作者可见文字，首段至末段。图片、音画和评论正文未核。无参数作品入口可能要求平台合规会话。",
+      "metrics": {
+        "likes": {
+          "value": 19,
+          "display_raw": "19",
+          "precision": "原生页面明确整数",
+          "source": "https://www.xiaohongshu.com/explore/6aa8a0a900000000260208f7",
+          "observed_at": "2026-12-27T03:10:30+08:00"
+        },
+        "saves": {
+          "value": 25,
+          "display_raw": "25",
+          "precision": "原生页面明确整数",
+          "source": "https://www.xiaohongshu.com/explore/6aa8a0a900000000260208f7",
+          "observed_at": "2026-12-27T03:10:30+08:00"
+        },
+        "comments": {
+          "value": 4,
+          "display_raw": "4",
+          "precision": "原生页面明确整数",
+          "source": "https://www.xiaohongshu.com/explore/6aa8a0a900000000260208f7",
+          "observed_at": "2026-12-27T03:10:30+08:00"
+        },
+        "views": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        },
+        "shares": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        }
+      },
+      "structure": "用起身、上楼与提东西区分耐力、力量和平衡三个不同的生活任务。",
+      "study": "适合学习从同一生活场景分清能力类型，不把散步和力量对立。",
+      "evidence_limit": "核读作者文字，内容主张与效果仍需独立证实。",
+      "evidence_url": "https://www.xiaohongshu.com/explore/6aa8a0a900000000260208f7",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-27/DR-20261227-01/xiaohongshu.md#x11",
+      "fully_read_text": true,
+      "performance": "原值见指标。同账号或频道、相近形式、时长和发布年龄的可比组未核，分级留空。",
+      "ip_fit": "仅学习观察。适合学习从同一生活场景分清能力类型，不把散步和力量对立。目标人群需求待独立验证。",
+      "five_gates": {
+        "source": "通过。原生 ID、作者和文字匹配。",
+        "direction": "通过。可观察日常力量与平衡的表达。",
+        "reliable_answer": "待补证。平台作品只支持观察表达，临床及因果主张需独立证据。",
+        "original_production": "仅观察结构。内容场景、表达、例子与画面需另写。",
+        "ethics_and_risk": "待补证。原创、专业适用及隐私边界需再核。"
+      },
+      "comparable_baseline": null,
+      "grade": null,
+      "current_goal": null
+    },
+    {
+      "id": "DR-20261227-01/X12",
+      "source_id": "6b12212c000000001203a1da",
+      "title": "职场妈妈作息｜不内耗版，给自己留独处时间",
+      "title_zh": "职场妈妈作息｜不内耗版，给自己留独处时间",
+      "author": "琪琪妈｜职场妈妈减负日记",
+      "published_at": null,
+      "published_display": "12-04",
+      "observed_at": "2026-12-27T03:10:30+08:00",
+      "batch": 2,
+      "format": "公开笔记作者文字",
+      "platform": "xiaohongshu",
+      "topic": "自我关怀与休息",
+      "source_url": "https://www.xiaohongshu.com/explore/6b12212c000000001203a1da",
+      "reading_scope": "小红书原生作者可见文字，首段至末段。图片、音画和评论正文未核。无参数作品入口可能要求平台合规会话。",
+      "metrics": {
+        "likes": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        },
+        "saves": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        },
+        "comments": {
+          "value": 1,
+          "display_raw": "1",
+          "precision": "原生页面明确整数",
+          "source": "https://www.xiaohongshu.com/explore/6b12212c000000001203a1da",
+          "observed_at": "2026-12-27T03:10:30+08:00"
+        },
+        "views": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        },
+        "shares": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        }
+      },
+      "structure": "描述工作与照护之间留白的个人做法，具体举例是通勤时暂时不看育儿内容。",
+      "study": "主体可读，作息表画面未核。只观察主题选择及自主节奏，不移用个体故事。",
+      "evidence_limit": "核读作者文字，内容主张与效果仍需独立证实。",
+      "evidence_url": "https://www.xiaohongshu.com/explore/6b12212c000000001203a1da",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-27/DR-20261227-01/xiaohongshu.md#x12",
+      "fully_read_text": true,
+      "performance": "原值见指标。同账号或频道、相近形式、时长和发布年龄的可比组未核，分级留空。",
+      "ip_fit": "仅学习观察。主体可读，作息表画面未核。只观察主题选择及自主节奏，不移用个体故事。目标人群需求待独立验证。",
+      "five_gates": {
+        "source": "通过。原生 ID、作者和文字匹配。",
+        "direction": "通过。可观察自我关怀与休息的表达。",
+        "reliable_answer": "待补证。平台作品只支持观察表达，临床及因果主张需独立证据。",
+        "original_production": "仅观察结构。内容场景、表达、例子与画面需另写。",
+        "ethics_and_risk": "待补证。原创、专业适用及隐私边界需再核。"
+      },
+      "comparable_baseline": null,
+      "grade": null,
+      "current_goal": null
+    },
+    {
+      "id": "DR-20261227-01/X13",
+      "source_id": "6af682e7000000002b01bb7f",
+      "title": "成都夫妻，三个复述小练习",
+      "title_zh": "成都夫妻，三个复述小练习",
+      "author": "知宁意-陈老师",
+      "published_at": null,
+      "published_display": "11-13",
+      "observed_at": "2026-12-27T03:11:08+08:00",
+      "batch": 3,
+      "format": "公开笔记作者文字",
+      "platform": "xiaohongshu",
+      "topic": "倾听、修复与家务分担",
+      "source_url": "https://www.xiaohongshu.com/explore/6af682e7000000002b01bb7f",
+      "reading_scope": "小红书原生作者可见文字，首段至末段。图片、音画和评论正文未核。无参数作品入口可能要求平台合规会话。",
+      "metrics": {
+        "likes": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        },
+        "saves": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        },
+        "comments": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        },
+        "views": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        },
+        "shares": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        }
+      },
+      "structure": "用作者标明的示意情境串起停一下、用自己的话复述、让对方确认或纠正。",
+      "study": "可学把复述和同意分开，自己的情境需原创且尊重关系安全。",
+      "evidence_limit": "核读作者文字，内容主张与效果仍需独立证实。",
+      "evidence_url": "https://www.xiaohongshu.com/explore/6af682e7000000002b01bb7f",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-27/DR-20261227-01/xiaohongshu.md#x13",
+      "fully_read_text": true,
+      "performance": "原值见指标。同账号或频道、相近形式、时长和发布年龄的可比组未核，分级留空。",
+      "ip_fit": "仅学习观察。可学把复述和同意分开，自己的情境需原创且尊重关系安全。目标人群需求待独立验证。",
+      "five_gates": {
+        "source": "通过。原生 ID、作者和文字匹配。",
+        "direction": "通过。可观察倾听、修复与家务分担的表达。",
+        "reliable_answer": "待补证。平台作品只支持观察表达，临床及因果主张需独立证据。",
+        "original_production": "仅观察结构。内容场景、表达、例子与画面需另写。",
+        "ethics_and_risk": "待补证。原创、专业适用及隐私边界需再核。"
+      },
+      "comparable_baseline": null,
+      "grade": null,
+      "current_goal": null
+    },
+    {
+      "id": "DR-20261227-01/X14",
+      "source_id": "6a80c6800000000035017b95",
+      "title": "从椅子站起来越来越费劲？这5个动作一定要练",
+      "title_zh": "从椅子站起来越来越费劲？这5个动作一定要练",
+      "author": "Flowwise",
+      "published_at": null,
+      "published_display": "09-08",
+      "observed_at": "2026-12-27T03:11:08+08:00",
+      "batch": 3,
+      "format": "公开笔记作者文字",
+      "platform": "xiaohongshu",
+      "topic": "日常力量与平衡",
+      "source_url": "https://www.xiaohongshu.com/explore/6a80c6800000000035017b95",
+      "reading_scope": "小红书原生作者可见文字，首段至末段。图片、音画和评论正文未核。无参数作品入口可能要求平台合规会话。",
+      "metrics": {
+        "likes": {
+          "value": 10,
+          "display_raw": "10",
+          "precision": "原生页面明确整数",
+          "source": "https://www.xiaohongshu.com/explore/6a80c6800000000035017b95",
+          "observed_at": "2026-12-27T03:11:08+08:00"
+        },
+        "saves": {
+          "value": 9,
+          "display_raw": "9",
+          "precision": "原生页面明确整数",
+          "source": "https://www.xiaohongshu.com/explore/6a80c6800000000035017b95",
+          "observed_at": "2026-12-27T03:11:08+08:00"
+        },
+        "comments": {
+          "value": 2,
+          "display_raw": "2",
+          "precision": "原生页面明确整数",
+          "source": "https://www.xiaohongshu.com/explore/6a80c6800000000035017b95",
+          "observed_at": "2026-12-27T03:11:08+08:00"
+        },
+        "views": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        },
+        "shares": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        }
+      },
+      "structure": "把起身拆成移重心和控制坐回去，再用有扶手、高椅、普通椅描述难度。",
+      "study": "可研究把日常能力转成分层示例，标题绝对化、剂量和运动限制须复核。",
+      "evidence_limit": "核读作者文字，内容主张与效果仍需独立证实。",
+      "evidence_url": "https://www.xiaohongshu.com/explore/6a80c6800000000035017b95",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-27/DR-20261227-01/xiaohongshu.md#x14",
+      "fully_read_text": true,
+      "performance": "原值见指标。同账号或频道、相近形式、时长和发布年龄的可比组未核，分级留空。",
+      "ip_fit": "仅学习观察。可研究把日常能力转成分层示例，标题绝对化、剂量和运动限制须复核。目标人群需求待独立验证。",
+      "five_gates": {
+        "source": "通过。原生 ID、作者和文字匹配。",
+        "direction": "通过。可观察日常力量与平衡的表达。",
+        "reliable_answer": "待补证。平台作品只支持观察表达，临床及因果主张需独立证据。",
+        "original_production": "仅观察结构。内容场景、表达、例子与画面需另写。",
+        "ethics_and_risk": "待补证。原创、专业适用及隐私边界需再核。"
+      },
+      "comparable_baseline": null,
+      "grade": null,
+      "current_goal": null
+    },
+    {
+      "id": "DR-20261227-01/X15",
+      "source_id": "6b1a09da000000000b03a45c",
+      "title": "下班后2小时，做这8件小事把自己养回来",
+      "title_zh": "下班后2小时，做这8件小事把自己养回来",
+      "author": "每日一点新发现",
+      "published_at": null,
+      "published_display": "12-10",
+      "observed_at": "2026-12-27T03:11:25+08:00",
+      "batch": 3,
+      "format": "公开笔记作者文字",
+      "platform": "xiaohongshu",
+      "topic": "自我关怀与休息",
+      "source_url": "https://www.xiaohongshu.com/explore/6b1a09da000000000b03a45c",
+      "reading_scope": "小红书原生作者可见文字，首段至末段。图片、音画和评论正文未核。无参数作品入口可能要求平台合规会话。",
+      "metrics": {
+        "likes": {
+          "value": 8,
+          "display_raw": "8",
+          "precision": "原生页面明确整数",
+          "source": "https://www.xiaohongshu.com/explore/6b1a09da000000000b03a45c",
+          "observed_at": "2026-12-27T03:11:25+08:00"
+        },
+        "saves": {
+          "value": 5,
+          "display_raw": "5",
+          "precision": "原生页面明确整数",
+          "source": "https://www.xiaohongshu.com/explore/6b1a09da000000000b03a45c",
+          "observed_at": "2026-12-27T03:11:25+08:00"
+        },
+        "comments": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        },
+        "views": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        },
+        "shares": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        }
+      },
+      "structure": "围绕进门收尾、暂放手机和给明天留一件事，区分身体休息与持续接收信息。",
+      "study": "可学过程中的小选择，作者关于大脑和时间的个人判断不作为专业证据。",
+      "evidence_limit": "核读作者文字，内容主张与效果仍需独立证实。",
+      "evidence_url": "https://www.xiaohongshu.com/explore/6b1a09da000000000b03a45c",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-27/DR-20261227-01/xiaohongshu.md#x15",
+      "fully_read_text": true,
+      "performance": "原值见指标。同账号或频道、相近形式、时长和发布年龄的可比组未核，分级留空。",
+      "ip_fit": "仅学习观察。可学过程中的小选择，作者关于大脑和时间的个人判断不作为专业证据。目标人群需求待独立验证。",
+      "five_gates": {
+        "source": "通过。原生 ID、作者和文字匹配。",
+        "direction": "通过。可观察自我关怀与休息的表达。",
+        "reliable_answer": "待补证。平台作品只支持观察表达，临床及因果主张需独立证据。",
+        "original_production": "仅观察结构。内容场景、表达、例子与画面需另写。",
+        "ethics_and_risk": "待补证。原创、专业适用及隐私边界需再核。"
+      },
+      "comparable_baseline": null,
+      "grade": null,
+      "current_goal": null
+    },
+    {
+      "id": "DR-20261227-01/X16",
+      "source_id": "6b2dd7d1000000000c00d99e",
+      "title": "围绝经期不是矫情｜身体在换挡，慢慢调",
+      "title_zh": "围绝经期不是矫情｜身体在换挡，慢慢调",
+      "author": "简心漫笔",
+      "published_at": null,
+      "published_display": "1天前",
+      "observed_at": "2026-12-27T03:11:45+08:00",
+      "batch": 3,
+      "format": "公开笔记作者文字",
+      "platform": "xiaohongshu",
+      "topic": "围绝经睡眠与就诊准备",
+      "source_url": "https://www.xiaohongshu.com/explore/6b2dd7d1000000000c00d99e",
+      "reading_scope": "小红书原生作者可见文字，首段至末段。图片、音画和评论正文未核。无参数作品入口可能要求平台合规会话。",
+      "metrics": {
+        "likes": {
+          "value": 1,
+          "display_raw": "1",
+          "precision": "原生页面明确整数",
+          "source": "https://www.xiaohongshu.com/explore/6b2dd7d1000000000c00d99e",
+          "observed_at": "2026-12-27T03:11:45+08:00"
+        },
+        "saves": {
+          "value": 2,
+          "display_raw": "2",
+          "precision": "原生页面明确整数",
+          "source": "https://www.xiaohongshu.com/explore/6b2dd7d1000000000c00d99e",
+          "observed_at": "2026-12-27T03:11:45+08:00"
+        },
+        "comments": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        },
+        "views": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        },
+        "shares": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        }
+      },
+      "structure": "先呈现体感与日常影响，再由饮食、睡前缓冲、活动和家庭表达展开，最后提示求助。",
+      "study": "可学习减少自责的表达，症状、自查标题及饮食运动细节不能照搬。",
+      "evidence_limit": "核读作者文字，内容主张与效果仍需独立证实。",
+      "evidence_url": "https://www.xiaohongshu.com/explore/6b2dd7d1000000000c00d99e",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-27/DR-20261227-01/xiaohongshu.md#x16",
+      "fully_read_text": true,
+      "performance": "原值见指标。同账号或频道、相近形式、时长和发布年龄的可比组未核，分级留空。",
+      "ip_fit": "仅学习观察。可学习减少自责的表达，症状、自查标题及饮食运动细节不能照搬。目标人群需求待独立验证。",
+      "five_gates": {
+        "source": "通过。原生 ID、作者和文字匹配。",
+        "direction": "通过。可观察围绝经睡眠与就诊准备的表达。",
+        "reliable_answer": "待补证。平台作品只支持观察表达，临床及因果主张需独立证据。",
+        "original_production": "仅观察结构。内容场景、表达、例子与画面需另写。",
+        "ethics_and_risk": "待补证。原创、专业适用及隐私边界需再核。"
+      },
+      "comparable_baseline": null,
+      "grade": null,
+      "current_goal": null
+    },
+    {
+      "id": "DR-20261227-01/X17",
+      "source_id": "6b12d26d0000000012039814",
+      "title": "亲子关系和伴侣关系中的“深度倾听”的实操",
+      "title_zh": "亲子关系和伴侣关系中的“深度倾听”的实操",
+      "author": "🌸小花花儿🌸",
+      "published_at": null,
+      "published_display": "12-04",
+      "observed_at": "2026-12-27T03:11:45+08:00",
+      "batch": 3,
+      "format": "公开笔记作者文字",
+      "platform": "xiaohongshu",
+      "topic": "倾听、修复与家务分担",
+      "source_url": "https://www.xiaohongshu.com/explore/6b12d26d0000000012039814",
+      "reading_scope": "小红书原生作者可见文字，首段至末段。图片、音画和评论正文未核。无参数作品入口可能要求平台合规会话。",
+      "metrics": {
+        "likes": {
+          "value": 12,
+          "display_raw": "12",
+          "precision": "原生页面明确整数",
+          "source": "https://www.xiaohongshu.com/explore/6b12d26d0000000012039814",
+          "observed_at": "2026-12-27T03:11:45+08:00"
+        },
+        "saves": {
+          "value": 9,
+          "display_raw": "9",
+          "precision": "原生页面明确整数",
+          "source": "https://www.xiaohongshu.com/explore/6b12d26d0000000012039814",
+          "observed_at": "2026-12-27T03:11:45+08:00"
+        },
+        "comments": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        },
+        "views": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        },
+        "shares": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        }
+      },
+      "structure": "按描述感受、复述、核对和陪伴四个动作说明倾听如何落地。",
+      "study": "可观察四步顺序，适用关系和安全沟通前提需要澜心自己核对。",
+      "evidence_limit": "核读作者文字，内容主张与效果仍需独立证实。",
+      "evidence_url": "https://www.xiaohongshu.com/explore/6b12d26d0000000012039814",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-27/DR-20261227-01/xiaohongshu.md#x17",
+      "fully_read_text": true,
+      "performance": "原值见指标。同账号或频道、相近形式、时长和发布年龄的可比组未核，分级留空。",
+      "ip_fit": "仅学习观察。可观察四步顺序，适用关系和安全沟通前提需要澜心自己核对。目标人群需求待独立验证。",
+      "five_gates": {
+        "source": "通过。原生 ID、作者和文字匹配。",
+        "direction": "通过。可观察倾听、修复与家务分担的表达。",
+        "reliable_answer": "待补证。平台作品只支持观察表达，临床及因果主张需独立证据。",
+        "original_production": "仅观察结构。内容场景、表达、例子与画面需另写。",
+        "ethics_and_risk": "待补证。原创、专业适用及隐私边界需再核。"
+      },
+      "comparable_baseline": null,
+      "grade": null,
+      "current_goal": null
+    },
+    {
+      "id": "DR-20261227-01/X18",
+      "source_id": "6b24d05b00000000120383d6",
+      "title": "周五下班后，把今晚还给自己",
+      "title_zh": "周五下班后，把今晚还给自己",
+      "author": "熟红薯的治愈清单",
+      "published_at": null,
+      "published_display": "12-18",
+      "observed_at": "2026-12-27T03:12:27+08:00",
+      "batch": 4,
+      "format": "公开笔记作者文字",
+      "platform": "xiaohongshu",
+      "topic": "自我关怀与休息",
+      "source_url": "https://www.xiaohongshu.com/explore/6b24d05b00000000120383d6",
+      "reading_scope": "小红书原生作者可见文字，首段至末段。图片、音画和评论正文未核。无参数作品入口可能要求平台合规会话。",
+      "metrics": {
+        "likes": {
+          "value": 8,
+          "display_raw": "8",
+          "precision": "原生页面明确整数",
+          "source": "https://www.xiaohongshu.com/explore/6b24d05b00000000120383d6",
+          "observed_at": "2026-12-27T03:12:27+08:00"
+        },
+        "saves": {
+          "value": 4,
+          "display_raw": "4",
+          "precision": "原生页面明确整数",
+          "source": "https://www.xiaohongshu.com/explore/6b24d05b00000000120383d6",
+          "observed_at": "2026-12-27T03:12:27+08:00"
+        },
+        "comments": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        },
+        "views": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        },
+        "shares": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        }
+      },
+      "structure": "把不想社交、眼睛累、需要安静等不同感受各配一个小选择。",
+      "study": "可学从感觉出发组织清单，舍去品牌、消费暗示和效果推断。",
+      "evidence_limit": "核读作者文字，内容主张与效果仍需独立证实。",
+      "evidence_url": "https://www.xiaohongshu.com/explore/6b24d05b00000000120383d6",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-27/DR-20261227-01/xiaohongshu.md#x18",
+      "fully_read_text": true,
+      "performance": "原值见指标。同账号或频道、相近形式、时长和发布年龄的可比组未核，分级留空。",
+      "ip_fit": "仅学习观察。可学从感觉出发组织清单，舍去品牌、消费暗示和效果推断。目标人群需求待独立验证。",
+      "five_gates": {
+        "source": "通过。原生 ID、作者和文字匹配。",
+        "direction": "通过。可观察自我关怀与休息的表达。",
+        "reliable_answer": "待补证。平台作品只支持观察表达，临床及因果主张需独立证据。",
+        "original_production": "仅观察结构。内容场景、表达、例子与画面需另写。",
+        "ethics_and_risk": "待补证。原创、专业适用及隐私边界需再核。"
+      },
+      "comparable_baseline": null,
+      "grade": null,
+      "current_goal": null
+    },
+    {
+      "id": "DR-20261227-01/X19",
+      "source_id": "6b2cc575000000001201ed80",
+      "title": "去看更年期门诊，先填好这一页",
+      "title_zh": "去看更年期门诊，先填好这一页",
+      "author": "她的悦己研习社",
+      "published_at": null,
+      "published_display": "2天前",
+      "observed_at": "2026-12-27T03:12:27+08:00",
+      "batch": 4,
+      "format": "公开笔记作者文字",
+      "platform": "xiaohongshu",
+      "topic": "围绝经睡眠与就诊准备",
+      "source_url": "https://www.xiaohongshu.com/explore/6b2cc575000000001201ed80",
+      "reading_scope": "小红书原生作者可见文字，首段至末段。图片、音画和评论正文未核。无参数作品入口可能要求平台合规会话。",
+      "metrics": {
+        "likes": {
+          "value": 1,
+          "display_raw": "1",
+          "precision": "原生页面明确整数",
+          "source": "https://www.xiaohongshu.com/explore/6b2cc575000000001201ed80",
+          "observed_at": "2026-12-27T03:12:27+08:00"
+        },
+        "saves": {
+          "value": 1,
+          "display_raw": "1",
+          "precision": "原生页面明确整数",
+          "source": "https://www.xiaohongshu.com/explore/6b2cc575000000001201ed80",
+          "observed_at": "2026-12-27T03:12:27+08:00"
+        },
+        "comments": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        },
+        "views": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        },
+        "shares": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        }
+      },
+      "structure": "按变化时间线、已有资料、优先提问与下一步整理就诊准备。",
+      "study": "可观察问诊前的信息顺序，具体异常、指南版本与检查口径需专业复核。",
+      "evidence_limit": "核读作者文字，内容主张与效果仍需独立证实。",
+      "evidence_url": "https://www.xiaohongshu.com/explore/6b2cc575000000001201ed80",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-27/DR-20261227-01/xiaohongshu.md#x19",
+      "fully_read_text": true,
+      "performance": "原值见指标。同账号或频道、相近形式、时长和发布年龄的可比组未核，分级留空。",
+      "ip_fit": "仅学习观察。可观察问诊前的信息顺序，具体异常、指南版本与检查口径需专业复核。目标人群需求待独立验证。",
+      "five_gates": {
+        "source": "通过。原生 ID、作者和文字匹配。",
+        "direction": "通过。可观察围绝经睡眠与就诊准备的表达。",
+        "reliable_answer": "待补证。平台作品只支持观察表达，临床及因果主张需独立证据。",
+        "original_production": "仅观察结构。内容场景、表达、例子与画面需另写。",
+        "ethics_and_risk": "待补证。原创、专业适用及隐私边界需再核。"
+      },
+      "comparable_baseline": null,
+      "grade": null,
+      "current_goal": null
+    },
+    {
+      "id": "DR-20261227-01/X20",
+      "source_id": "6b2a2fe6000000002a004baa",
+      "title": "上楼腿发软？扶椅练腿10分钟",
+      "title_zh": "上楼腿发软？扶椅练腿10分钟",
+      "author": "Ros9527",
+      "published_at": null,
+      "published_display": "4天前",
+      "observed_at": "2026-12-27T03:12:54+08:00",
+      "batch": 4,
+      "format": "公开笔记作者文字",
+      "platform": "xiaohongshu",
+      "topic": "日常力量与平衡",
+      "source_url": "https://www.xiaohongshu.com/explore/6b2a2fe6000000002a004baa",
+      "reading_scope": "小红书原生作者可见文字，首段至末段。图片、音画和评论正文未核。无参数作品入口可能要求平台合规会话。",
+      "metrics": {
+        "likes": {
+          "value": 3,
+          "display_raw": "3",
+          "precision": "原生页面明确整数",
+          "source": "https://www.xiaohongshu.com/explore/6b2a2fe6000000002a004baa",
+          "observed_at": "2026-12-27T03:12:54+08:00"
+        },
+        "saves": {
+          "value": 1,
+          "display_raw": "1",
+          "precision": "原生页面明确整数",
+          "source": "https://www.xiaohongshu.com/explore/6b2a2fe6000000002a004baa",
+          "observed_at": "2026-12-27T03:12:54+08:00"
+        },
+        "comments": {
+          "value": 1,
+          "display_raw": "1",
+          "precision": "原生页面明确整数",
+          "source": "https://www.xiaohongshu.com/explore/6b2a2fe6000000002a004baa",
+          "observed_at": "2026-12-27T03:12:54+08:00"
+        },
+        "views": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        },
+        "shares": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        }
+      },
+      "structure": "从上楼扶栏和起身借力进入，文字给出稳固支撑、难度变化及停止提示。",
+      "study": "可学先说稳固环境和可选难度，AI 配图、动作与剂量均未复验。",
+      "evidence_limit": "核读作者文字，内容主张与效果仍需独立证实。",
+      "evidence_url": "https://www.xiaohongshu.com/explore/6b2a2fe6000000002a004baa",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-27/DR-20261227-01/xiaohongshu.md#x20",
+      "fully_read_text": true,
+      "performance": "原值见指标。同账号或频道、相近形式、时长和发布年龄的可比组未核，分级留空。",
+      "ip_fit": "仅学习观察。可学先说稳固环境和可选难度，AI 配图、动作与剂量均未复验。目标人群需求待独立验证。",
+      "five_gates": {
+        "source": "通过。原生 ID、作者和文字匹配。",
+        "direction": "通过。可观察日常力量与平衡的表达。",
+        "reliable_answer": "待补证。平台作品只支持观察表达，临床及因果主张需独立证据。",
+        "original_production": "仅观察结构。内容场景、表达、例子与画面需另写。",
+        "ethics_and_risk": "待补证。原创、专业适用及隐私边界需再核。"
+      },
+      "comparable_baseline": null,
+      "grade": null,
+      "current_goal": null
+    },
+    {
+      "id": "YTR-20261227-01/A01",
+      "source_id": "4c7F9Bv5pw4",
+      "title": "Dr. Stephanie Faubion - Genitourinary syndrome of menopause.",
+      "title_zh": "绝经泌尿生殖综合征的识别与求助",
+      "author": "Mayo Clinic",
+      "published_at": "2021-04-29",
+      "published_display": "2021-04-29",
+      "observed_at": "2026-12-27T03:08:38+08:00",
+      "batch": 1,
+      "platform": "youtube",
+      "topic": "盆底症状与求助",
+      "format": "A 普通视频",
+      "source_url": "https://www.youtube.com/watch?v=4c7F9Bv5pw4",
+      "reading_scope": "原生英文字幕首末锚点 0:01–3:06，24 条。未逐句回听音画，字幕轨道归属未核。",
+      "body_scope": {
+        "range": "0:01–3:06",
+        "transcript_cues": 24,
+        "duration_display": "3:07"
+      },
+      "metrics": {
+        "views": {
+          "value": 2735,
+          "display_raw": "2,735",
+          "precision": "原生页面明确整数",
+          "source": "https://www.youtube.com/watch?v=4c7F9Bv5pw4",
+          "observed_at": "2026-12-27T03:08:38+08:00"
+        },
+        "likes": {
+          "value": 33,
+          "display_raw": "33",
+          "precision": "原生页面明确整数",
+          "source": "https://www.youtube.com/watch?v=4c7F9Bv5pw4",
+          "observed_at": "2026-12-27T03:08:38+08:00"
+        },
+        "comments": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        },
+        "saves": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        },
+        "shares": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        },
+        "retention": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        }
+      },
+      "structure": "把生活不适与可能需要鉴别的不同原因联系，再说明什么时候可与医生讨论。",
+      "study": "可看求助表达，治疗、产品和发生率均留专业复核。",
+      "evidence_limit": "字幕可见文字范围。数字未用于推断留存、推广或因果。",
+      "evidence_url": "https://www.youtube.com/watch?v=4c7F9Bv5pw4",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-27/DR-20261227-01/youtube.md#a01",
+      "fully_read_text": true,
+      "performance": "原值见指标。同账号或频道、相近形式、时长和发布年龄的可比组未核，分级留空。",
+      "ip_fit": "仅学习观察。可看求助表达，治疗、产品和发生率均留专业复核。目标人群需求待独立验证。",
+      "five_gates": {
+        "source": "通过。视频原页、频道、字幕面板匹配。",
+        "direction": "通过。可观察盆底症状与求助的表达。",
+        "reliable_answer": "待补证。平台作品只支持观察表达，临床及因果主张需独立证据。",
+        "original_production": "仅观察结构。内容场景、表达、例子与画面需另写。",
+        "ethics_and_risk": "待补证。原创、专业适用及隐私边界需再核。"
+      },
+      "comparable_baseline": null,
+      "grade": null,
+      "current_goal": null
+    },
+    {
+      "id": "YTR-20261227-01/A02",
+      "source_id": "RRDKeQSSJR4",
+      "title": "Pelvic Floor Urge Suppression",
+      "title_zh": "认识尿急和就诊记录",
+      "author": "UCLA Health",
+      "published_at": "2024-12-13",
+      "published_display": "2024-12-13",
+      "observed_at": "2026-12-27T03:08:38+08:00",
+      "batch": 1,
+      "platform": "youtube",
+      "topic": "盆底症状与求助",
+      "format": "A 普通视频",
+      "source_url": "https://www.youtube.com/watch?v=RRDKeQSSJR4",
+      "reading_scope": "原生英文字幕首末锚点 0:02–5:24，43 条。未逐句回听音画，字幕轨道归属未核。",
+      "body_scope": {
+        "range": "0:02–5:24",
+        "transcript_cues": 43,
+        "duration_display": "5:28"
+      },
+      "metrics": {
+        "views": {
+          "value": 15576,
+          "display_raw": "15,576",
+          "precision": "原生页面明确整数",
+          "source": "https://www.youtube.com/watch?v=RRDKeQSSJR4",
+          "observed_at": "2026-12-27T03:08:38+08:00"
+        },
+        "likes": {
+          "value": 147,
+          "display_raw": "147",
+          "precision": "原生页面明确整数",
+          "source": "https://www.youtube.com/watch?v=RRDKeQSSJR4",
+          "observed_at": "2026-12-27T03:08:38+08:00"
+        },
+        "comments": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        },
+        "saves": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        },
+        "shares": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        },
+        "retention": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        }
+      },
+      "structure": "先谈生活中的尿急，再解释膀胱日记、应对思路和转介入口。",
+      "study": "只研究生活场景向个体评估的衔接，剂量、饮水及训练方案不移用。",
+      "evidence_limit": "字幕可见文字范围。数字未用于推断留存、推广或因果。",
+      "evidence_url": "https://www.youtube.com/watch?v=RRDKeQSSJR4",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-27/DR-20261227-01/youtube.md#a02",
+      "fully_read_text": true,
+      "performance": "原值见指标。同账号或频道、相近形式、时长和发布年龄的可比组未核，分级留空。",
+      "ip_fit": "仅学习观察。只研究生活场景向个体评估的衔接，剂量、饮水及训练方案不移用。目标人群需求待独立验证。",
+      "five_gates": {
+        "source": "通过。视频原页、频道、字幕面板匹配。",
+        "direction": "通过。可观察盆底症状与求助的表达。",
+        "reliable_answer": "待补证。平台作品只支持观察表达，临床及因果主张需独立证据。",
+        "original_production": "仅观察结构。内容场景、表达、例子与画面需另写。",
+        "ethics_and_risk": "待补证。原创、专业适用及隐私边界需再核。"
+      },
+      "comparable_baseline": null,
+      "grade": null,
+      "current_goal": null
+    },
+    {
+      "id": "YTR-20261227-01/B01",
+      "source_id": "0ntOe-yeVpI",
+      "title": "Genitourinary Syndrome of Menopause: Mayo Clinic Radio",
+      "title_zh": "广播访谈讨论绝经期泌尿生殖困扰",
+      "author": "Mayo Clinic",
+      "published_at": "2017-12-17",
+      "published_display": "2017-12-17",
+      "observed_at": "2026-12-27T03:08:38+08:00",
+      "batch": 1,
+      "platform": "youtube",
+      "topic": "盆底症状与求助",
+      "format": "B 普通长视频／课程",
+      "source_url": "https://www.youtube.com/watch?v=0ntOe-yeVpI",
+      "reading_scope": "原生英文字幕首末锚点 0:02–19:02，141 条。未逐句回听音画，字幕轨道归属未核。",
+      "body_scope": {
+        "range": "0:02–19:02",
+        "transcript_cues": 141,
+        "duration_display": "19:08"
+      },
+      "metrics": {
+        "views": {
+          "value": 15965,
+          "display_raw": "15,965",
+          "precision": "原生页面明确整数",
+          "source": "https://www.youtube.com/watch?v=0ntOe-yeVpI",
+          "observed_at": "2026-12-27T03:08:38+08:00"
+        },
+        "likes": {
+          "value": 209,
+          "display_raw": "209",
+          "precision": "原生页面明确整数",
+          "source": "https://www.youtube.com/watch?v=0ntOe-yeVpI",
+          "observed_at": "2026-12-27T03:08:38+08:00"
+        },
+        "comments": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        },
+        "saves": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        },
+        "shares": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        },
+        "retention": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        }
+      },
+      "structure": "主持人与临床医生从术语、就医开口谈到生活影响和支持选择。",
+      "study": "只学去羞耻的叙事，2017 年治疗、风险和数字需重新核对。",
+      "evidence_limit": "字幕可见文字范围。数字未用于推断留存、推广或因果。",
+      "evidence_url": "https://www.youtube.com/watch?v=0ntOe-yeVpI",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-27/DR-20261227-01/youtube.md#b01",
+      "fully_read_text": true,
+      "performance": "原值见指标。同账号或频道、相近形式、时长和发布年龄的可比组未核，分级留空。",
+      "ip_fit": "仅学习观察。只学去羞耻的叙事，2017 年治疗、风险和数字需重新核对。目标人群需求待独立验证。",
+      "five_gates": {
+        "source": "通过。视频原页、频道、字幕面板匹配。",
+        "direction": "通过。可观察盆底症状与求助的表达。",
+        "reliable_answer": "待补证。平台作品只支持观察表达，临床及因果主张需独立证据。",
+        "original_production": "仅观察结构。内容场景、表达、例子与画面需另写。",
+        "ethics_and_risk": "待补证。原创、专业适用及隐私边界需再核。"
+      },
+      "comparable_baseline": null,
+      "grade": null,
+      "current_goal": null
+    },
+    {
+      "id": "YTR-20261227-01/A03",
+      "source_id": "mjtgXb_U6gU",
+      "title": "Pelvic Floor Exercises - Using Your Pelvic Floor to Calm Down Your Bladder",
+      "title_zh": "尿急场景下盆底训练的课堂解释",
+      "author": "University College London Hospitals NHS Foundation Trust",
+      "published_at": "2022-02-21",
+      "published_display": "2022-02-21",
+      "observed_at": "2026-12-27T03:08:38+08:00",
+      "batch": 1,
+      "platform": "youtube",
+      "topic": "盆底症状与求助",
+      "format": "A 普通视频",
+      "source_url": "https://www.youtube.com/watch?v=mjtgXb_U6gU",
+      "reading_scope": "原生英文字幕首末锚点 0:00–3:55，28 条。未逐句回听音画，字幕轨道归属未核。",
+      "body_scope": {
+        "range": "0:00–3:55",
+        "transcript_cues": 28,
+        "duration_display": "3:56"
+      },
+      "metrics": {
+        "views": {
+          "value": 63939,
+          "display_raw": "63,939",
+          "precision": "原生页面明确整数",
+          "source": "https://www.youtube.com/watch?v=mjtgXb_U6gU",
+          "observed_at": "2026-12-27T03:08:38+08:00"
+        },
+        "likes": {
+          "value": 632,
+          "display_raw": "632",
+          "precision": "原生页面明确整数",
+          "source": "https://www.youtube.com/watch?v=mjtgXb_U6gU",
+          "observed_at": "2026-12-27T03:08:38+08:00"
+        },
+        "comments": {
+          "value": 9,
+          "display_raw": "9",
+          "precision": "原生页面明确整数",
+          "source": "https://www.youtube.com/watch?v=mjtgXb_U6gU",
+          "observed_at": "2026-12-27T03:08:38+08:00"
+        },
+        "saves": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        },
+        "shares": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        },
+        "retention": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        }
+      },
+      "structure": "围绕一个已完成前期练习的人群，说明日常尿急情境并回顾前几集练习。",
+      "study": "可研究怎样交代前置条件，延迟排尿、收缩剂量和饮水数值不采用。",
+      "evidence_limit": "字幕可见文字范围。数字未用于推断留存、推广或因果。",
+      "evidence_url": "https://www.youtube.com/watch?v=mjtgXb_U6gU",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-27/DR-20261227-01/youtube.md#a03",
+      "fully_read_text": true,
+      "performance": "原值见指标。同账号或频道、相近形式、时长和发布年龄的可比组未核，分级留空。",
+      "ip_fit": "仅学习观察。可研究怎样交代前置条件，延迟排尿、收缩剂量和饮水数值不采用。目标人群需求待独立验证。",
+      "five_gates": {
+        "source": "通过。视频原页、频道、字幕面板匹配。",
+        "direction": "通过。可观察盆底症状与求助的表达。",
+        "reliable_answer": "待补证。平台作品只支持观察表达，临床及因果主张需独立证据。",
+        "original_production": "仅观察结构。内容场景、表达、例子与画面需另写。",
+        "ethics_and_risk": "待补证。原创、专业适用及隐私边界需再核。"
+      },
+      "comparable_baseline": null,
+      "grade": null,
+      "current_goal": null
+    },
+    {
+      "id": "YTR-20261227-01/A04",
+      "source_id": "sidiDUg__Dg",
+      "title": "Self Compassion Part 4 Kristin Neff Mindfulness",
+      "title_zh": "自我关怀课中的察觉与暂停",
+      "author": "Dr. Kristin Neff",
+      "published_at": "2011-01-19",
+      "published_display": "2011-01-19",
+      "observed_at": "2026-12-27T03:09:19+08:00",
+      "batch": 2,
+      "platform": "youtube",
+      "topic": "自我关怀与休息",
+      "format": "A 普通视频",
+      "source_url": "https://www.youtube.com/watch?v=sidiDUg__Dg",
+      "reading_scope": "原生英文字幕首末锚点 0:04–3:32，27 条。未逐句回听音画，字幕轨道归属未核。",
+      "body_scope": {
+        "range": "0:04–3:32",
+        "transcript_cues": 27,
+        "duration_display": "3:46"
+      },
+      "metrics": {
+        "views": {
+          "value": 74304,
+          "display_raw": "74,304",
+          "precision": "原生页面明确整数",
+          "source": "https://www.youtube.com/watch?v=sidiDUg__Dg",
+          "observed_at": "2026-12-27T03:09:19+08:00"
+        },
+        "likes": {
+          "value": 317,
+          "display_raw": "317",
+          "precision": "原生页面明确整数",
+          "source": "https://www.youtube.com/watch?v=sidiDUg__Dg",
+          "observed_at": "2026-12-27T03:09:19+08:00"
+        },
+        "comments": {
+          "value": 13,
+          "display_raw": "13",
+          "precision": "原生页面明确整数",
+          "source": "https://www.youtube.com/watch?v=sidiDUg__Dg",
+          "observed_at": "2026-12-27T03:09:19+08:00"
+        },
+        "saves": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        },
+        "shares": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        },
+        "retention": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        }
+      },
+      "structure": "用未及时收到回复这类生活情况，区分已经发生的事、自己的解释和下一步回应。",
+      "study": "接近澜心的觉察与自主表达，只学结构并另写示例。",
+      "evidence_limit": "字幕可见文字范围。数字未用于推断留存、推广或因果。",
+      "evidence_url": "https://www.youtube.com/watch?v=sidiDUg__Dg",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-27/DR-20261227-01/youtube.md#a04",
+      "fully_read_text": true,
+      "performance": "原值见指标。同账号或频道、相近形式、时长和发布年龄的可比组未核，分级留空。",
+      "ip_fit": "仅学习观察。接近澜心的觉察与自主表达，只学结构并另写示例。目标人群需求待独立验证。",
+      "five_gates": {
+        "source": "通过。视频原页、频道、字幕面板匹配。",
+        "direction": "通过。可观察自我关怀与休息的表达。",
+        "reliable_answer": "待补证。平台作品只支持观察表达，临床及因果主张需独立证据。",
+        "original_production": "仅观察结构。内容场景、表达、例子与画面需另写。",
+        "ethics_and_risk": "待补证。原创、专业适用及隐私边界需再核。"
+      },
+      "comparable_baseline": null,
+      "grade": null,
+      "current_goal": null
+    },
+    {
+      "id": "YTR-20261227-01/B02",
+      "source_id": "qO6_kkIICx8",
+      "title": "Compassionate Body Scan | Self-Compassion Practice Guided by Dr. Kristin Neff",
+      "title_zh": "自我关怀式身体觉察练习",
+      "author": "Dr. Kristin Neff",
+      "published_at": "2025-08-02",
+      "published_display": "2025-08-02",
+      "observed_at": "2026-12-27T03:09:19+08:00",
+      "batch": 2,
+      "platform": "youtube",
+      "topic": "自我关怀与休息",
+      "format": "B 普通长视频／课程",
+      "source_url": "https://www.youtube.com/watch?v=qO6_kkIICx8",
+      "reading_scope": "原生英文字幕首末锚点 0:07–22:42，133 条。未逐句回听音画，字幕轨道归属未核。",
+      "body_scope": {
+        "range": "0:07–22:42",
+        "transcript_cues": 133,
+        "duration_display": "22:54"
+      },
+      "metrics": {
+        "views": {
+          "value": 15080,
+          "display_raw": "15,080",
+          "precision": "原生页面明确整数",
+          "source": "https://www.youtube.com/watch?v=qO6_kkIICx8",
+          "observed_at": "2026-12-27T03:09:19+08:00"
+        },
+        "likes": {
+          "value": 187,
+          "display_raw": "187",
+          "precision": "原生页面明确整数",
+          "source": "https://www.youtube.com/watch?v=qO6_kkIICx8",
+          "observed_at": "2026-12-27T03:09:19+08:00"
+        },
+        "comments": {
+          "value": 6,
+          "display_raw": "6",
+          "precision": "原生页面明确整数",
+          "source": "https://www.youtube.com/watch?v=qO6_kkIICx8",
+          "observed_at": "2026-12-27T03:09:19+08:00"
+        },
+        "saves": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        },
+        "shares": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        },
+        "retention": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        }
+      },
+      "structure": "从感受坐垫或地板的承托起步，逐段移动注意力，最后回到整体感受。",
+      "study": "观察可以没有明显感觉的语言设计，引导词、音轨和疗效判断不移用。",
+      "evidence_limit": "字幕可见文字范围。数字未用于推断留存、推广或因果。",
+      "evidence_url": "https://www.youtube.com/watch?v=qO6_kkIICx8",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-27/DR-20261227-01/youtube.md#b02",
+      "fully_read_text": true,
+      "performance": "原值见指标。同账号或频道、相近形式、时长和发布年龄的可比组未核，分级留空。",
+      "ip_fit": "仅学习观察。观察可以没有明显感觉的语言设计，引导词、音轨和疗效判断不移用。目标人群需求待独立验证。",
+      "five_gates": {
+        "source": "通过。视频原页、频道、字幕面板匹配。",
+        "direction": "通过。可观察自我关怀与休息的表达。",
+        "reliable_answer": "待补证。平台作品只支持观察表达，临床及因果主张需独立证据。",
+        "original_production": "仅观察结构。内容场景、表达、例子与画面需另写。",
+        "ethics_and_risk": "待补证。原创、专业适用及隐私边界需再核。"
+      },
+      "comparable_baseline": null,
+      "grade": null,
+      "current_goal": null
+    },
+    {
+      "id": "YTR-20261227-01/A05",
+      "source_id": "qihJNttIc3s",
+      "title": "Bladder Urgency Explained: Pelvic Floor Tips to Regain Control",
+      "title_zh": "尿急的日常触发线索",
+      "author": "Susie Gronski, PT, DPT | Pelvic & Sexual Health",
+      "published_at": "2026-01-23",
+      "published_display": "2026-01-23",
+      "observed_at": "2026-12-27T03:09:19+08:00",
+      "batch": 2,
+      "platform": "youtube",
+      "topic": "盆底症状与求助",
+      "format": "A 普通视频",
+      "source_url": "https://www.youtube.com/watch?v=qihJNttIc3s",
+      "reading_scope": "原生英文字幕首末锚点 0:00–6:51，54 条。未逐句回听音画，字幕轨道归属未核。",
+      "body_scope": {
+        "range": "0:00–6:51",
+        "transcript_cues": 54,
+        "duration_display": null
+      },
+      "metrics": {
+        "views": {
+          "value": 2660,
+          "display_raw": "2,660",
+          "precision": "原生页面明确整数",
+          "source": "https://www.youtube.com/watch?v=qihJNttIc3s",
+          "observed_at": "2026-12-27T03:09:19+08:00"
+        },
+        "likes": {
+          "value": 59,
+          "display_raw": "59",
+          "precision": "原生页面明确整数",
+          "source": "https://www.youtube.com/watch?v=qihJNttIc3s",
+          "observed_at": "2026-12-27T03:09:19+08:00"
+        },
+        "comments": {
+          "value": 4,
+          "display_raw": "4",
+          "precision": "原生页面明确整数",
+          "source": "https://www.youtube.com/watch?v=qihJNttIc3s",
+          "observed_at": "2026-12-27T03:09:19+08:00"
+        },
+        "saves": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        },
+        "shares": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        },
+        "retention": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        }
+      },
+      "structure": "从出门找洗手间的场景进到膀胱与盆底的协调、记录习惯和触发因素。",
+      "study": "可观察用日常线索提问，主动延迟和统一排尿间隔不移用。",
+      "evidence_limit": "字幕可见文字范围。数字未用于推断留存、推广或因果。",
+      "evidence_url": "https://www.youtube.com/watch?v=qihJNttIc3s",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-27/DR-20261227-01/youtube.md#a05",
+      "fully_read_text": true,
+      "performance": "原值见指标。同账号或频道、相近形式、时长和发布年龄的可比组未核，分级留空。",
+      "ip_fit": "仅学习观察。可观察用日常线索提问，主动延迟和统一排尿间隔不移用。目标人群需求待独立验证。",
+      "five_gates": {
+        "source": "通过。视频原页、频道、字幕面板匹配。",
+        "direction": "通过。可观察盆底症状与求助的表达。",
+        "reliable_answer": "待补证。平台作品只支持观察表达，临床及因果主张需独立证据。",
+        "original_production": "仅观察结构。内容场景、表达、例子与画面需另写。",
+        "ethics_and_risk": "待补证。原创、专业适用及隐私边界需再核。"
+      },
+      "comparable_baseline": null,
+      "grade": null,
+      "current_goal": null
+    },
+    {
+      "id": "YTR-20261227-01/A06",
+      "source_id": "dn8hVo3nA7s",
+      "title": "Genitourinary Syndrome of Menopause",
+      "title_zh": "从临床角度介绍绝经期泌尿生殖综合征",
+      "author": "Mayo Proceedings",
+      "published_at": "2017-12-01",
+      "published_display": "2017-12-01",
+      "observed_at": "2026-12-27T03:09:19+08:00",
+      "batch": 2,
+      "platform": "youtube",
+      "topic": "盆底症状与求助",
+      "format": "A 普通视频",
+      "source_url": "https://www.youtube.com/watch?v=dn8hVo3nA7s",
+      "reading_scope": "原生英文字幕首末锚点 0:00–7:31，58 条。未逐句回听音画，字幕轨道归属未核。",
+      "body_scope": {
+        "range": "0:00–7:31",
+        "transcript_cues": 58,
+        "duration_display": "7:34"
+      },
+      "metrics": {
+        "views": {
+          "value": 1524,
+          "display_raw": "1,524",
+          "precision": "原生页面明确整数",
+          "source": "https://www.youtube.com/watch?v=dn8hVo3nA7s",
+          "observed_at": "2026-12-27T03:09:19+08:00"
+        },
+        "likes": {
+          "value": 28,
+          "display_raw": "28",
+          "precision": "原生页面明确整数",
+          "source": "https://www.youtube.com/watch?v=dn8hVo3nA7s",
+          "observed_at": "2026-12-27T03:09:19+08:00"
+        },
+        "comments": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        },
+        "saves": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        },
+        "shares": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        },
+        "retention": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        }
+      },
+      "structure": "先谈术语和因羞耻难开口，再说明临床需要鉴别并个体化讨论。",
+      "study": "可观察减少羞耻的框架，面向临床的历史治疗选项、批准状态及风险不迁移。",
+      "evidence_limit": "字幕可见文字范围。数字未用于推断留存、推广或因果。",
+      "evidence_url": "https://www.youtube.com/watch?v=dn8hVo3nA7s",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-27/DR-20261227-01/youtube.md#a06",
+      "fully_read_text": true,
+      "performance": "原值见指标。同账号或频道、相近形式、时长和发布年龄的可比组未核，分级留空。",
+      "ip_fit": "仅学习观察。可观察减少羞耻的框架，面向临床的历史治疗选项、批准状态及风险不迁移。目标人群需求待独立验证。",
+      "five_gates": {
+        "source": "通过。视频原页、频道、字幕面板匹配。",
+        "direction": "通过。可观察盆底症状与求助的表达。",
+        "reliable_answer": "待补证。平台作品只支持观察表达，临床及因果主张需独立证据。",
+        "original_production": "仅观察结构。内容场景、表达、例子与画面需另写。",
+        "ethics_and_risk": "待补证。原创、专业适用及隐私边界需再核。"
+      },
+      "comparable_baseline": null,
+      "grade": null,
+      "current_goal": null
+    },
+    {
+      "id": "YTR-20261227-01/A07",
+      "source_id": "OQWW4Quy8D4",
+      "title": "Listening to a friend | MHFA Australia",
+      "title_zh": "朋友倾诉时怎样听及支持求助",
+      "author": "Mental Health First Aid International",
+      "published_at": "2021-12-14",
+      "published_display": "2021-12-14",
+      "observed_at": "2026-12-27T03:10:12+08:00",
+      "batch": 3,
+      "platform": "youtube",
+      "topic": "倾听、修复与家务分担",
+      "format": "A 普通视频",
+      "source_url": "https://www.youtube.com/watch?v=OQWW4Quy8D4",
+      "reading_scope": "原生英文字幕首末锚点 0:00–2:29，18 条。未逐句回听音画，字幕轨道归属未核。",
+      "body_scope": {
+        "range": "0:00–2:29",
+        "transcript_cues": 18,
+        "duration_display": "2:45"
+      },
+      "metrics": {
+        "views": {
+          "value": 1719,
+          "display_raw": "1,719",
+          "precision": "原生页面明确整数",
+          "source": "https://www.youtube.com/watch?v=OQWW4Quy8D4",
+          "observed_at": "2026-12-27T03:10:12+08:00"
+        },
+        "likes": {
+          "value": 7,
+          "display_raw": "7",
+          "precision": "原生页面明确整数",
+          "source": "https://www.youtube.com/watch?v=OQWW4Quy8D4",
+          "observed_at": "2026-12-27T03:10:12+08:00"
+        },
+        "comments": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        },
+        "saves": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        },
+        "shares": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        },
+        "retention": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        }
+      },
+      "structure": "用情景对话展示随口安慰如何过渡到认真听，并让当事人自己提出专业求助。",
+      "study": "仅学习对话转换，移除戏谑表达及学生、境外服务的具体设定。",
+      "evidence_limit": "字幕可见文字范围。数字未用于推断留存、推广或因果。",
+      "evidence_url": "https://www.youtube.com/watch?v=OQWW4Quy8D4",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-27/DR-20261227-01/youtube.md#a07",
+      "fully_read_text": true,
+      "performance": "原值见指标。同账号或频道、相近形式、时长和发布年龄的可比组未核，分级留空。",
+      "ip_fit": "仅学习观察。仅学习对话转换，移除戏谑表达及学生、境外服务的具体设定。目标人群需求待独立验证。",
+      "five_gates": {
+        "source": "通过。视频原页、频道、字幕面板匹配。",
+        "direction": "通过。可观察倾听、修复与家务分担的表达。",
+        "reliable_answer": "待补证。平台作品只支持观察表达，临床及因果主张需独立证据。",
+        "original_production": "仅观察结构。内容场景、表达、例子与画面需另写。",
+        "ethics_and_risk": "待补证。原创、专业适用及隐私边界需再核。"
+      },
+      "comparable_baseline": null,
+      "grade": null,
+      "current_goal": null
+    },
+    {
+      "id": "YTR-20261227-01/B03",
+      "source_id": "dGCo3jX8PNs",
+      "title": "Exercises to improve balance and muscle strength",
+      "title_zh": "改善平衡与力量的分层课",
+      "author": "Royal Osteoporosis Society",
+      "published_at": "2021-02-01",
+      "published_display": "2021-02-01",
+      "observed_at": "2026-12-27T03:10:13+08:00",
+      "batch": 3,
+      "platform": "youtube",
+      "topic": "日常力量与平衡",
+      "format": "B 普通长视频／课程",
+      "source_url": "https://www.youtube.com/watch?v=dGCo3jX8PNs",
+      "reading_scope": "原生英文字幕首末锚点 0:00–17:05，129 条。未逐句回听音画，字幕轨道归属未核。",
+      "body_scope": {
+        "range": "0:00–17:05",
+        "transcript_cues": 129,
+        "duration_display": "17:16"
+      },
+      "metrics": {
+        "views": {
+          "value": 47161,
+          "display_raw": "47,161",
+          "precision": "原生页面明确整数",
+          "source": "https://www.youtube.com/watch?v=dGCo3jX8PNs",
+          "observed_at": "2026-12-27T03:10:13+08:00"
+        },
+        "likes": {
+          "value": 222,
+          "display_raw": "222",
+          "precision": "原生页面明确整数",
+          "source": "https://www.youtube.com/watch?v=dGCo3jX8PNs",
+          "observed_at": "2026-12-27T03:10:13+08:00"
+        },
+        "comments": {
+          "value": 6,
+          "display_raw": "6",
+          "precision": "原生页面明确整数",
+          "source": "https://www.youtube.com/watch?v=dGCo3jX8PNs",
+          "observed_at": "2026-12-27T03:10:13+08:00"
+        },
+        "saves": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        },
+        "shares": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        },
+        "retention": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        }
+      },
+      "structure": "热身后用有支撑与较难版本讲坐站、提踵和转移重心，并用收操结束。",
+      "study": "可研究一套动作并排给出两种难度，训练参数和适应范围另核。",
+      "evidence_limit": "字幕可见文字范围。数字未用于推断留存、推广或因果。",
+      "evidence_url": "https://www.youtube.com/watch?v=dGCo3jX8PNs",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-27/DR-20261227-01/youtube.md#b03",
+      "fully_read_text": true,
+      "performance": "原值见指标。同账号或频道、相近形式、时长和发布年龄的可比组未核，分级留空。",
+      "ip_fit": "仅学习观察。可研究一套动作并排给出两种难度，训练参数和适应范围另核。目标人群需求待独立验证。",
+      "five_gates": {
+        "source": "通过。视频原页、频道、字幕面板匹配。",
+        "direction": "通过。可观察日常力量与平衡的表达。",
+        "reliable_answer": "待补证。平台作品只支持观察表达，临床及因果主张需独立证据。",
+        "original_production": "仅观察结构。内容场景、表达、例子与画面需另写。",
+        "ethics_and_risk": "待补证。原创、专业适用及隐私边界需再核。"
+      },
+      "comparable_baseline": null,
+      "grade": null,
+      "current_goal": null
+    },
+    {
+      "id": "YTR-20261227-01/A08",
+      "source_id": "EEWYHKNH71A",
+      "title": "Listen to Everything Before Responding: The Gottman Method Relationship Advice",
+      "title_zh": "倾听完整后再回应",
+      "author": "The Gottman Institute",
+      "published_at": "2023-09-12",
+      "published_display": "2023-09-12",
+      "observed_at": "2026-12-27T03:10:13+08:00",
+      "batch": 3,
+      "platform": "youtube",
+      "topic": "倾听、修复与家务分担",
+      "format": "A 普通视频",
+      "source_url": "https://www.youtube.com/watch?v=EEWYHKNH71A",
+      "reading_scope": "原生英文字幕首末锚点 0:00–2:08，18 条。未逐句回听音画，字幕轨道归属未核。",
+      "body_scope": {
+        "range": "0:00–2:08",
+        "transcript_cues": 18,
+        "duration_display": "2:21"
+      },
+      "metrics": {
+        "views": {
+          "value": 8104,
+          "display_raw": "8,104",
+          "precision": "原生页面明确整数",
+          "source": "https://www.youtube.com/watch?v=EEWYHKNH71A",
+          "observed_at": "2026-12-27T03:10:13+08:00"
+        },
+        "likes": {
+          "value": 206,
+          "display_raw": "206",
+          "precision": "原生页面明确整数",
+          "source": "https://www.youtube.com/watch?v=EEWYHKNH71A",
+          "observed_at": "2026-12-27T03:10:13+08:00"
+        },
+        "comments": {
+          "value": 4,
+          "display_raw": "4",
+          "precision": "原生页面明确整数",
+          "source": "https://www.youtube.com/watch?v=EEWYHKNH71A",
+          "observed_at": "2026-12-27T03:10:13+08:00"
+        },
+        "saves": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        },
+        "shares": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        },
+        "retention": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        }
+      },
+      "structure": "用餐厅故事演示听者在脑中先写回复时如何错过说话人的细节。",
+      "study": "可研究单一生活例子的反差设计，另写原创情境。",
+      "evidence_limit": "字幕可见文字范围。数字未用于推断留存、推广或因果。",
+      "evidence_url": "https://www.youtube.com/watch?v=EEWYHKNH71A",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-27/DR-20261227-01/youtube.md#a08",
+      "fully_read_text": true,
+      "performance": "原值见指标。同账号或频道、相近形式、时长和发布年龄的可比组未核，分级留空。",
+      "ip_fit": "仅学习观察。可研究单一生活例子的反差设计，另写原创情境。目标人群需求待独立验证。",
+      "five_gates": {
+        "source": "通过。视频原页、频道、字幕面板匹配。",
+        "direction": "通过。可观察倾听、修复与家务分担的表达。",
+        "reliable_answer": "待补证。平台作品只支持观察表达，临床及因果主张需独立证据。",
+        "original_production": "仅观察结构。内容场景、表达、例子与画面需另写。",
+        "ethics_and_risk": "待补证。原创、专业适用及隐私边界需再核。"
+      },
+      "comparable_baseline": null,
+      "grade": null,
+      "current_goal": null
+    },
+    {
+      "id": "YTR-20261227-01/A09",
+      "source_id": "tkpAvRS_awU",
+      "title": "Falls Prevention: Heel Raises Standing Unsupported",
+      "title_zh": "站姿提踵和支撑提示",
+      "author": "Rehab My Patient",
+      "published_at": "2017-06-02",
+      "published_display": "2017-06-02",
+      "observed_at": "2026-12-27T03:10:36+08:00",
+      "batch": 4,
+      "platform": "youtube",
+      "topic": "日常力量与平衡",
+      "format": "A 普通视频",
+      "source_url": "https://www.youtube.com/watch?v=tkpAvRS_awU",
+      "reading_scope": "原生英文字幕首末锚点 0:00–0:23，3 条。未逐句回听音画，字幕轨道归属未核。",
+      "body_scope": {
+        "range": "0:00–0:23",
+        "transcript_cues": 3,
+        "duration_display": "0:27"
+      },
+      "metrics": {
+        "views": {
+          "value": 1142,
+          "display_raw": "1,142",
+          "precision": "原生页面明确整数",
+          "source": "https://www.youtube.com/watch?v=tkpAvRS_awU",
+          "observed_at": "2026-12-27T03:10:36+08:00"
+        },
+        "likes": {
+          "value": 1,
+          "display_raw": "1",
+          "precision": "原生页面明确整数",
+          "source": "https://www.youtube.com/watch?v=tkpAvRS_awU",
+          "observed_at": "2026-12-27T03:10:36+08:00"
+        },
+        "comments": {
+          "value": 0,
+          "display_raw": "0",
+          "precision": "原生页面明确整数",
+          "source": "https://www.youtube.com/watch?v=tkpAvRS_awU",
+          "observed_at": "2026-12-27T03:10:36+08:00"
+        },
+        "saves": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        },
+        "shares": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        },
+        "retention": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        }
+      },
+      "structure": "在短示范里先说附近要有可用支撑，再说动作慢起慢落。",
+      "study": "可学超短示范把安全条件放前，字幕无法验证画面细节或防跌效果。",
+      "evidence_limit": "字幕可见文字范围。数字未用于推断留存、推广或因果。",
+      "evidence_url": "https://www.youtube.com/watch?v=tkpAvRS_awU",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-27/DR-20261227-01/youtube.md#a09",
+      "fully_read_text": true,
+      "performance": "原值见指标。同账号或频道、相近形式、时长和发布年龄的可比组未核，分级留空。",
+      "ip_fit": "仅学习观察。可学超短示范把安全条件放前，字幕无法验证画面细节或防跌效果。目标人群需求待独立验证。",
+      "five_gates": {
+        "source": "通过。视频原页、频道、字幕面板匹配。",
+        "direction": "通过。可观察日常力量与平衡的表达。",
+        "reliable_answer": "待补证。平台作品只支持观察表达，临床及因果主张需独立证据。",
+        "original_production": "仅观察结构。内容场景、表达、例子与画面需另写。",
+        "ethics_and_risk": "待补证。原创、专业适用及隐私边界需再核。"
+      },
+      "comparable_baseline": null,
+      "grade": null,
+      "current_goal": null
+    },
+    {
+      "id": "YTR-20261227-01/A10",
+      "source_id": "yJPcZ1CEl30",
+      "title": "Self Compassion Part 3 Kristin Neff Common Humanity",
+      "title_zh": "自我关怀中的共同经验",
+      "author": "Dr. Kristin Neff",
+      "published_at": "2011-01-19",
+      "published_display": "2011-01-19",
+      "observed_at": "2026-12-27T03:10:36+08:00",
+      "batch": 4,
+      "platform": "youtube",
+      "topic": "自我关怀与休息",
+      "format": "A 普通视频",
+      "source_url": "https://www.youtube.com/watch?v=yJPcZ1CEl30",
+      "reading_scope": "原生英文字幕首末锚点 0:04–4:05，32 条。未逐句回听音画，字幕轨道归属未核。",
+      "body_scope": {
+        "range": "0:04–4:05",
+        "transcript_cues": 32,
+        "duration_display": "4:13"
+      },
+      "metrics": {
+        "views": {
+          "value": 79257,
+          "display_raw": "79,257",
+          "precision": "原生页面明确整数",
+          "source": "https://www.youtube.com/watch?v=yJPcZ1CEl30",
+          "observed_at": "2026-12-27T03:10:36+08:00"
+        },
+        "likes": {
+          "value": 392,
+          "display_raw": "392",
+          "precision": "原生页面明确整数",
+          "source": "https://www.youtube.com/watch?v=yJPcZ1CEl30",
+          "observed_at": "2026-12-27T03:10:36+08:00"
+        },
+        "comments": {
+          "value": 11,
+          "display_raw": "11",
+          "precision": "原生页面明确整数",
+          "source": "https://www.youtube.com/watch?v=yJPcZ1CEl30",
+          "observed_at": "2026-12-27T03:10:36+08:00"
+        },
+        "saves": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        },
+        "shares": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        },
+        "retention": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        }
+      },
+      "structure": "访谈用具体生活经历说明从孤立感转向理解人的处境可以有共同点。",
+      "study": "只研究概念解释和有共鸣的语言，任何家庭个案不归档、不迁移。",
+      "evidence_limit": "字幕可见文字范围。数字未用于推断留存、推广或因果。",
+      "evidence_url": "https://www.youtube.com/watch?v=yJPcZ1CEl30",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-27/DR-20261227-01/youtube.md#a10",
+      "fully_read_text": true,
+      "performance": "原值见指标。同账号或频道、相近形式、时长和发布年龄的可比组未核，分级留空。",
+      "ip_fit": "仅学习观察。只研究概念解释和有共鸣的语言，任何家庭个案不归档、不迁移。目标人群需求待独立验证。",
+      "five_gates": {
+        "source": "通过。视频原页、频道、字幕面板匹配。",
+        "direction": "通过。可观察自我关怀与休息的表达。",
+        "reliable_answer": "待补证。平台作品只支持观察表达，临床及因果主张需独立证据。",
+        "original_production": "仅观察结构。内容场景、表达、例子与画面需另写。",
+        "ethics_and_risk": "待补证。原创、专业适用及隐私边界需再核。"
+      },
+      "comparable_baseline": null,
+      "grade": null,
+      "current_goal": null
+    },
+    {
+      "id": "YTR-20261227-01/A11",
+      "source_id": "aIKe7mZOikc",
+      "title": "Simple Standing Exercise Routine",
+      "title_zh": "住宅内的简单站姿练习",
+      "author": "Veterans Health Administration",
+      "published_at": "2020-06-18",
+      "published_display": "2020-06-18",
+      "observed_at": "2026-12-27T03:11:03+08:00",
+      "batch": 5,
+      "platform": "youtube",
+      "topic": "日常力量与平衡",
+      "format": "A 普通视频",
+      "source_url": "https://www.youtube.com/watch?v=aIKe7mZOikc",
+      "reading_scope": "原生英文字幕首末锚点 0:00–3:15，23 条。未逐句回听音画，字幕轨道归属未核。",
+      "body_scope": {
+        "range": "0:00–3:15",
+        "transcript_cues": 23,
+        "duration_display": "3:19"
+      },
+      "metrics": {
+        "views": {
+          "value": 150308,
+          "display_raw": "150,308",
+          "precision": "原生页面明确整数",
+          "source": "https://www.youtube.com/watch?v=aIKe7mZOikc",
+          "observed_at": "2026-12-27T03:11:03+08:00"
+        },
+        "likes": {
+          "value": 519,
+          "display_raw": "519",
+          "precision": "原生页面明确整数",
+          "source": "https://www.youtube.com/watch?v=aIKe7mZOikc",
+          "observed_at": "2026-12-27T03:11:03+08:00"
+        },
+        "comments": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        },
+        "saves": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        },
+        "shares": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        },
+        "retention": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        }
+      },
+      "structure": "从有支撑的位置开始，用扶稳、减小幅度和中途休息来解释不同练习方式。",
+      "study": "适合比较先说环境再给动作的方式，剂量和医疗口径留空。",
+      "evidence_limit": "字幕可见文字范围。数字未用于推断留存、推广或因果。",
+      "evidence_url": "https://www.youtube.com/watch?v=aIKe7mZOikc",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-27/DR-20261227-01/youtube.md#a11",
+      "fully_read_text": true,
+      "performance": "原值见指标。同账号或频道、相近形式、时长和发布年龄的可比组未核，分级留空。",
+      "ip_fit": "仅学习观察。适合比较先说环境再给动作的方式，剂量和医疗口径留空。目标人群需求待独立验证。",
+      "five_gates": {
+        "source": "通过。视频原页、频道、字幕面板匹配。",
+        "direction": "通过。可观察日常力量与平衡的表达。",
+        "reliable_answer": "待补证。平台作品只支持观察表达，临床及因果主张需独立证据。",
+        "original_production": "仅观察结构。内容场景、表达、例子与画面需另写。",
+        "ethics_and_risk": "待补证。原创、专业适用及隐私边界需再核。"
+      },
+      "comparable_baseline": null,
+      "grade": null,
+      "current_goal": null
+    },
+    {
+      "id": "YTR-20261227-01/A12",
+      "source_id": "kgS6I22U7co",
+      "title": "10 exercises to improve your balance",
+      "title_zh": "平衡练习的站姿和坐姿选择",
+      "author": "British Heart Foundation",
+      "published_at": "2025-05-15",
+      "published_display": "2025-05-15",
+      "observed_at": "2026-12-27T03:11:03+08:00",
+      "batch": 5,
+      "platform": "youtube",
+      "topic": "日常力量与平衡",
+      "format": "A 普通视频",
+      "source_url": "https://www.youtube.com/watch?v=kgS6I22U7co",
+      "reading_scope": "原生英文字幕首末锚点 0:00–6:34，74 条。未逐句回听音画，字幕轨道归属未核。",
+      "body_scope": {
+        "range": "0:00–6:34",
+        "transcript_cues": 74,
+        "duration_display": "6:41"
+      },
+      "metrics": {
+        "views": {
+          "value": 27971,
+          "display_raw": "27,971",
+          "precision": "原生页面明确整数",
+          "source": "https://www.youtube.com/watch?v=kgS6I22U7co",
+          "observed_at": "2026-12-27T03:11:03+08:00"
+        },
+        "likes": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        },
+        "comments": {
+          "value": 0,
+          "display_raw": "0",
+          "precision": "原生页面明确整数",
+          "source": "https://www.youtube.com/watch?v=kgS6I22U7co",
+          "observed_at": "2026-12-27T03:11:03+08:00"
+        },
+        "saves": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        },
+        "shares": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        },
+        "retention": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        }
+      },
+      "structure": "并排说清某些动作的坐姿与站姿选择，并提示不稳时的支撑和专业咨询。",
+      "study": "可研究多种起点的表达，闭眼、加重及训练强度不移用。",
+      "evidence_limit": "字幕可见文字范围。数字未用于推断留存、推广或因果。",
+      "evidence_url": "https://www.youtube.com/watch?v=kgS6I22U7co",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-27/DR-20261227-01/youtube.md#a12",
+      "fully_read_text": true,
+      "performance": "原值见指标。同账号或频道、相近形式、时长和发布年龄的可比组未核，分级留空。",
+      "ip_fit": "仅学习观察。可研究多种起点的表达，闭眼、加重及训练强度不移用。目标人群需求待独立验证。",
+      "five_gates": {
+        "source": "通过。视频原页、频道、字幕面板匹配。",
+        "direction": "通过。可观察日常力量与平衡的表达。",
+        "reliable_answer": "待补证。平台作品只支持观察表达，临床及因果主张需独立证据。",
+        "original_production": "仅观察结构。内容场景、表达、例子与画面需另写。",
+        "ethics_and_risk": "待补证。原创、专业适用及隐私边界需再核。"
+      },
+      "comparable_baseline": null,
+      "grade": null,
+      "current_goal": null
+    },
+    {
+      "id": "YTR-20261227-01/B04",
+      "source_id": "ZG0qn9Dz1PQ",
+      "title": "Fall Prevention | 15-Minute Follow-Along Workout for Better Balance (HSS)",
+      "title_zh": "HSS 平衡训练跟练课",
+      "author": "Hospital for Special Surgery",
+      "published_at": "2024-09-12",
+      "published_display": "2024-09-12",
+      "observed_at": "2026-12-27T03:11:03+08:00",
+      "batch": 5,
+      "platform": "youtube",
+      "topic": "日常力量与平衡",
+      "format": "B 普通长视频／课程",
+      "source_url": "https://www.youtube.com/watch?v=ZG0qn9Dz1PQ",
+      "reading_scope": "原生英文字幕首末锚点 0:00–15:37，147 条。未逐句回听音画，字幕轨道归属未核。",
+      "body_scope": {
+        "range": "0:00–15:37",
+        "transcript_cues": 147,
+        "duration_display": "15:51"
+      },
+      "metrics": {
+        "views": {
+          "value": 73245,
+          "display_raw": "73,245",
+          "precision": "原生页面明确整数",
+          "source": "https://www.youtube.com/watch?v=ZG0qn9Dz1PQ",
+          "observed_at": "2026-12-27T03:11:03+08:00"
+        },
+        "likes": {
+          "value": 225,
+          "display_raw": "225",
+          "precision": "原生页面明确整数",
+          "source": "https://www.youtube.com/watch?v=ZG0qn9Dz1PQ",
+          "observed_at": "2026-12-27T03:11:03+08:00"
+        },
+        "comments": {
+          "value": 0,
+          "display_raw": "0",
+          "precision": "原生页面明确整数",
+          "source": "https://www.youtube.com/watch?v=ZG0qn9Dz1PQ",
+          "observed_at": "2026-12-27T03:11:03+08:00"
+        },
+        "saves": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        },
+        "shares": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        },
+        "retention": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        }
+      },
+      "structure": "用热身、力量和脚底觉察递进，最后解释走路时兼顾另一项任务的难度。",
+      "study": "可研究从安全支撑到生活任务的课程组织，闭眼与双任务挑战需专业复核。",
+      "evidence_limit": "字幕可见文字范围。数字未用于推断留存、推广或因果。",
+      "evidence_url": "https://www.youtube.com/watch?v=ZG0qn9Dz1PQ",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-27/DR-20261227-01/youtube.md#b04",
+      "fully_read_text": true,
+      "performance": "原值见指标。同账号或频道、相近形式、时长和发布年龄的可比组未核，分级留空。",
+      "ip_fit": "仅学习观察。可研究从安全支撑到生活任务的课程组织，闭眼与双任务挑战需专业复核。目标人群需求待独立验证。",
+      "five_gates": {
+        "source": "通过。视频原页、频道、字幕面板匹配。",
+        "direction": "通过。可观察日常力量与平衡的表达。",
+        "reliable_answer": "待补证。平台作品只支持观察表达，临床及因果主张需独立证据。",
+        "original_production": "仅观察结构。内容场景、表达、例子与画面需另写。",
+        "ethics_and_risk": "待补证。原创、专业适用及隐私边界需再核。"
+      },
+      "comparable_baseline": null,
+      "grade": null,
+      "current_goal": null
+    },
+    {
+      "id": "YTR-20261227-01/A13",
+      "source_id": "n8s-8KtfgFM",
+      "title": "Stay Active at Home - Strength and balance exercises for older adults",
+      "title_zh": "在家保持力量与平衡",
+      "author": "The Chartered Society of Physiotherapy",
+      "published_at": "2017-09-25",
+      "published_display": "2017-09-25",
+      "observed_at": "2026-12-27T03:11:04+08:00",
+      "batch": 5,
+      "platform": "youtube",
+      "topic": "日常力量与平衡",
+      "format": "A 普通视频",
+      "source_url": "https://www.youtube.com/watch?v=n8s-8KtfgFM",
+      "reading_scope": "原生英文字幕首末锚点 0:00–3:35，24 条。未逐句回听音画，字幕轨道归属未核。",
+      "body_scope": {
+        "range": "0:00–3:35",
+        "transcript_cues": 24,
+        "duration_display": "3:55"
+      },
+      "metrics": {
+        "views": {
+          "value": 396198,
+          "display_raw": "396,198",
+          "precision": "原生页面明确整数",
+          "source": "https://www.youtube.com/watch?v=n8s-8KtfgFM",
+          "observed_at": "2026-12-27T03:11:04+08:00"
+        },
+        "likes": {
+          "value": 3443,
+          "display_raw": "3,443",
+          "precision": "原生页面明确整数",
+          "source": "https://www.youtube.com/watch?v=n8s-8KtfgFM",
+          "observed_at": "2026-12-27T03:11:04+08:00"
+        },
+        "comments": {
+          "value": 44,
+          "display_raw": "44",
+          "precision": "原生页面明确整数",
+          "source": "https://www.youtube.com/watch?v=n8s-8KtfgFM",
+          "observed_at": "2026-12-27T03:11:04+08:00"
+        },
+        "saves": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        },
+        "shares": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        },
+        "retention": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        }
+      },
+      "structure": "用椅子、地面标志和家庭空间呈现下肢力量与平衡任务。",
+      "study": "可学用品选择与扶稳提示，年代较早，发生率、固定剂量和结尾效果不采用。",
+      "evidence_limit": "字幕可见文字范围。数字未用于推断留存、推广或因果。",
+      "evidence_url": "https://www.youtube.com/watch?v=n8s-8KtfgFM",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-27/DR-20261227-01/youtube.md#a13",
+      "fully_read_text": true,
+      "performance": "原值见指标。同账号或频道、相近形式、时长和发布年龄的可比组未核，分级留空。",
+      "ip_fit": "仅学习观察。可学用品选择与扶稳提示，年代较早，发生率、固定剂量和结尾效果不采用。目标人群需求待独立验证。",
+      "five_gates": {
+        "source": "通过。视频原页、频道、字幕面板匹配。",
+        "direction": "通过。可观察日常力量与平衡的表达。",
+        "reliable_answer": "待补证。平台作品只支持观察表达，临床及因果主张需独立证据。",
+        "original_production": "仅观察结构。内容场景、表达、例子与画面需另写。",
+        "ethics_and_risk": "待补证。原创、专业适用及隐私边界需再核。"
+      },
+      "comparable_baseline": null,
+      "grade": null,
+      "current_goal": null
+    },
+    {
+      "id": "YTR-20261227-01/A14",
+      "source_id": "0G4sjXaqX5E",
+      "title": "Fall Prevention Exercises: Standing Routines (Supervised by Physical Therapists at Ikegami Genera...",
+      "title_zh": "池上综合医院的扶稳站立运动",
+      "author": "池上総合病院",
+      "published_at": "2021-08-19",
+      "published_display": "2021-08-19",
+      "observed_at": "2026-12-27T03:11:26+08:00",
+      "batch": 6,
+      "platform": "youtube",
+      "topic": "日常力量与平衡",
+      "format": "A 普通视频",
+      "source_url": "https://www.youtube.com/watch?v=0G4sjXaqX5E",
+      "reading_scope": "原生日文字幕首末锚点 0:01–8:37，96 条。未逐句回听音画，字幕轨道归属未核。",
+      "body_scope": {
+        "range": "0:01–8:37",
+        "transcript_cues": 96,
+        "duration_display": "8:46"
+      },
+      "metrics": {
+        "views": {
+          "value": 10671,
+          "display_raw": "10,671",
+          "precision": "原生页面明确整数",
+          "source": "https://www.youtube.com/watch?v=0G4sjXaqX5E",
+          "observed_at": "2026-12-27T03:11:26+08:00"
+        },
+        "likes": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        },
+        "comments": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        },
+        "saves": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        },
+        "shares": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        },
+        "retention": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        }
+      },
+      "structure": "通过扶住椅背的居家条件介绍提踵、侧后方向活动和半蹲，明确疼痛疲劳可休息。",
+      "study": "只采用日文字幕中清楚的结构，自动转写明显误识较多，细节需回听。",
+      "evidence_limit": "字幕可见文字范围。数字未用于推断留存、推广或因果。",
+      "evidence_url": "https://www.youtube.com/watch?v=0G4sjXaqX5E",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-27/DR-20261227-01/youtube.md#a14",
+      "fully_read_text": true,
+      "performance": "原值见指标。同账号或频道、相近形式、时长和发布年龄的可比组未核，分级留空。",
+      "ip_fit": "仅学习观察。只采用日文字幕中清楚的结构，自动转写明显误识较多，细节需回听。目标人群需求待独立验证。",
+      "five_gates": {
+        "source": "通过。视频原页、频道、字幕面板匹配。",
+        "direction": "通过。可观察日常力量与平衡的表达。",
+        "reliable_answer": "待补证。平台作品只支持观察表达，临床及因果主张需独立证据。",
+        "original_production": "仅观察结构。内容场景、表达、例子与画面需另写。",
+        "ethics_and_risk": "待补证。原创、专业适用及隐私边界需再核。"
+      },
+      "comparable_baseline": null,
+      "grade": null,
+      "current_goal": null
+    },
+    {
+      "id": "YTR-20261227-01/A15",
+      "source_id": "Tyl6YXp1Y6M",
+      "title": "Self Compassion Part 1 Kristin Neff",
+      "title_zh": "像对朋友那样照顾自己",
+      "author": "Dr. Kristin Neff",
+      "published_at": "2011-01-19",
+      "published_display": "2011-01-19",
+      "observed_at": "2026-12-27T03:11:26+08:00",
+      "batch": 6,
+      "platform": "youtube",
+      "topic": "自我关怀与休息",
+      "format": "A 普通视频",
+      "source_url": "https://www.youtube.com/watch?v=Tyl6YXp1Y6M",
+      "reading_scope": "原生英文字幕首末锚点 0:05–3:04，23 条。未逐句回听音画，字幕轨道归属未核。",
+      "body_scope": {
+        "range": "0:05–3:04",
+        "transcript_cues": 23,
+        "duration_display": "3:09"
+      },
+      "metrics": {
+        "views": {
+          "value": 322636,
+          "display_raw": "322,636",
+          "precision": "原生页面明确整数",
+          "source": "https://www.youtube.com/watch?v=Tyl6YXp1Y6M",
+          "observed_at": "2026-12-27T03:11:26+08:00"
+        },
+        "likes": {
+          "value": 1211,
+          "display_raw": "1,211",
+          "precision": "原生页面明确整数",
+          "source": "https://www.youtube.com/watch?v=Tyl6YXp1Y6M",
+          "observed_at": "2026-12-27T03:11:26+08:00"
+        },
+        "comments": {
+          "value": 34,
+          "display_raw": "34",
+          "precision": "原生页面明确整数",
+          "source": "https://www.youtube.com/watch?v=Tyl6YXp1Y6M",
+          "observed_at": "2026-12-27T03:11:26+08:00"
+        },
+        "saves": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        },
+        "shares": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        },
+        "retention": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        }
+      },
+      "structure": "借如何回应朋友的失落说明先察觉，再友善回应并减少孤立感。",
+      "study": "可观察以熟悉关系类比自我关怀的方式，保留自己的场景及表达。",
+      "evidence_limit": "字幕可见文字范围。数字未用于推断留存、推广或因果。",
+      "evidence_url": "https://www.youtube.com/watch?v=Tyl6YXp1Y6M",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-27/DR-20261227-01/youtube.md#a15",
+      "fully_read_text": true,
+      "performance": "原值见指标。同账号或频道、相近形式、时长和发布年龄的可比组未核，分级留空。",
+      "ip_fit": "仅学习观察。可观察以熟悉关系类比自我关怀的方式，保留自己的场景及表达。目标人群需求待独立验证。",
+      "five_gates": {
+        "source": "通过。视频原页、频道、字幕面板匹配。",
+        "direction": "通过。可观察自我关怀与休息的表达。",
+        "reliable_answer": "待补证。平台作品只支持观察表达，临床及因果主张需独立证据。",
+        "original_production": "仅观察结构。内容场景、表达、例子与画面需另写。",
+        "ethics_and_risk": "待补证。原创、专业适用及隐私边界需再核。"
+      },
+      "comparable_baseline": null,
+      "grade": null,
+      "current_goal": null
+    },
+    {
+      "id": "YTR-20261227-01/A16",
+      "source_id": "MGdgUP8XLwc",
+      "title": "Empathic Listening: \"The Hairy Eyebrow\" and Other Essential Communication Skills. #1",
+      "title_zh": "怎样听懂感受并复述核对",
+      "author": "Therapy in a Nutshell",
+      "published_at": "2017-11-02",
+      "published_display": "2017-11-02",
+      "observed_at": "2026-12-27T03:11:26+08:00",
+      "batch": 6,
+      "platform": "youtube",
+      "topic": "倾听、修复与家务分担",
+      "format": "A 普通视频",
+      "source_url": "https://www.youtube.com/watch?v=MGdgUP8XLwc",
+      "reading_scope": "原生英文字幕首末锚点 0:00–6:50，54 条。未逐句回听音画，字幕轨道归属未核。",
+      "body_scope": {
+        "range": "0:00–6:50",
+        "transcript_cues": 54,
+        "duration_display": null
+      },
+      "metrics": {
+        "views": {
+          "value": 117109,
+          "display_raw": "117,109",
+          "precision": "原生页面明确整数",
+          "source": "https://www.youtube.com/watch?v=MGdgUP8XLwc",
+          "observed_at": "2026-12-27T03:11:26+08:00"
+        },
+        "likes": {
+          "value": 3039,
+          "display_raw": "3,039",
+          "precision": "原生页面明确整数",
+          "source": "https://www.youtube.com/watch?v=MGdgUP8XLwc",
+          "observed_at": "2026-12-27T03:11:26+08:00"
+        },
+        "comments": {
+          "value": 65,
+          "display_raw": "65",
+          "precision": "原生页面明确整数",
+          "source": "https://www.youtube.com/watch?v=MGdgUP8XLwc",
+          "observed_at": "2026-12-27T03:11:26+08:00"
+        },
+        "saves": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        },
+        "shares": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        },
+        "retention": {
+          "value": null,
+          "reason": "原生详情未取得明确的公开数值"
+        }
+      },
+      "structure": "从注意力与肢体语言进入，借家庭对话展示先确认感受，再决定是否建议。",
+      "study": "可学复述有校正余地的表达，避免把复述变成说服或操控。",
+      "evidence_limit": "字幕可见文字范围。数字未用于推断留存、推广或因果。",
+      "evidence_url": "https://www.youtube.com/watch?v=MGdgUP8XLwc",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-27/DR-20261227-01/youtube.md#a16",
+      "fully_read_text": true,
+      "performance": "原值见指标。同账号或频道、相近形式、时长和发布年龄的可比组未核，分级留空。",
+      "ip_fit": "仅学习观察。可学复述有校正余地的表达，避免把复述变成说服或操控。目标人群需求待独立验证。",
+      "five_gates": {
+        "source": "通过。视频原页、频道、字幕面板匹配。",
+        "direction": "通过。可观察倾听、修复与家务分担的表达。",
+        "reliable_answer": "待补证。平台作品只支持观察表达，临床及因果主张需独立证据。",
+        "original_production": "仅观察结构。内容场景、表达、例子与画面需另写。",
+        "ethics_and_risk": "待补证。原创、专业适用及隐私边界需再核。"
+      },
+      "comparable_baseline": null,
+      "grade": null,
+      "current_goal": null
+    }
+  ],
+  "scope": "供现有 08:00 Chat 读取的后台研究快照",
+  "current_goal": null,
+  "manifest": "manifest.json",
+  "receipt": "receipt.md",
+  "reports": {
+    "xiaohongshu": "xiaohongshu.md",
+    "youtube": "youtube.md"
+  }
+}
