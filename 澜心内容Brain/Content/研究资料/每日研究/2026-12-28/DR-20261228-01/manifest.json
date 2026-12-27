@@ -1,0 +1,1408 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-28",
+  "run_id": "DR-20261228-01",
+  "status": "partial",
+  "observed_at": "2026-12-28T03:14:51+08:00",
+  "platforms": {
+    "xiaohongshu": {
+      "status": "not_completed",
+      "reason": "Rednote 区域版要求登录，唯一试开笔记只读到标题式短句及标签，作者及完整正文证据不足。",
+      "report": "澜心内容Brain/Content/研究资料/每日研究/2026-12-28/DR-20261228-01/xiaohongshu.md",
+      "discovered": 18,
+      "discovered_unique": 18,
+      "attempted": 1,
+      "collected": 0,
+      "deduplicated": 0,
+      "full_read": 0,
+      "full_read_effective": 0,
+      "effective": 0,
+      "graded": 0,
+      "gap": 20,
+      "grade_coverage": null,
+      "metric_coverage": {},
+      "observed_single_attempt": true,
+      "elapsed_window": null,
+      "elapsed_seconds": null,
+      "batches": [
+        [
+          "一",
+          "官方区域版公开 Fitness 频道前 18 张有标题卡片",
+          18,
+          1,
+          0
+        ]
+      ]
+    },
+    "youtube": {
+      "status": "partial",
+      "reason": "20 项完成发布者同集正文核读。原生播放／字幕受验证限制，20 条有效候选原生指标有缺口。",
+      "report": "澜心内容Brain/Content/研究资料/每日研究/2026-12-28/DR-20261228-01/youtube.md",
+      "discovered": 86,
+      "discovered_unique": 84,
+      "attempted": 44,
+      "collected": 42,
+      "deduplicated": 42,
+      "full_read": 21,
+      "full_read_effective": 20,
+      "effective": 20,
+      "graded": 0,
+      "gap": 0,
+      "grade_coverage": 0,
+      "metric_coverage": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "saves": 0,
+        "shares": 0,
+        "retention": 0
+      },
+      "elapsed_seconds": 238,
+      "elapsed_window": "03:07:29–03:11:27",
+      "native_metadata_only": [
+        {
+          "id": "bI9poAPh8k8",
+          "title": "How to Fill Up a Bladder Diary | SKH Urology",
+          "source_url": "https://www.youtube.com/watch?v=bI9poAPh8k8",
+          "published_at": "2025-03-11",
+          "metrics": {
+            "views": 2573,
+            "likes": 24,
+            "comments": 0
+          },
+          "scope": "仅原生观看页作品标识与公开数值。原生播放与转写受验证限制。"
+        },
+        {
+          "id": "N-f_clM9nVA",
+          "title": "Physical Activity and Bone Health | Women in Motion Series (HSS)",
+          "source_url": "https://www.youtube.com/watch?v=N-f_clM9nVA",
+          "published_at": "2026-02-04",
+          "metrics": {
+            "views": 244,
+            "likes": 8,
+            "comments": 0
+          },
+          "scope": "仅原生观看页作品标识与公开数值。原生播放与转写受验证限制。"
+        },
+        {
+          "id": "mSLR2wfyeqI",
+          "title": "Menopause & Hot Flashes",
+          "source_url": "https://www.youtube.com/watch?v=mSLR2wfyeqI",
+          "published_at": "2013-01-05",
+          "metrics": {
+            "views": 75440,
+            "likes": 225,
+            "comments": 62
+          },
+          "scope": "仅原生观看页作品标识与公开数值。原生播放与转写受验证限制。"
+        },
+        {
+          "id": "1xBCYkvoMAg",
+          "title": "How to Heal and Process a Fight - The Gottmans Act it out",
+          "source_url": "https://www.youtube.com/watch?v=1xBCYkvoMAg",
+          "published_at": "2025-10-10",
+          "metrics": {
+            "views": 110731,
+            "likes": 3129,
+            "comments": 198
+          },
+          "scope": "仅原生观看页作品标识与公开数值。原生播放与转写受验证限制。"
+        },
+        {
+          "id": "8lnU4fZ3eiM",
+          "title": "Kristin Neff - 2 Minute Tips - How to Practice Self Compassion",
+          "source_url": "https://www.youtube.com/watch?v=8lnU4fZ3eiM",
+          "published_at": "2017-06-19",
+          "metrics": {
+            "views": 82138,
+            "likes": 1052,
+            "comments": 20
+          },
+          "scope": "仅原生观看页作品标识与公开数值。原生播放与转写受验证限制。"
+        }
+      ],
+      "archive_history_ids": [
+        "PJprXsSvdag",
+        "RRDKeQSSJR4",
+        "7U5F3UZiYBA",
+        "EEWYHKNH71A",
+        "LX71ZTAsmg8",
+        "sidiDUg__Dg",
+        "eRzYfnKjqzg",
+        "Q_7HvF56Ptg",
+        "ASrQxA5uIe4",
+        "wsbxMm1aDM0",
+        "HCUeGvv5Qj0",
+        "zC6KtAtjd1Q",
+        "Gxqd3eeIXrQ",
+        "AAH1YLCac4k",
+        "5mpmsp7asD8",
+        "o1ULBXFuD3E",
+        "TDaQeFI9Ca8",
+        "k-FxySlqK8Y",
+        "JfelTmW9B34",
+        "9RPI7U40q7c",
+        "9vljJ0u-avg"
+      ],
+      "exclusions": [
+        {
+          "id": "geLB3vk7r9c",
+          "reason": "发布者页无完整讲稿"
+        },
+        {
+          "id": "GASaqPv0t0g",
+          "reason": "全文核读，关键数字与人体寿命表述时效待复核"
+        },
+        {
+          "id": "o1ULBXFuD3E",
+          "reason": "历史同 ID，发布者播放链接尾部混入说明字符"
+        }
+      ]
+    }
+  },
+  "candidates": [
+    {
+      "id": "YTR-20261228-01/A01",
+      "platform": "youtube",
+      "source_id": "UQdtUaeZWLo",
+      "title": "The 3 best predictors of how well you’ll age - Juulia Jylhävä",
+      "title_zh": "哪些生物指标会随年龄变化",
+      "author": "TED-Ed／Juulia Jylhävä",
+      "published_at": null,
+      "published_display": null,
+      "observed_at": "2026-12-28T03:09:35+08:00",
+      "format": "A 普通视频",
+      "topic": "熟龄身体与健康观察",
+      "batch": 3,
+      "source_url": "https://www.youtube.com/watch?v=UQdtUaeZWLo",
+      "evidence_url": "https://www.ted.com/talks/juulia_jylhava_the_3_best_predictors_of_how_well_you_ll_age?view=transcript",
+      "publisher_url": "https://www.ted.com/talks/juulia_jylhava_the_3_best_predictors_of_how_well_you_ll_age?view=transcript",
+      "reading_scope": "TED 官方同集英文讲稿，从正文开场读到最后一句。段落锚点 00:06–04:11，尾段覆盖至全文收尾。通过题名、讲者及 TED 发布主体核对。",
+      "fully_read_text": true,
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "likes": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "comments": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "saves": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "shares": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "retention": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        }
+      },
+      "performance": "本轮保留了同集文本证据。该条目原生数据缺失，可比基线和分级留空。",
+      "ip_fit": "仅学习观察。可学从通俗对照出发解释研究指标，商用检测与预测个人健康待证。目标人群的独立需求证据待核。",
+      "structure": "从树木年龄的可见线索转到人类体内的老化指标，再说明检测仍有局限。",
+      "study": "可学从通俗对照出发解释研究指标，商用检测与预测个人健康待证。",
+      "evidence_limit": "正文来自同集发布者。YouTube 原生字幕、音画和公开指标未核。医学判断、个体效果和敏感个案均需另行处理。",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-28/DR-20261228-01/youtube.md#a01",
+      "comparable_baseline": null,
+      "grade": null,
+      "current_goal": null,
+      "five_gates": {
+        "source": "通过。发布者同集正式文字完整可读，影片身份已核对。",
+        "direction": "通过。作品的主要讲述可对照该题域。",
+        "reliable_answer": "待补证。使用专业主张前核时效与独立证据。",
+        "original_production": "仅可学说明结构。原创表达、示例和画面单独制作。",
+        "ethics_and_risk": "待复核。剔除识别性信息、版权受限材料与个体医疗建议。"
+      }
+    },
+    {
+      "id": "YTR-20261228-01/A02",
+      "platform": "youtube",
+      "source_id": "WknzP23-y_Y",
+      "title": "Let Your Ambition Light You Up — Not Burn You Out",
+      "title_zh": "给雄心留出可持续的节奏",
+      "author": "TED／Tarveen Forrester",
+      "published_at": null,
+      "published_display": null,
+      "observed_at": "2026-12-28T03:09:35+08:00",
+      "format": "A 普通视频",
+      "topic": "压力与自我关怀",
+      "batch": 3,
+      "source_url": "https://www.youtube.com/watch?v=WknzP23-y_Y",
+      "evidence_url": "https://www.ted.com/talks/tarveen_forrester_let_your_ambition_light_you_up_not_burn_you_out?view=transcript",
+      "publisher_url": "https://www.ted.com/talks/tarveen_forrester_let_your_ambition_light_you_up_not_burn_you_out?view=transcript",
+      "reading_scope": "TED 官方同集英文讲稿，从正文开场读到最后一句。段落锚点 00:04–07:16，尾段覆盖至全文收尾。通过题名、讲者及 TED 发布主体核对。",
+      "fully_read_text": true,
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "likes": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "comments": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "saves": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "shares": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "retention": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        }
+      },
+      "performance": "本轮保留了同集文本证据。该条目原生数据缺失，可比基线和分级留空。",
+      "ip_fit": "仅学习观察。可研究职场女性说出容量和边界的例子，工作场域与权力差异另核。目标人群的独立需求证据待核。",
+      "structure": "把高压时的优先项、时间取舍和表达界限放进同一连贯情境。",
+      "study": "可研究职场女性说出容量和边界的例子，工作场域与权力差异另核。",
+      "evidence_limit": "正文来自同集发布者。YouTube 原生字幕、音画和公开指标未核。医学判断、个体效果和敏感个案均需另行处理。",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-28/DR-20261228-01/youtube.md#a02",
+      "comparable_baseline": null,
+      "grade": null,
+      "current_goal": null,
+      "five_gates": {
+        "source": "通过。发布者同集正式文字完整可读，影片身份已核对。",
+        "direction": "通过。作品的主要讲述可对照该题域。",
+        "reliable_answer": "待补证。使用专业主张前核时效与独立证据。",
+        "original_production": "仅可学说明结构。原创表达、示例和画面单独制作。",
+        "ethics_and_risk": "待复核。剔除识别性信息、版权受限材料与个体医疗建议。"
+      }
+    },
+    {
+      "id": "YTR-20261228-01/B01",
+      "platform": "youtube",
+      "source_id": "o_P0zoGqOYA",
+      "title": "How to Be a Great Listener",
+      "title_zh": "怎样按对方的需要调整倾听",
+      "author": "TED／Maegan Stephens、Nicole Lowenbraun",
+      "published_at": null,
+      "published_display": null,
+      "observed_at": "2026-12-28T03:09:38+08:00",
+      "format": "B 长视频／演讲",
+      "topic": "倾听、冲突与表达界限",
+      "batch": 3,
+      "source_url": "https://www.youtube.com/watch?v=o_P0zoGqOYA",
+      "evidence_url": "https://www.ted.com/talks/maegan_stephens_and_nicole_lowenbraun_how_to_be_a_great_listener?view=transcript",
+      "publisher_url": "https://www.ted.com/talks/maegan_stephens_and_nicole_lowenbraun_how_to_be_a_great_listener?view=transcript",
+      "reading_scope": "TED 官方同集英文讲稿，从正文开场读到最后一句。段落锚点 00:03–11:43，尾段覆盖至全文收尾。通过题名、讲者及 TED 发布主体核对。",
+      "fully_read_text": true,
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "likes": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "comments": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "saves": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "shares": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "retention": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        }
+      },
+      "performance": "本轮保留了同集文本证据。该条目原生数据缺失，可比基线和分级留空。",
+      "ip_fit": "仅学习观察。可学让问题回到对方此刻需要什么，职场案例和模型原话不搬用。目标人群的独立需求证据待核。",
+      "structure": "两位讲者用工作对话对照理解信息、判断、继续推进和情绪支持，结尾回扣开场。",
+      "study": "可学让问题回到对方此刻需要什么，职场案例和模型原话不搬用。",
+      "evidence_limit": "正文来自同集发布者。YouTube 原生字幕、音画和公开指标未核。医学判断、个体效果和敏感个案均需另行处理。",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-28/DR-20261228-01/youtube.md#b01",
+      "comparable_baseline": null,
+      "grade": null,
+      "current_goal": null,
+      "five_gates": {
+        "source": "通过。发布者同集正式文字完整可读，影片身份已核对。",
+        "direction": "通过。作品的主要讲述可对照该题域。",
+        "reliable_answer": "待补证。使用专业主张前核时效与独立证据。",
+        "original_production": "仅可学说明结构。原创表达、示例和画面单独制作。",
+        "ethics_and_risk": "待复核。剔除识别性信息、版权受限材料与个体医疗建议。"
+      }
+    },
+    {
+      "id": "YTR-20261228-01/A03",
+      "platform": "youtube",
+      "source_id": "awhOrqGb-TU",
+      "title": "How to make your stress work for you - Shannon Odell",
+      "title_zh": "理解短时压力与长期压力",
+      "author": "TED-Ed／Shannon Odell",
+      "published_at": null,
+      "published_display": null,
+      "observed_at": "2026-12-28T03:09:38+08:00",
+      "format": "A 普通视频",
+      "topic": "压力与自我关怀",
+      "batch": 3,
+      "source_url": "https://www.youtube.com/watch?v=awhOrqGb-TU",
+      "evidence_url": "https://www.ted.com/talks/shannon_odell_how_to_make_your_stress_work_for_you?view=transcript",
+      "publisher_url": "https://www.ted.com/talks/shannon_odell_how_to_make_your_stress_work_for_you?view=transcript",
+      "reading_scope": "TED 官方同集英文讲稿，从正文开场读到最后一句。段落锚点 00:06–04:54，尾段覆盖至全文收尾。通过题名、讲者及 TED 发布主体核对。",
+      "fully_read_text": true,
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "likes": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "comments": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "saves": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "shares": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "retention": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        }
+      },
+      "performance": "本轮保留了同集文本证据。该条目原生数据缺失，可比基线和分级留空。",
+      "ip_fit": "仅学习观察。可学以生活事件解释身体觉察，机制、数字和个人干预效果另核。目标人群的独立需求证据待核。",
+      "structure": "从餐厅日常尴尬导入压力反应，再区分一时动员、持续受压和可获得的支持。",
+      "study": "可学以生活事件解释身体觉察，机制、数字和个人干预效果另核。",
+      "evidence_limit": "正文来自同集发布者。YouTube 原生字幕、音画和公开指标未核。医学判断、个体效果和敏感个案均需另行处理。",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-28/DR-20261228-01/youtube.md#a03",
+      "comparable_baseline": null,
+      "grade": null,
+      "current_goal": null,
+      "five_gates": {
+        "source": "通过。发布者同集正式文字完整可读，影片身份已核对。",
+        "direction": "通过。作品的主要讲述可对照该题域。",
+        "reliable_answer": "待补证。使用专业主张前核时效与独立证据。",
+        "original_production": "仅可学说明结构。原创表达、示例和画面单独制作。",
+        "ethics_and_risk": "待复核。剔除识别性信息、版权受限材料与个体医疗建议。"
+      }
+    },
+    {
+      "id": "YTR-20261228-01/B02",
+      "platform": "youtube",
+      "source_id": "wnM-6D2LGdg",
+      "title": "Stress Resets, the Ultimate Mental Health Hack",
+      "title_zh": "给压力下的反应留一点空隙",
+      "author": "TED／Jenny Taitz",
+      "published_at": null,
+      "published_display": null,
+      "observed_at": "2026-12-28T03:09:41+08:00",
+      "format": "B 长视频／演讲",
+      "topic": "压力与自我关怀",
+      "batch": 3,
+      "source_url": "https://www.youtube.com/watch?v=wnM-6D2LGdg",
+      "evidence_url": "https://www.ted.com/talks/jenny_taitz_stress_resets_the_ultimate_mental_health_hack?view=transcript",
+      "publisher_url": "https://www.ted.com/talks/jenny_taitz_stress_resets_the_ultimate_mental_health_hack?view=transcript",
+      "reading_scope": "TED 官方同集英文讲稿，从正文开场读到最后一句。段落锚点 00:03–10:28，尾段覆盖至全文收尾。通过题名、讲者及 TED 发布主体核对。",
+      "fully_read_text": true,
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "likes": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "comments": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "saves": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "shares": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "retention": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        }
+      },
+      "performance": "本轮保留了同集文本证据。该条目原生数据缺失，可比基线和分级留空。",
+      "ip_fit": "仅学习观察。学习日常表达层次，临床主张、创伤家庭案例和歌曲材料均不迁移。目标人群的独立需求证据待核。",
+      "structure": "从晨间忙乱讲压力如何转移到他人，再用系列小场景说明如何停下来观察并选择回应，含结尾问答。",
+      "study": "学习日常表达层次，临床主张、创伤家庭案例和歌曲材料均不迁移。",
+      "evidence_limit": "正文来自同集发布者。YouTube 原生字幕、音画和公开指标未核。医学判断、个体效果和敏感个案均需另行处理。",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-28/DR-20261228-01/youtube.md#b02",
+      "comparable_baseline": null,
+      "grade": null,
+      "current_goal": null,
+      "five_gates": {
+        "source": "通过。发布者同集正式文字完整可读，影片身份已核对。",
+        "direction": "通过。作品的主要讲述可对照该题域。",
+        "reliable_answer": "待补证。使用专业主张前核时效与独立证据。",
+        "original_production": "仅可学说明结构。原创表达、示例和画面单独制作。",
+        "ethics_and_risk": "待复核。剔除识别性信息、版权受限材料与个体医疗建议。"
+      }
+    },
+    {
+      "id": "YTR-20261228-01/A04",
+      "platform": "youtube",
+      "source_id": "hrISPUpa3sc",
+      "title": "How to walk correctly - Allegra Pearl",
+      "title_zh": "理解步态和日常变化",
+      "author": "TED-Ed／Allegra Pearl",
+      "published_at": null,
+      "published_display": null,
+      "observed_at": "2026-12-28T03:10:44+08:00",
+      "format": "A 普通视频",
+      "topic": "日常力量、步态和活动",
+      "batch": 4,
+      "source_url": "https://www.youtube.com/watch?v=hrISPUpa3sc",
+      "evidence_url": "https://www.ted.com/talks/allegra_pearl_how_to_walk_correctly?view=transcript",
+      "publisher_url": "https://www.ted.com/talks/allegra_pearl_how_to_walk_correctly?view=transcript",
+      "reading_scope": "TED 官方同集英文讲稿，从正文开场读到最后一句。段落锚点 00:07–04:49，尾段覆盖至全文收尾。通过题名、讲者及 TED 发布主体核对。",
+      "fully_read_text": true,
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "likes": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "comments": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "saves": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "shares": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "retention": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        }
+      },
+      "performance": "本轮保留了同集文本证据。该条目原生数据缺失，可比基线和分级留空。",
+      "ip_fit": "仅学习观察。可学把步态放回日常任务，个体疼痛、角度和矫正方法交专业复核。目标人群的独立需求证据待核。",
+      "structure": "以竞走引出自然步态，把支撑和抬脚阶段连接到提物、鞋子与身体差异。",
+      "study": "可学把步态放回日常任务，个体疼痛、角度和矫正方法交专业复核。",
+      "evidence_limit": "正文来自同集发布者。YouTube 原生字幕、音画和公开指标未核。医学判断、个体效果和敏感个案均需另行处理。",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-28/DR-20261228-01/youtube.md#a04",
+      "comparable_baseline": null,
+      "grade": null,
+      "current_goal": null,
+      "five_gates": {
+        "source": "通过。发布者同集正式文字完整可读，影片身份已核对。",
+        "direction": "通过。作品的主要讲述可对照该题域。",
+        "reliable_answer": "待补证。使用专业主张前核时效与独立证据。",
+        "original_production": "仅可学说明结构。原创表达、示例和画面单独制作。",
+        "ethics_and_risk": "待复核。剔除识别性信息、版权受限材料与个体医疗建议。"
+      }
+    },
+    {
+      "id": "YTR-20261228-01/A05",
+      "platform": "youtube",
+      "source_id": "g1pb2aK2we4",
+      "title": "How stretching actually changes your muscles - Malachy McHugh",
+      "title_zh": "拉伸时肌肉和活动范围怎样变化",
+      "author": "TED-Ed／Malachy McHugh",
+      "published_at": null,
+      "published_display": null,
+      "observed_at": "2026-12-28T03:10:45+08:00",
+      "format": "A 普通视频",
+      "topic": "日常力量、步态和活动",
+      "batch": 4,
+      "source_url": "https://www.youtube.com/watch?v=g1pb2aK2we4",
+      "evidence_url": "https://www.ted.com/talks/malachy_mchugh_how_stretching_actually_changes_your_muscles?view=transcript",
+      "publisher_url": "https://www.ted.com/talks/malachy_mchugh_how_stretching_actually_changes_your_muscles?view=transcript",
+      "reading_scope": "TED 官方同集英文讲稿，从正文开场读到最后一句。段落锚点 00:06–04:32，尾段覆盖至全文收尾。通过题名、讲者及 TED 发布主体核对。",
+      "fully_read_text": true,
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "likes": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "comments": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "saves": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "shares": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "retention": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        }
+      },
+      "performance": "本轮保留了同集文本证据。该条目原生数据缺失，可比基线和分级留空。",
+      "ip_fit": "仅学习观察。可学时间尺度的讲法，训练频率、伤害风险和任何疗效需独立核验。目标人群的独立需求证据待核。",
+      "structure": "从热身前的拉伸切入，比较动态与静态，再区分短时变化和长期适应。",
+      "study": "可学时间尺度的讲法，训练频率、伤害风险和任何疗效需独立核验。",
+      "evidence_limit": "正文来自同集发布者。YouTube 原生字幕、音画和公开指标未核。医学判断、个体效果和敏感个案均需另行处理。",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-28/DR-20261228-01/youtube.md#a05",
+      "comparable_baseline": null,
+      "grade": null,
+      "current_goal": null,
+      "five_gates": {
+        "source": "通过。发布者同集正式文字完整可读，影片身份已核对。",
+        "direction": "通过。作品的主要讲述可对照该题域。",
+        "reliable_answer": "待补证。使用专业主张前核时效与独立证据。",
+        "original_production": "仅可学说明结构。原创表达、示例和画面单独制作。",
+        "ethics_and_risk": "待复核。剔除识别性信息、版权受限材料与个体医疗建议。"
+      }
+    },
+    {
+      "id": "YTR-20261228-01/B03",
+      "platform": "youtube",
+      "source_id": "ZLq1SbBQRWY",
+      "title": "Sitting All Day Is Killing You — Here’s What to Do About It",
+      "title_zh": "在久坐的生活里安排活动间隔",
+      "author": "TED／Manoush Zomorodi",
+      "published_at": null,
+      "published_display": null,
+      "observed_at": "2026-12-28T03:10:44+08:00",
+      "format": "B 长视频／演讲",
+      "topic": "日常力量、步态和活动",
+      "batch": 4,
+      "source_url": "https://www.youtube.com/watch?v=ZLq1SbBQRWY",
+      "evidence_url": "https://www.ted.com/talks/manoush_zomorodi_sitting_all_day_is_killing_you_here_s_what_to_do_about_it?view=transcript",
+      "publisher_url": "https://www.ted.com/talks/manoush_zomorodi_sitting_all_day_is_killing_you_here_s_what_to_do_about_it?view=transcript",
+      "reading_scope": "TED 官方同集英文讲稿，从正文开场读到最后一句。段落锚点 00:03–10:28，尾段覆盖至全文收尾。通过题名、讲者及 TED 发布主体核对。",
+      "fully_read_text": true,
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "likes": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "comments": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "saves": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "shares": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "retention": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        }
+      },
+      "performance": "本轮保留了同集文本证据。该条目原生数据缺失，可比基线和分级留空。",
+      "ip_fit": "仅学习观察。只学生活中的活动入口，标题风险、健康数值和第三方个案不外用。目标人群的独立需求证据待核。",
+      "structure": "从下班疲惫与屏幕使用进入，介绍研究试做、参与者的日常选择和自报样本局限。",
+      "study": "只学生活中的活动入口，标题风险、健康数值和第三方个案不外用。",
+      "evidence_limit": "正文来自同集发布者。YouTube 原生字幕、音画和公开指标未核。医学判断、个体效果和敏感个案均需另行处理。",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-28/DR-20261228-01/youtube.md#b03",
+      "comparable_baseline": null,
+      "grade": null,
+      "current_goal": null,
+      "five_gates": {
+        "source": "通过。发布者同集正式文字完整可读，影片身份已核对。",
+        "direction": "通过。作品的主要讲述可对照该题域。",
+        "reliable_answer": "待补证。使用专业主张前核时效与独立证据。",
+        "original_production": "仅可学说明结构。原创表达、示例和画面单独制作。",
+        "ethics_and_risk": "待复核。剔除识别性信息、版权受限材料与个体医疗建议。"
+      }
+    },
+    {
+      "id": "YTR-20261228-01/A06",
+      "platform": "youtube",
+      "source_id": "i3ku5nx4tMU",
+      "title": "4 things all great listeners know",
+      "title_zh": "倾听时如何专注、确认与留停顿",
+      "author": "TED-Ed",
+      "published_at": null,
+      "published_display": null,
+      "observed_at": "2026-12-28T03:10:45+08:00",
+      "format": "A 普通视频",
+      "topic": "倾听、冲突与表达界限",
+      "batch": 4,
+      "source_url": "https://www.youtube.com/watch?v=i3ku5nx4tMU",
+      "evidence_url": "https://www.ted.com/talks/ted_ed_4_things_all_great_listeners_know?view=transcript",
+      "publisher_url": "https://www.ted.com/talks/ted_ed_4_things_all_great_listeners_know?view=transcript",
+      "reading_scope": "TED 官方同集英文讲稿，从正文开场读到最后一句。段落锚点 00:07–04:26，尾段覆盖至全文收尾。通过题名、讲者及 TED 发布主体核对。",
+      "fully_read_text": true,
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "likes": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "comments": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "saves": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "shares": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "retention": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        }
+      },
+      "performance": "本轮保留了同集文本证据。该条目原生数据缺失，可比基线和分级留空。",
+      "ip_fit": "仅学习观察。可学习不用替对方判断感受的说法，另写实际适合的情境。目标人群的独立需求证据待核。",
+      "structure": "在朋友倾诉场景中示范减少干扰、等对方说完、复述核对并允许短暂停顿。",
+      "study": "可学习不用替对方判断感受的说法，另写实际适合的情境。",
+      "evidence_limit": "正文来自同集发布者。YouTube 原生字幕、音画和公开指标未核。医学判断、个体效果和敏感个案均需另行处理。",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-28/DR-20261228-01/youtube.md#a06",
+      "comparable_baseline": null,
+      "grade": null,
+      "current_goal": null,
+      "five_gates": {
+        "source": "通过。发布者同集正式文字完整可读，影片身份已核对。",
+        "direction": "通过。作品的主要讲述可对照该题域。",
+        "reliable_answer": "待补证。使用专业主张前核时效与独立证据。",
+        "original_production": "仅可学说明结构。原创表达、示例和画面单独制作。",
+        "ethics_and_risk": "待复核。剔除识别性信息、版权受限材料与个体医疗建议。"
+      }
+    },
+    {
+      "id": "YTR-20261228-01/A07",
+      "platform": "youtube",
+      "source_id": "shgYbdOVgpY",
+      "title": "A Fresh Approach to Resolving Conflicts",
+      "title_zh": "讨论冲突中各方重视的东西",
+      "author": "TED／Darya Shaikh",
+      "published_at": null,
+      "published_display": null,
+      "observed_at": "2026-12-28T03:10:44+08:00",
+      "format": "A 普通视频",
+      "topic": "倾听、冲突与表达界限",
+      "batch": 4,
+      "source_url": "https://www.youtube.com/watch?v=shgYbdOVgpY",
+      "evidence_url": "https://www.ted.com/talks/darya_shaikh_a_fresh_approach_to_resolving_conflicts?view=transcript",
+      "publisher_url": "https://www.ted.com/talks/darya_shaikh_a_fresh_approach_to_resolving_conflicts?view=transcript",
+      "reading_scope": "TED 官方同集英文讲稿，从正文开场读到最后一句。段落锚点 00:08–07:42，尾段覆盖至全文收尾。通过题名、讲者及 TED 发布主体核对。",
+      "fully_read_text": true,
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "likes": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "comments": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "saves": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "shares": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "retention": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        }
+      },
+      "performance": "本轮保留了同集文本证据。该条目原生数据缺失，可比基线和分级留空。",
+      "ip_fit": "仅学习观察。可学按共同目标组织对话，团队管理模型的家庭适用性仍待验证。目标人群的独立需求证据待核。",
+      "structure": "用一项组织合并说明怎样先确认共同希望，再梳理现状和可行的小调整。",
+      "study": "可学按共同目标组织对话，团队管理模型的家庭适用性仍待验证。",
+      "evidence_limit": "正文来自同集发布者。YouTube 原生字幕、音画和公开指标未核。医学判断、个体效果和敏感个案均需另行处理。",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-28/DR-20261228-01/youtube.md#a07",
+      "comparable_baseline": null,
+      "grade": null,
+      "current_goal": null,
+      "five_gates": {
+        "source": "通过。发布者同集正式文字完整可读，影片身份已核对。",
+        "direction": "通过。作品的主要讲述可对照该题域。",
+        "reliable_answer": "待补证。使用专业主张前核时效与独立证据。",
+        "original_production": "仅可学说明结构。原创表达、示例和画面单独制作。",
+        "ethics_and_risk": "待复核。剔除识别性信息、版权受限材料与个体医疗建议。"
+      }
+    },
+    {
+      "id": "YTR-20261228-01/B04",
+      "platform": "youtube",
+      "source_id": "bB33OBc-U6A",
+      "title": "How to Ask for More — and Get It",
+      "title_zh": "怎样说清需要并给对话留空间",
+      "author": "TED／Alex Carter",
+      "published_at": null,
+      "published_display": null,
+      "observed_at": "2026-12-28T03:11:04+08:00",
+      "format": "B 长视频／演讲",
+      "topic": "倾听、冲突与表达界限",
+      "batch": 5,
+      "source_url": "https://www.youtube.com/watch?v=bB33OBc-U6A",
+      "evidence_url": "https://www.ted.com/talks/alex_carter_how_to_ask_for_more_and_get_it_oct_2024?view=transcript",
+      "publisher_url": "https://www.ted.com/talks/alex_carter_how_to_ask_for_more_and_get_it_oct_2024?view=transcript",
+      "reading_scope": "TED 官方同集英文讲稿，从正文开场读到最后一句。段落锚点 00:04–13:18，尾段覆盖至全文收尾。通过题名、讲者及 TED 发布主体核对。",
+      "fully_read_text": true,
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "likes": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "comments": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "saves": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "shares": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "retention": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        }
+      },
+      "performance": "本轮保留了同集文本证据。该条目原生数据缺失，可比基线和分级留空。",
+      "ip_fit": "仅学习观察。可研究有话好好说的步骤，职场薪酬数据和对方反应不作保证。目标人群的独立需求证据待核。",
+      "structure": "用双人划船引出协商，然后展开事前厘清自己的需求、开放提问和给对方思考时间。",
+      "study": "可研究有话好好说的步骤，职场薪酬数据和对方反应不作保证。",
+      "evidence_limit": "正文来自同集发布者。YouTube 原生字幕、音画和公开指标未核。医学判断、个体效果和敏感个案均需另行处理。",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-28/DR-20261228-01/youtube.md#b04",
+      "comparable_baseline": null,
+      "grade": null,
+      "current_goal": null,
+      "five_gates": {
+        "source": "通过。发布者同集正式文字完整可读，影片身份已核对。",
+        "direction": "通过。作品的主要讲述可对照该题域。",
+        "reliable_answer": "待补证。使用专业主张前核时效与独立证据。",
+        "original_production": "仅可学说明结构。原创表达、示例和画面单独制作。",
+        "ethics_and_risk": "待复核。剔除识别性信息、版权受限材料与个体医疗建议。"
+      }
+    },
+    {
+      "id": "YTR-20261228-01/A08",
+      "platform": "youtube",
+      "source_id": "8NNazV_75B4",
+      "title": "4 tips to kickstart honest conversations at work",
+      "title_zh": "开启需要勇气的职场对话",
+      "author": "TED／Betsy Kauffman",
+      "published_at": null,
+      "published_display": null,
+      "observed_at": "2026-12-28T03:11:03+08:00",
+      "format": "A 普通视频",
+      "topic": "倾听、冲突与表达界限",
+      "batch": 5,
+      "source_url": "https://www.youtube.com/watch?v=8NNazV_75B4",
+      "evidence_url": "https://www.ted.com/talks/betsy_kauffman_4_tips_to_kickstart_honest_conversations_at_work?view=transcript",
+      "publisher_url": "https://www.ted.com/talks/betsy_kauffman_4_tips_to_kickstart_honest_conversations_at_work?view=transcript",
+      "reading_scope": "TED 官方同集英文讲稿，从正文开场读到最后一句。段落锚点 00:04–09:16，尾段覆盖至全文收尾。通过题名、讲者及 TED 发布主体核对。",
+      "fully_read_text": true,
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "likes": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "comments": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "saves": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "shares": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "retention": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        }
+      },
+      "performance": "本轮保留了同集文本证据。该条目原生数据缺失，可比基线和分级留空。",
+      "ip_fit": "仅学习观察。可学先说事实和支持条件，家庭的可识别片段和职场权力场景不迁移。目标人群的独立需求证据待核。",
+      "structure": "把难开口的场景分解成开口动机、可核事实、感受和能讨论的下一步。",
+      "study": "可学先说事实和支持条件，家庭的可识别片段和职场权力场景不迁移。",
+      "evidence_limit": "正文来自同集发布者。YouTube 原生字幕、音画和公开指标未核。医学判断、个体效果和敏感个案均需另行处理。",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-28/DR-20261228-01/youtube.md#a08",
+      "comparable_baseline": null,
+      "grade": null,
+      "current_goal": null,
+      "five_gates": {
+        "source": "通过。发布者同集正式文字完整可读，影片身份已核对。",
+        "direction": "通过。作品的主要讲述可对照该题域。",
+        "reliable_answer": "待补证。使用专业主张前核时效与独立证据。",
+        "original_production": "仅可学说明结构。原创表达、示例和画面单独制作。",
+        "ethics_and_risk": "待复核。剔除识别性信息、版权受限材料与个体医疗建议。"
+      }
+    },
+    {
+      "id": "YTR-20261228-01/B05",
+      "platform": "youtube",
+      "source_id": "JqcDzptviFw",
+      "title": "The work that makes all other work possible",
+      "title_zh": "看见支持家庭运转的照护劳动",
+      "author": "TED／Ai-jen Poo",
+      "published_at": null,
+      "published_display": null,
+      "observed_at": "2026-12-28T03:11:04+08:00",
+      "format": "B 长视频／演讲",
+      "topic": "照护与自我空间",
+      "batch": 5,
+      "source_url": "https://www.youtube.com/watch?v=JqcDzptviFw",
+      "evidence_url": "https://www.ted.com/talks/ai_jen_poo_the_work_that_makes_all_other_work_possible?view=transcript",
+      "publisher_url": "https://www.ted.com/talks/ai_jen_poo_the_work_that_makes_all_other_work_possible?view=transcript",
+      "reading_scope": "TED 官方同集英文讲稿，从正文开场读到最后一句。段落锚点 00:04–15:47，尾段覆盖至全文收尾。通过题名、讲者及 TED 发布主体核对。",
+      "fully_read_text": true,
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "likes": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "comments": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "saves": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "shares": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "retention": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        }
+      },
+      "performance": "本轮保留了同集文本证据。该条目原生数据缺失，可比基线和分级留空。",
+      "ip_fit": "仅学习观察。可研究如何承认承担的劳动，政策历史与个人案例不作为本地建议或素材。目标人群的独立需求证据待核。",
+      "structure": "从家务和照护经济的可见度进入，谈劳动价值、保障与尊严。",
+      "study": "可研究如何承认承担的劳动，政策历史与个人案例不作为本地建议或素材。",
+      "evidence_limit": "正文来自同集发布者。YouTube 原生字幕、音画和公开指标未核。医学判断、个体效果和敏感个案均需另行处理。",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-28/DR-20261228-01/youtube.md#b05",
+      "comparable_baseline": null,
+      "grade": null,
+      "current_goal": null,
+      "five_gates": {
+        "source": "通过。发布者同集正式文字完整可读，影片身份已核对。",
+        "direction": "通过。作品的主要讲述可对照该题域。",
+        "reliable_answer": "待补证。使用专业主张前核时效与独立证据。",
+        "original_production": "仅可学说明结构。原创表达、示例和画面单独制作。",
+        "ethics_and_risk": "待复核。剔除识别性信息、版权受限材料与个体医疗建议。"
+      }
+    },
+    {
+      "id": "YTR-20261228-01/A09",
+      "platform": "youtube",
+      "source_id": "XezfOVE9RFM",
+      "title": "Caregiving Is Real Work — Let’s Treat It That Way",
+      "title_zh": "看见照护工作并说清需要",
+      "author": "TED／Sharmi Surianarain",
+      "published_at": null,
+      "published_display": null,
+      "observed_at": "2026-12-28T03:11:03+08:00",
+      "format": "A 普通视频",
+      "topic": "照护与自我空间",
+      "batch": 5,
+      "source_url": "https://www.youtube.com/watch?v=XezfOVE9RFM",
+      "evidence_url": "https://www.ted.com/talks/sharmi_surianarain_caregiving_is_real_work_let_s_treat_it_that_way?view=transcript",
+      "publisher_url": "https://www.ted.com/talks/sharmi_surianarain_caregiving_is_real_work_let_s_treat_it_that_way?view=transcript",
+      "reading_scope": "TED 官方同集英文讲稿，从正文开场读到最后一句。段落锚点 00:00–04:38，尾段覆盖至全文收尾。通过题名、讲者及 TED 发布主体核对。",
+      "fully_read_text": true,
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "likes": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "comments": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "saves": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "shares": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "retention": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        }
+      },
+      "performance": "本轮保留了同集文本证据。该条目原生数据缺失，可比基线和分级留空。",
+      "ip_fit": "仅学习观察。可分析怎样承认隐形工作并保留喘息时间，全球数字和政策口径不迁移。目标人群的独立需求证据待核。",
+      "structure": "把照料的时间与协调任务说清楚，分别讨论照护者怎样提出支持、组织如何回应。",
+      "study": "可分析怎样承认隐形工作并保留喘息时间，全球数字和政策口径不迁移。",
+      "evidence_limit": "正文来自同集发布者。YouTube 原生字幕、音画和公开指标未核。医学判断、个体效果和敏感个案均需另行处理。",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-28/DR-20261228-01/youtube.md#a09",
+      "comparable_baseline": null,
+      "grade": null,
+      "current_goal": null,
+      "five_gates": {
+        "source": "通过。发布者同集正式文字完整可读，影片身份已核对。",
+        "direction": "通过。作品的主要讲述可对照该题域。",
+        "reliable_answer": "待补证。使用专业主张前核时效与独立证据。",
+        "original_production": "仅可学说明结构。原创表达、示例和画面单独制作。",
+        "ethics_and_risk": "待复核。剔除识别性信息、版权受限材料与个体医疗建议。"
+      }
+    },
+    {
+      "id": "YTR-20261228-01/A10",
+      "platform": "youtube",
+      "source_id": "ngjMB3Cq8tk",
+      "title": "Why does it sometimes feel impossible to wake up? - Andrew McHill",
+      "title_zh": "醒来后仍迷糊的睡眠惯性",
+      "author": "TED-Ed／Andrew McHill",
+      "published_at": null,
+      "published_display": null,
+      "observed_at": "2026-12-28T03:11:03+08:00",
+      "format": "A 普通视频",
+      "topic": "睡眠与节律",
+      "batch": 5,
+      "source_url": "https://www.youtube.com/watch?v=ngjMB3Cq8tk",
+      "evidence_url": "https://www.ted.com/talks/andrew_mchill_why_does_it_sometimes_feel_impossible_to_wake_up?view=transcript",
+      "publisher_url": "https://www.ted.com/talks/andrew_mchill_why_does_it_sometimes_feel_impossible_to_wake_up?view=transcript",
+      "reading_scope": "TED 官方同集英文讲稿，从正文开场读到最后一句。段落锚点 00:06–04:36，尾段覆盖至全文收尾。通过题名、讲者及 TED 发布主体核对。",
+      "fully_read_text": true,
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "likes": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "comments": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "saves": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "shares": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "retention": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        }
+      },
+      "performance": "本轮保留了同集文本证据。该条目原生数据缺失，可比基线和分级留空。",
+      "ip_fit": "仅学习观察。适合研究把日常体感说清楚，咖啡因和睡眠疾病不作个体化判断。目标人群的独立需求证据待核。",
+      "structure": "借听见闹钟却没有完全清醒的场景解释睡眠惯性，并说明不同情境的影响。",
+      "study": "适合研究把日常体感说清楚，咖啡因和睡眠疾病不作个体化判断。",
+      "evidence_limit": "正文来自同集发布者。YouTube 原生字幕、音画和公开指标未核。医学判断、个体效果和敏感个案均需另行处理。",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-28/DR-20261228-01/youtube.md#a10",
+      "comparable_baseline": null,
+      "grade": null,
+      "current_goal": null,
+      "five_gates": {
+        "source": "通过。发布者同集正式文字完整可读，影片身份已核对。",
+        "direction": "通过。作品的主要讲述可对照该题域。",
+        "reliable_answer": "待补证。使用专业主张前核时效与独立证据。",
+        "original_production": "仅可学说明结构。原创表达、示例和画面单独制作。",
+        "ethics_and_risk": "待复核。剔除识别性信息、版权受限材料与个体医疗建议。"
+      }
+    },
+    {
+      "id": "YTR-20261228-01/A11",
+      "platform": "youtube",
+      "source_id": "idrbwnWLJ7w",
+      "title": "What staying up all night does to your brain - Anna Rothschild",
+      "title_zh": "通宵后注意力怎样变化",
+      "author": "TED-Ed／Anna Rothschild",
+      "published_at": null,
+      "published_display": null,
+      "observed_at": "2026-12-28T03:11:27+08:00",
+      "format": "A 普通视频",
+      "topic": "睡眠与节律",
+      "batch": 5,
+      "source_url": "https://www.youtube.com/watch?v=idrbwnWLJ7w",
+      "evidence_url": "https://www.ted.com/talks/anna_rothschild_what_staying_up_all_night_does_to_your_brain?view=transcript",
+      "publisher_url": "https://www.ted.com/talks/anna_rothschild_what_staying_up_all_night_does_to_your_brain?view=transcript",
+      "reading_scope": "TED 官方同集英文讲稿，从正文开场读到最后一句。段落锚点 00:07–04:54，尾段覆盖至全文收尾。通过题名、讲者及 TED 发布主体核对。",
+      "fully_read_text": true,
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "likes": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "comments": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "saves": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "shares": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "retention": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        }
+      },
+      "performance": "本轮保留了同集文本证据。该条目原生数据缺失，可比基线和分级留空。",
+      "ip_fit": "仅学习观察。可学全程沿同一类场景推进，学生研究与熟龄女性不可直接互换。目标人群的独立需求证据待核。",
+      "structure": "跟随备考的一夜依次呈现清醒、走神、短睡和次日处理任务的困难。",
+      "study": "可学全程沿同一类场景推进，学生研究与熟龄女性不可直接互换。",
+      "evidence_limit": "正文来自同集发布者。YouTube 原生字幕、音画和公开指标未核。医学判断、个体效果和敏感个案均需另行处理。",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-28/DR-20261228-01/youtube.md#a11",
+      "comparable_baseline": null,
+      "grade": null,
+      "current_goal": null,
+      "five_gates": {
+        "source": "通过。发布者同集正式文字完整可读，影片身份已核对。",
+        "direction": "通过。作品的主要讲述可对照该题域。",
+        "reliable_answer": "待补证。使用专业主张前核时效与独立证据。",
+        "original_production": "仅可学说明结构。原创表达、示例和画面单独制作。",
+        "ethics_and_risk": "待复核。剔除识别性信息、版权受限材料与个体医疗建议。"
+      }
+    },
+    {
+      "id": "YTR-20261228-01/A12",
+      "platform": "youtube",
+      "source_id": "0RiDPisQAzM",
+      "title": "Winter got you feeling down? Watch this - Kelly Rohan",
+      "title_zh": "冬季状态变化与求助",
+      "author": "TED-Ed／Kelly Rohan",
+      "published_at": null,
+      "published_display": null,
+      "observed_at": "2026-12-28T03:11:27+08:00",
+      "format": "A 普通视频",
+      "topic": "睡眠与节律",
+      "batch": 5,
+      "source_url": "https://www.youtube.com/watch?v=0RiDPisQAzM",
+      "evidence_url": "https://www.ted.com/talks/kelly_rohan_winter_got_you_feeling_down_watch_this?view=transcript",
+      "publisher_url": "https://www.ted.com/talks/kelly_rohan_winter_got_you_feeling_down_watch_this?view=transcript",
+      "reading_scope": "TED 官方同集英文讲稿，从正文开场读到最后一句。段落锚点 00:07–04:00，尾段覆盖至全文收尾。通过题名、讲者及 TED 发布主体核对。",
+      "fully_read_text": true,
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "likes": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "comments": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "saves": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "shares": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "retention": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        }
+      },
+      "performance": "本轮保留了同集文本证据。该条目原生数据缺失，可比基线和分级留空。",
+      "ip_fit": "仅学习观察。只学用持续性和生活影响衔接求助，诊断、用药及光疗需要专业复核。目标人群的独立需求证据待核。",
+      "structure": "从日照变化说明常见季节体验与持续影响生活的状态有差别，并区分仍未确定的解释。",
+      "study": "只学用持续性和生活影响衔接求助，诊断、用药及光疗需要专业复核。",
+      "evidence_limit": "正文来自同集发布者。YouTube 原生字幕、音画和公开指标未核。医学判断、个体效果和敏感个案均需另行处理。",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-28/DR-20261228-01/youtube.md#a12",
+      "comparable_baseline": null,
+      "grade": null,
+      "current_goal": null,
+      "five_gates": {
+        "source": "通过。发布者同集正式文字完整可读，影片身份已核对。",
+        "direction": "通过。作品的主要讲述可对照该题域。",
+        "reliable_answer": "待补证。使用专业主张前核时效与独立证据。",
+        "original_production": "仅可学说明结构。原创表达、示例和画面单独制作。",
+        "ethics_and_risk": "待复核。剔除识别性信息、版权受限材料与个体医疗建议。"
+      }
+    },
+    {
+      "id": "YTR-20261228-01/B06",
+      "platform": "youtube",
+      "source_id": "alYBnyxMuPk",
+      "title": "What Happens to Sex in Midlife? A Look at the “Bedroom Gap”",
+      "title_zh": "熟龄亲密中的身体感受和沟通",
+      "author": "TED／Maria Sophocles",
+      "published_at": null,
+      "published_display": null,
+      "observed_at": "2026-12-28T03:11:27+08:00",
+      "format": "B 长视频／演讲",
+      "topic": "熟龄身体、盆底与亲密",
+      "batch": 5,
+      "source_url": "https://www.youtube.com/watch?v=alYBnyxMuPk",
+      "evidence_url": "https://www.ted.com/talks/maria_sophocles_what_happens_to_sex_in_midlife_a_look_at_the_bedroom_gap?view=transcript",
+      "publisher_url": "https://www.ted.com/talks/maria_sophocles_what_happens_to_sex_in_midlife_a_look_at_the_bedroom_gap?view=transcript",
+      "reading_scope": "TED 官方同集英文讲稿，从正文开场读到最后一句。段落锚点 00:04–14:08，尾段覆盖至全文收尾。通过题名、讲者及 TED 发布主体核对。",
+      "fully_read_text": true,
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "likes": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "comments": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "saves": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "shares": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "retention": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        }
+      },
+      "performance": "本轮保留了同集文本证据。该条目原生数据缺失，可比基线和分级留空。",
+      "ip_fit": "仅学习观察。只研究降低羞耻和尊重身体感受，个案、激素与治疗论述均不外用。目标人群的独立需求证据待核。",
+      "structure": "访谈式演讲把熟龄不适、文化上的沉默和怎样与伴侣及专业人员开口联系起来。",
+      "study": "只研究降低羞耻和尊重身体感受，个案、激素与治疗论述均不外用。",
+      "evidence_limit": "正文来自同集发布者。YouTube 原生字幕、音画和公开指标未核。医学判断、个体效果和敏感个案均需另行处理。",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-28/DR-20261228-01/youtube.md#b06",
+      "comparable_baseline": null,
+      "grade": null,
+      "current_goal": null,
+      "five_gates": {
+        "source": "通过。发布者同集正式文字完整可读，影片身份已核对。",
+        "direction": "通过。作品的主要讲述可对照该题域。",
+        "reliable_answer": "待补证。使用专业主张前核时效与独立证据。",
+        "original_production": "仅可学说明结构。原创表达、示例和画面单独制作。",
+        "ethics_and_risk": "待复核。剔除识别性信息、版权受限材料与个体医疗建议。"
+      }
+    },
+    {
+      "id": "YTR-20261228-01/A13",
+      "platform": "youtube",
+      "source_id": "fbNSK1GEbSk",
+      "title": "Mayo Clinic Minute - Combatting weight gain during menopause",
+      "title_zh": "围绝经体重变化与长期生活习惯",
+      "author": "Mayo Clinic",
+      "published_at": null,
+      "published_display": null,
+      "observed_at": "2026-12-28T03:07:51+08:00",
+      "format": "A 普通视频",
+      "topic": "熟龄身体与健康观察",
+      "batch": 2,
+      "source_url": "https://www.youtube.com/watch?v=fbNSK1GEbSk",
+      "evidence_url": "https://newsnetwork.mayoclinic.org/n7-mcnn/7bcc9724adf7b803/uploads/2023/05/Mayo-Clinic-Minute-Combatting-weight-gain-during-menopause-FINAL.pdf",
+      "publisher_url": "https://newsnetwork.mayoclinic.org/discussion/mayo-clinic-minute-combating-weight-gain-during-menopause/",
+      "reading_scope": "Mayo Clinic News Network 同集正式脚本，脚本第 1 页，全篇从开场到署名收尾。该发布页直接链接此视频 ID。",
+      "fully_read_text": true,
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "likes": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "comments": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "saves": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "shares": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "retention": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        }
+      },
+      "performance": "本轮保留了同集文本证据。该条目原生数据缺失，可比基线和分级留空。",
+      "ip_fit": "仅学习观察。可观察如何不贴身材标签地谈生活变化，体重与症状的因果、效果和用时另核。目标人群的独立需求证据待核。",
+      "structure": "从熟龄体重变化切入，以临床访谈连接日常活动和长期习惯。",
+      "study": "可观察如何不贴身材标签地谈生活变化，体重与症状的因果、效果和用时另核。",
+      "evidence_limit": "正文来自同集发布者。YouTube 原生字幕、音画和公开指标未核。医学判断、个体效果和敏感个案均需另行处理。",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-28/DR-20261228-01/youtube.md#a13",
+      "comparable_baseline": null,
+      "grade": null,
+      "current_goal": null,
+      "five_gates": {
+        "source": "通过。发布者同集正式文字完整可读，影片身份已核对。",
+        "direction": "通过。作品的主要讲述可对照该题域。",
+        "reliable_answer": "待补证。使用专业主张前核时效与独立证据。",
+        "original_production": "仅可学说明结构。原创表达、示例和画面单独制作。",
+        "ethics_and_risk": "待复核。剔除识别性信息、版权受限材料与个体医疗建议。"
+      }
+    },
+    {
+      "id": "YTR-20261228-01/A14",
+      "platform": "youtube",
+      "source_id": "VlIuJ_9wfi8",
+      "title": "Mayo Clinic Minute: How much exercise do you need?",
+      "title_zh": "如何解释有氧活动量",
+      "author": "Mayo Clinic",
+      "published_at": null,
+      "published_display": null,
+      "observed_at": "2026-12-28T03:07:58+08:00",
+      "format": "A 普通视频",
+      "topic": "日常力量、步态和活动",
+      "batch": 2,
+      "source_url": "https://www.youtube.com/watch?v=VlIuJ_9wfi8",
+      "evidence_url": "https://newsnetwork.mayoclinic.org/n7-mcnn/7bcc9724adf7b803/uploads/2017/03/How-much-exercise-do-you-need_.pdf",
+      "publisher_url": "https://newsnetwork.mayoclinic.org/discussion/mayo-clinic-minute-how-much-exercise-do-you-need/",
+      "reading_scope": "Mayo Clinic News Network 同集正式脚本，脚本第 1 页，全篇从开场到署名收尾。该发布页直接链接此视频 ID。",
+      "fully_read_text": true,
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "likes": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "comments": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "saves": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "shares": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        },
+        "retention": {
+          "value": null,
+          "reason": "未从本次已验证的 YouTube 原生页面取得该作品的明确数值"
+        }
+      },
+      "performance": "本轮保留了同集文本证据。该条目原生数据缺失，可比基线和分级留空。",
+      "ip_fit": "仅学习观察。可学习区分强度和频次的叙事。片中年限较早的剂量、机制及效果比较需另核。目标人群的独立需求证据待核。",
+      "structure": "从有氧活动量提问，按活动强度和不同安排方式组织机构访谈。",
+      "study": "可学习区分强度和频次的叙事。片中年限较早的剂量、机制及效果比较需另核。",
+      "evidence_limit": "正文来自同集发布者。YouTube 原生字幕、音画和公开指标未核。医学判断、个体效果和敏感个案均需另行处理。",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-28/DR-20261228-01/youtube.md#a14",
+      "comparable_baseline": null,
+      "grade": null,
+      "current_goal": null,
+      "five_gates": {
+        "source": "通过。发布者同集正式文字完整可读，影片身份已核对。",
+        "direction": "通过。作品的主要讲述可对照该题域。",
+        "reliable_answer": "待补证。使用专业主张前核时效与独立证据。",
+        "original_production": "仅可学说明结构。原创表达、示例和画面单独制作。",
+        "ethics_and_risk": "待复核。剔除识别性信息、版权受限材料与个体医疗建议。"
+      }
+    }
+  ],
+  "rule_ref": "ff3836ec4648c69542dea25f66e15bff26dbfe6d",
+  "rule_paths": [
+    "AGENTS.md",
+    "澜心内容Brain/Prompts/11_Work每日研究.md",
+    "澜心内容Brain/Prompts/09_Work执行入口.md",
+    "澜心内容Brain/Docs/DAILY_RESEARCH_V1.0.md",
+    "澜心内容Brain/Docs/XIAOHONGSHU_TOPIC_RESEARCH_REFERENCE_V1.0.md",
+    "澜心内容Brain/Docs/XIAOHONGSHU_RESEARCH_TEMPLATES_V2.1.md",
+    "澜心内容Brain/Docs/YOUTUBE_RESEARCH_V1.0.md",
+    "澜心内容Brain/Docs/YOUTUBE_RESEARCH_TEMPLATES_V1.0.md",
+    "澜心内容Brain/Brain/03_表达偏好_voice_style.md",
+    "澜心内容Brain/Brain/04_内容方向_content_direction.md",
+    "澜心内容Brain/Brain/05_目标用户_audience.md",
+    "澜心内容Brain/Brain/07_禁用表达_forbidden_language.md",
+    "澜心内容Brain/Brain/09_语言与金句_language_quotes.md"
+  ],
+  "environment": "当前 ChatGPT Work 云端。继承 Chrome 云端浏览器。小红书官方新标签跳转到 Rednote 区域版，可读公开频道，页面要求登录后搜索和继续看完整详情，继承登录未能复用。YouTube 公开结果页与作品元数据可见，观看页要求登录验证真人，播放和原生字幕受阻。两站登录保持原状。GitHub 授权连接实测可访问目标仓库及 main 的读写权限。",
+  "limits": "评论和个人主题专项未启动，预算消耗为零。只有五条原生观看页取得指标，这些作品均未完成正文核读。同集发布者材料与 YouTube 的原生指标分别记载，缺值、同类基线、分级和当期排序目标留空。",
+  "preflight": "当日索引与日期目录缺失。对照 18 份历史清单共 665 行。",
+  "receipt": "澜心内容Brain/Content/研究资料/每日研究/2026-12-28/DR-20261228-01/receipt.md",
+  "artifacts": [
+    "澜心内容Brain/Content/研究资料/每日研究/2026-12-28/DR-20261228-01/snapshot.json"
+  ]
+}
