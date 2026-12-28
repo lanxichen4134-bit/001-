@@ -1,0 +1,1166 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-29",
+  "run_id": "DR-20261229-01",
+  "status": "partial",
+  "observed_at": "2026-12-29T03:11:25+08:00",
+  "rule_ref": "284df2b4a8ed5b4e7309e64979504733e97c0def",
+  "current_goal": null,
+  "manifest": "澜心内容Brain/Content/研究资料/每日研究/2026-12-29/DR-20261229-01/manifest.json",
+  "receipt": "澜心内容Brain/Content/研究资料/每日研究/2026-12-29/DR-20261229-01/receipt.md",
+  "reports": {
+    "xiaohongshu": "澜心内容Brain/Content/研究资料/每日研究/2026-12-29/DR-20261229-01/xiaohongshu.md",
+    "youtube": "澜心内容Brain/Content/研究资料/每日研究/2026-12-29/DR-20261229-01/youtube.md"
+  },
+  "platforms": {
+    "xiaohongshu": {
+      "status": "not_completed",
+      "report": "澜心内容Brain/Content/研究资料/每日研究/2026-12-29/DR-20261229-01/xiaohongshu.md",
+      "reason": "小红书原始请求自动进入 rednote.com 区域官方站。可读一篇公开作者文字，但其无参数作品链接只有该域名，现行候选入库检查的原作域名不覆盖该站。其余已打开样本缺可完整核读正文。站内关键词与对标账号入口受登录门槛限制。",
+      "discovered": 45,
+      "collected": 3,
+      "deduplicated": 45,
+      "after_history_dedup": 45,
+      "body_read_full": 1,
+      "effective": 0,
+      "graded": 0,
+      "grade_coverage": null,
+      "gap": 20,
+      "elapsed": "约 02:58–03:07（北京时间，含并行等页面，未计为独占时长）",
+      "discovered_unique": 45,
+      "attempted": 3,
+      "full_read": 1,
+      "full_read_effective": 0,
+      "metric_coverage": {
+        "likes": 0,
+        "saves": 0,
+        "comments": 0
+      },
+      "elapsed_seconds": null,
+      "elapsed_window": "约 02:58–03:07（北京时间，含并行等页面，未计为独占时长）"
+    },
+    "youtube": {
+      "status": "partial",
+      "report": "澜心内容Brain/Content/研究资料/每日研究/2026-12-29/DR-20261229-01/youtube.md",
+      "discovered": 64,
+      "collected": 35,
+      "deduplicated": 64,
+      "after_history_dedup": 52,
+      "body_read_full": 20,
+      "effective": 20,
+      "graded": 0,
+      "grade_coverage": 0,
+      "gap": 0,
+      "elapsed": "约 02:58–03:07（北京时间，原生页及发布者核读，与小红书交错进行）",
+      "reason": "YouTube 原生播放页要求登录确认，已登记。20 条均从发布者官网的同集正式逐字稿核读；本次未取入这 20 条的 YouTube 原生播放、点赞、评论或发布日期。",
+      "discovered_unique": 64,
+      "attempted": 35,
+      "full_read": 20,
+      "full_read_effective": 20,
+      "metric_coverage": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
+      "elapsed_seconds": null,
+      "elapsed_window": "约 02:58–03:07（北京时间，原生页及发布者核读，与小红书交错进行）",
+      "archive_history_ids": [
+        "-k0p-DYYZKU",
+        "fD27hWT4ix0",
+        "kOVdiDUlNsg",
+        "Pba4OZjn3cY",
+        "QijH4UAqGD8",
+        "awhOrqGb-TU",
+        "I2s4msDXNgw",
+        "g1pb2aK2we4",
+        "idrbwnWLJ7w",
+        "ngjMB3Cq8tk",
+        "WknzP23-y_Y",
+        "RcGyVTAoXEU"
+      ]
+    }
+  },
+  "candidates": [
+    {
+      "id": "YTR-20261229-01/A01",
+      "source_id": "rLsimrBoYXc",
+      "platform": "youtube",
+      "title": "The surprising reason our muscles get tired",
+      "title_zh": "肌肉为什么会疲劳",
+      "author": "Christian Moro",
+      "channel": "TED-Ed",
+      "published_at": null,
+      "publication_limit": "未取得 YouTube 原生公历发布日期，不采用搜索相对日期",
+      "observed_at": "2026-12-29T03:11:25+08:00",
+      "format": "A｜普通短视频",
+      "topic": "身体｜运动疲劳",
+      "source_url": "https://www.youtube.com/watch?v=rLsimrBoYXc",
+      "evidence_url": "https://www.ted.com/talks/christian_moro_the_surprising_reason_our_muscles_get_tired?view=transcript",
+      "reading_scope": "发布者 TED 英文同集逐字稿，自 00:06 起至最后时间段 03:34 的结尾。发布者页面标注片长 4:12。",
+      "duration_seconds": 252,
+      "duration_source": "发布者作品网页片长；YouTube 原生片长未回查",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-29/DR-20261229-01/youtube.md#a01",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "YouTube 原生页登录验证使本轮未取得该公开指标"
+        },
+        "likes": {
+          "value": null,
+          "reason": "YouTube 原生页登录验证使本轮未取得该公开指标"
+        },
+        "comments": {
+          "value": null,
+          "reason": "YouTube 原生页登录验证使本轮未取得该公开指标"
+        }
+      },
+      "performance": "待判断。无当次原生指标、同类可比值或相对播放。",
+      "comparable_baseline": null,
+      "grade": null,
+      "ip_fit": "适合运动入门者理解同一负荷何时变得吃力。可学从熟悉动作进入身体机制的讲法。",
+      "current_goal": null,
+      "research_use": "仅学习观察",
+      "evidence_limit": "原片音画、受众构成、评论及来源文献未独立核验。稿件提供简化的生理模型。不能把单一机制讲成解释所有疲劳的诊断，也不推导补剂或训练处方。",
+      "structure": "以同样重量越举越难开场，拆解神经信号到肌肉收缩，最后回到休息和训练后的差别。",
+      "published_display": null,
+      "fully_read_text": true,
+      "batch": 3,
+      "publisher_url": "https://www.ted.com/talks/christian_moro_the_surprising_reason_our_muscles_get_tired?view=transcript",
+      "study": "适合运动入门者理解同一负荷何时变得吃力。可学从熟悉动作进入身体机制的讲法。",
+      "five_gates": {
+        "source": "通过。公开 YouTube 索引的标题、讲者和 TED／TEDx／TED-Ed 发布标识与发布方作品页的同集主题及正文相符。",
+        "direction": "通过。明确可学习的受众场景和对应 Brain 方向。",
+        "reliable_answer": "待补证。已读同集原稿。健康或心理推论、跨人群适用性与具体数字需独立核查。",
+        "original_production": "待补证。仅存原创中文观察与公开入口。独立素材及制作和审核安排未判定。",
+        "ethics_and_risk": "研究用途通过。避免识别受众、临床建议、羞辱或疗效承诺，转制作需再评。"
+      }
+    },
+    {
+      "id": "YTR-20261229-01/A02",
+      "source_id": "OyK0oE5rwFY",
+      "platform": "youtube",
+      "title": "The benefits of good posture",
+      "title_zh": "良好体态有哪些作用",
+      "author": "Murat Dalkilinç",
+      "channel": "TED-Ed",
+      "published_at": null,
+      "publication_limit": "未取得 YouTube 原生公历发布日期，不采用搜索相对日期",
+      "observed_at": "2026-12-29T03:11:25+08:00",
+      "format": "A｜普通短视频",
+      "topic": "身体｜体态与久坐",
+      "source_url": "https://www.youtube.com/watch?v=OyK0oE5rwFY",
+      "evidence_url": "https://www.ted.com/talks/murat_dalkilinc_the_benefits_of_good_posture?view=transcript",
+      "reading_scope": "发布者 TED 英文同集逐字稿，自 00:07 起至说话结尾（页面仅显示起点时间戳）。发布者页面标注片长 4:11。",
+      "duration_seconds": 251,
+      "duration_source": "发布者作品网页片长；YouTube 原生片长未回查",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-29/DR-20261229-01/youtube.md#a02",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "YouTube 原生页登录验证使本轮未取得该公开指标"
+        },
+        "likes": {
+          "value": null,
+          "reason": "YouTube 原生页登录验证使本轮未取得该公开指标"
+        },
+        "comments": {
+          "value": null,
+          "reason": "YouTube 原生页登录验证使本轮未取得该公开指标"
+        }
+      },
+      "performance": "待判断。无当次原生指标、同类可比值或相对播放。",
+      "comparable_baseline": null,
+      "grade": null,
+      "ip_fit": "适合久坐女性。可学把手机、工位和提重物放进同一个生活场景。",
+      "current_goal": null,
+      "research_use": "仅学习观察",
+      "evidence_limit": "原片音画、受众构成、评论及来源文献未独立核验。体态与疼痛的关联不宜说成简单因果。旧稿里的理想排列示意不可当作诊断标准。",
+      "structure": "由长辈提醒站直切入，通过坐姿、脊柱和负重逐层解释，结尾把重点放回环境与定时变化姿势。",
+      "published_display": null,
+      "fully_read_text": true,
+      "batch": 3,
+      "publisher_url": "https://www.ted.com/talks/murat_dalkilinc_the_benefits_of_good_posture?view=transcript",
+      "study": "适合久坐女性。可学把手机、工位和提重物放进同一个生活场景。",
+      "five_gates": {
+        "source": "通过。公开 YouTube 索引的标题、讲者和 TED／TEDx／TED-Ed 发布标识与发布方作品页的同集主题及正文相符。",
+        "direction": "通过。明确可学习的受众场景和对应 Brain 方向。",
+        "reliable_answer": "待补证。已读同集原稿。健康或心理推论、跨人群适用性与具体数字需独立核查。",
+        "original_production": "待补证。仅存原创中文观察与公开入口。独立素材及制作和审核安排未判定。",
+        "ethics_and_risk": "研究用途通过。避免识别受众、临床建议、羞辱或疗效承诺，转制作需再评。"
+      }
+    },
+    {
+      "id": "YTR-20261229-01/A03",
+      "source_id": "f2O6mQkFiiw",
+      "platform": "youtube",
+      "title": "How to practice effectively...for just about anything",
+      "title_zh": "怎样更有效地练习一项技能",
+      "author": "Annie Bosler、Don Greene",
+      "channel": "TED-Ed",
+      "published_at": null,
+      "publication_limit": "未取得 YouTube 原生公历发布日期，不采用搜索相对日期",
+      "observed_at": "2026-12-29T03:11:25+08:00",
+      "format": "A｜普通短视频",
+      "topic": "身体｜动作学习",
+      "source_url": "https://www.youtube.com/watch?v=f2O6mQkFiiw",
+      "evidence_url": "https://www.ted.com/talks/annie_bosler_and_don_greene_how_to_practice_effectively_for_just_about_anything?view=transcript",
+      "reading_scope": "发布者 TED 英文同集逐字稿，自 00:07 起至说话结尾（页面仅显示起点时间戳）。发布者页面标注片长 4:35。",
+      "duration_seconds": 275,
+      "duration_source": "发布者作品网页片长；YouTube 原生片长未回查",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-29/DR-20261229-01/youtube.md#a03",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "YouTube 原生页登录验证使本轮未取得该公开指标"
+        },
+        "likes": {
+          "value": null,
+          "reason": "YouTube 原生页登录验证使本轮未取得该公开指标"
+        },
+        "comments": {
+          "value": null,
+          "reason": "YouTube 原生页登录验证使本轮未取得该公开指标"
+        }
+      },
+      "performance": "待判断。无当次原生指标、同类可比值或相对播放。",
+      "comparable_baseline": null,
+      "grade": null,
+      "ip_fit": "适合动作带练的课程节奏研究。可学把练习质量拆成容易观察的几个要素。",
+      "current_goal": null,
+      "research_use": "仅学习观察",
+      "evidence_limit": "原片音画、受众构成、评论及来源文献未独立核验。髓鞘机制含动物实验线索，篮球样本也不等于盆底训练证据。练习时长或动作剂量需要另核。",
+      "structure": "以舞蹈、音乐和投球举例，提出反复练习的神经机制假设，接着拆成慢练、减少干扰、分段和动作想象。",
+      "published_display": null,
+      "fully_read_text": true,
+      "batch": 3,
+      "publisher_url": "https://www.ted.com/talks/annie_bosler_and_don_greene_how_to_practice_effectively_for_just_about_anything?view=transcript",
+      "study": "适合动作带练的课程节奏研究。可学把练习质量拆成容易观察的几个要素。",
+      "five_gates": {
+        "source": "通过。公开 YouTube 索引的标题、讲者和 TED／TEDx／TED-Ed 发布标识与发布方作品页的同集主题及正文相符。",
+        "direction": "通过。明确可学习的受众场景和对应 Brain 方向。",
+        "reliable_answer": "待补证。已读同集原稿。健康或心理推论、跨人群适用性与具体数字需独立核查。",
+        "original_production": "待补证。仅存原创中文观察与公开入口。独立素材及制作和审核安排未判定。",
+        "ethics_and_risk": "研究用途通过。避免识别受众、临床建议、羞辱或疗效承诺，转制作需再评。"
+      }
+    },
+    {
+      "id": "YTR-20261229-01/A04",
+      "source_id": "_8kV4FHSdNA",
+      "platform": "youtube",
+      "title": "What yoga does to your body and brain",
+      "title_zh": "瑜伽对身体和大脑有什么影响",
+      "author": "Krishna Sudhir",
+      "channel": "TED-Ed",
+      "published_at": null,
+      "publication_limit": "未取得 YouTube 原生公历发布日期，不采用搜索相对日期",
+      "observed_at": "2026-12-29T03:11:25+08:00",
+      "format": "A｜普通短视频",
+      "topic": "身体｜瑜伽与科学表达",
+      "source_url": "https://www.youtube.com/watch?v=_8kV4FHSdNA",
+      "evidence_url": "https://www.ted.com/talks/krishna_sudhir_what_yoga_does_to_your_body_and_brain?view=transcript",
+      "reading_scope": "发布者 TED 英文同集逐字稿，自 00:06 起至最后时间段 05:12 的结尾。发布者页面标注片长 5:36。",
+      "duration_seconds": 336,
+      "duration_source": "发布者作品网页片长；YouTube 原生片长未回查",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-29/DR-20261229-01/youtube.md#a04",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "YouTube 原生页登录验证使本轮未取得该公开指标"
+        },
+        "likes": {
+          "value": null,
+          "reason": "YouTube 原生页登录验证使本轮未取得该公开指标"
+        },
+        "comments": {
+          "value": null,
+          "reason": "YouTube 原生页登录验证使本轮未取得该公开指标"
+        }
+      },
+      "performance": "待判断。无当次原生指标、同类可比值或相对播放。",
+      "comparable_baseline": null,
+      "grade": null,
+      "ip_fit": "适合身体训练与放松内容。可学先交代干预由哪些部分构成，再讲证据强弱。",
+      "current_goal": null,
+      "research_use": "仅学习观察",
+      "evidence_limit": "原片音画、受众构成、评论及来源文献未独立核验。样本和对照存在限制。课程应用需按目标人群复核，不能把旧研究概述当作治疗承诺。",
+      "structure": "由历史和体式、呼吸、专注三部分过渡到研究设计，再分别讨论体能、身体状况和心理效果的证据边界。",
+      "published_display": null,
+      "fully_read_text": true,
+      "batch": 3,
+      "publisher_url": "https://www.ted.com/talks/krishna_sudhir_what_yoga_does_to_your_body_and_brain?view=transcript",
+      "study": "适合身体训练与放松内容。可学先交代干预由哪些部分构成，再讲证据强弱。",
+      "five_gates": {
+        "source": "通过。公开 YouTube 索引的标题、讲者和 TED／TEDx／TED-Ed 发布标识与发布方作品页的同集主题及正文相符。",
+        "direction": "通过。明确可学习的受众场景和对应 Brain 方向。",
+        "reliable_answer": "待补证。已读同集原稿。健康或心理推论、跨人群适用性与具体数字需独立核查。",
+        "original_production": "待补证。仅存原创中文观察与公开入口。独立素材及制作和审核安排未判定。",
+        "ethics_and_risk": "研究用途通过。避免识别受众、临床建议、羞辱或疗效承诺，转制作需再评。"
+      }
+    },
+    {
+      "id": "YTR-20261229-01/A05",
+      "source_id": "BN9yqF6Um98",
+      "platform": "youtube",
+      "title": "How long should your naps be?",
+      "title_zh": "午睡多久比较合适",
+      "author": "Sara C. Mednick",
+      "channel": "TED-Ed",
+      "published_at": null,
+      "publication_limit": "未取得 YouTube 原生公历发布日期，不采用搜索相对日期",
+      "observed_at": "2026-12-29T03:11:25+08:00",
+      "format": "A｜普通短视频",
+      "topic": "身心｜午睡与恢复",
+      "source_url": "https://www.youtube.com/watch?v=BN9yqF6Um98",
+      "evidence_url": "https://www.ted.com/talks/sara_c_mednick_how_long_should_your_naps_be?view=transcript",
+      "reading_scope": "发布者 TED 英文同集逐字稿，自 00:07 起至最后时间段 04:05 的结尾。发布者页面标注片长 4:43。",
+      "duration_seconds": 283,
+      "duration_source": "发布者作品网页片长；YouTube 原生片长未回查",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-29/DR-20261229-01/youtube.md#a05",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "YouTube 原生页登录验证使本轮未取得该公开指标"
+        },
+        "likes": {
+          "value": null,
+          "reason": "YouTube 原生页登录验证使本轮未取得该公开指标"
+        },
+        "comments": {
+          "value": null,
+          "reason": "YouTube 原生页登录验证使本轮未取得该公开指标"
+        }
+      },
+      "performance": "待判断。无当次原生指标、同类可比值或相对播放。",
+      "comparable_baseline": null,
+      "grade": null,
+      "ip_fit": "适合工作与照护交叠的女性。可学先问期待恢复什么，再写不同情境。",
+      "current_goal": null,
+      "research_use": "仅学习观察",
+      "evidence_limit": "原片音画、受众构成、评论及来源文献未独立核验。文稿中的时长是结构示例。不能由此确定某个个体的最佳午睡时长或失眠干预。",
+      "structure": "从午后困意开场，先解释睡眠阶段，再比较不同长度和时段，最后给出习惯性午睡者与不常午睡者的差异。",
+      "published_display": null,
+      "fully_read_text": true,
+      "batch": 3,
+      "publisher_url": "https://www.ted.com/talks/sara_c_mednick_how_long_should_your_naps_be?view=transcript",
+      "study": "适合工作与照护交叠的女性。可学先问期待恢复什么，再写不同情境。",
+      "five_gates": {
+        "source": "通过。公开 YouTube 索引的标题、讲者和 TED／TEDx／TED-Ed 发布标识与发布方作品页的同集主题及正文相符。",
+        "direction": "通过。明确可学习的受众场景和对应 Brain 方向。",
+        "reliable_answer": "待补证。已读同集原稿。健康或心理推论、跨人群适用性与具体数字需独立核查。",
+        "original_production": "待补证。仅存原创中文观察与公开入口。独立素材及制作和审核安排未判定。",
+        "ethics_and_risk": "研究用途通过。避免识别受众、临床建议、羞辱或疗效承诺，转制作需再评。"
+      }
+    },
+    {
+      "id": "YTR-20261229-01/A06",
+      "source_id": "Amkg1cdDCpM",
+      "platform": "youtube",
+      "title": "Can you change your sleep schedule?",
+      "title_zh": "能改变自己的睡眠作息吗",
+      "author": "TED-Ed",
+      "channel": "TED-Ed",
+      "published_at": null,
+      "publication_limit": "未取得 YouTube 原生公历发布日期，不采用搜索相对日期",
+      "observed_at": "2026-12-29T03:11:25+08:00",
+      "format": "A｜普通短视频",
+      "topic": "身心｜睡眠作息",
+      "source_url": "https://www.youtube.com/watch?v=Amkg1cdDCpM",
+      "evidence_url": "https://www.ted.com/talks/ted_ed_can_you_change_your_sleep_schedule?view=transcript",
+      "reading_scope": "发布者 TED 英文同集逐字稿，自 00:07 起至最后时间段 03:51 的结尾。发布者页面标注片长 4:17。",
+      "duration_seconds": 257,
+      "duration_source": "发布者作品网页片长；YouTube 原生片长未回查",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-29/DR-20261229-01/youtube.md#a06",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "YouTube 原生页登录验证使本轮未取得该公开指标"
+        },
+        "likes": {
+          "value": null,
+          "reason": "YouTube 原生页登录验证使本轮未取得该公开指标"
+        },
+        "comments": {
+          "value": null,
+          "reason": "YouTube 原生页登录验证使本轮未取得该公开指标"
+        }
+      },
+      "performance": "待判断。无当次原生指标、同类可比值或相对播放。",
+      "comparable_baseline": null,
+      "grade": null,
+      "ip_fit": "适合拆解晨练时间与睡眠偏好的冲突。可学先让对立的两种生活场景都被看见。",
+      "current_goal": null,
+      "research_use": "仅学习观察",
+      "evidence_limit": "原片音画、受众构成、评论及来源文献未独立核验。动画为一般节律科普。轮班、慢性睡眠困扰及围绝经阶段的具体建议需另核专业证据。",
+      "structure": "用早起者和夜猫子的并列日常引出昼夜节律，随后解释光照、习惯与偏好的互动，结尾回到休息是否充足。",
+      "published_display": null,
+      "fully_read_text": true,
+      "batch": 3,
+      "publisher_url": "https://www.ted.com/talks/ted_ed_can_you_change_your_sleep_schedule?view=transcript",
+      "study": "适合拆解晨练时间与睡眠偏好的冲突。可学先让对立的两种生活场景都被看见。",
+      "five_gates": {
+        "source": "通过。公开 YouTube 索引的标题、讲者和 TED／TEDx／TED-Ed 发布标识与发布方作品页的同集主题及正文相符。",
+        "direction": "通过。明确可学习的受众场景和对应 Brain 方向。",
+        "reliable_answer": "待补证。已读同集原稿。健康或心理推论、跨人群适用性与具体数字需独立核查。",
+        "original_production": "待补证。仅存原创中文观察与公开入口。独立素材及制作和审核安排未判定。",
+        "ethics_and_risk": "研究用途通过。避免识别受众、临床建议、羞辱或疗效承诺，转制作需再评。"
+      }
+    },
+    {
+      "id": "YTR-20261229-01/A07",
+      "source_id": "9-Ds0gA7pMs",
+      "platform": "youtube",
+      "title": "Can you be awake and asleep at the same time?",
+      "title_zh": "能同时清醒和睡着吗",
+      "author": "Masako Tamaki",
+      "channel": "TED-Ed",
+      "published_at": null,
+      "publication_limit": "未取得 YouTube 原生公历发布日期，不采用搜索相对日期",
+      "observed_at": "2026-12-29T03:11:25+08:00",
+      "format": "A｜普通短视频",
+      "topic": "身心｜睡眠陌生环境",
+      "source_url": "https://www.youtube.com/watch?v=9-Ds0gA7pMs",
+      "evidence_url": "https://www.ted.com/talks/masako_tamaki_can_you_be_awake_and_asleep_at_the_same_time?view=transcript",
+      "reading_scope": "发布者 TED 英文同集逐字稿，自 00:07 起至最后时间段 04:47 的结尾。发布者页面标注片长 5:02。",
+      "duration_seconds": 302,
+      "duration_source": "发布者作品网页片长；YouTube 原生片长未回查",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-29/DR-20261229-01/youtube.md#a07",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "YouTube 原生页登录验证使本轮未取得该公开指标"
+        },
+        "likes": {
+          "value": null,
+          "reason": "YouTube 原生页登录验证使本轮未取得该公开指标"
+        },
+        "comments": {
+          "value": null,
+          "reason": "YouTube 原生页登录验证使本轮未取得该公开指标"
+        }
+      },
+      "performance": "待判断。无当次原生指标、同类可比值或相对播放。",
+      "comparable_baseline": null,
+      "grade": null,
+      "ip_fit": "适配较间接。只学从跨物种例子回到普通生活的结构，关联出差或换环境缺休息。",
+      "current_goal": null,
+      "research_use": "仅学习观察",
+      "evidence_limit": "原片音画、受众构成、评论及来源文献未独立核验。动物段与人的首夜效应不是同一强度的现象。不能把讲稿当作在家检测或解决失眠的方法。",
+      "structure": "先用海豚、海豹和鸟类建立非对称睡眠概念，再在后段转入人初次在实验室睡眠时的观测，回到出差体验。",
+      "published_display": null,
+      "fully_read_text": true,
+      "batch": 3,
+      "publisher_url": "https://www.ted.com/talks/masako_tamaki_can_you_be_awake_and_asleep_at_the_same_time?view=transcript",
+      "study": "适配较间接。只学从跨物种例子回到普通生活的结构，关联出差或换环境缺休息。",
+      "five_gates": {
+        "source": "通过。公开 YouTube 索引的标题、讲者和 TED／TEDx／TED-Ed 发布标识与发布方作品页的同集主题及正文相符。",
+        "direction": "通过。明确可学习的受众场景和对应 Brain 方向。",
+        "reliable_answer": "待补证。已读同集原稿。健康或心理推论、跨人群适用性与具体数字需独立核查。",
+        "original_production": "待补证。仅存原创中文观察与公开入口。独立素材及制作和审核安排未判定。",
+        "ethics_and_risk": "研究用途通过。避免识别受众、临床建议、羞辱或疗效承诺，转制作需再评。"
+      }
+    },
+    {
+      "id": "YTR-20261229-01/A08",
+      "source_id": "j5Sl8LyI7k8",
+      "platform": "youtube",
+      "title": "What causes insomnia?",
+      "title_zh": "失眠为什么会反复",
+      "author": "Dan Kwartler",
+      "channel": "TED-Ed",
+      "published_at": null,
+      "publication_limit": "未取得 YouTube 原生公历发布日期，不采用搜索相对日期",
+      "observed_at": "2026-12-29T03:11:25+08:00",
+      "format": "A｜普通短视频",
+      "topic": "身心｜睡眠困扰",
+      "source_url": "https://www.youtube.com/watch?v=j5Sl8LyI7k8",
+      "evidence_url": "https://www.ted.com/talks/dan_kwartler_what_causes_insomnia?view=transcript",
+      "reading_scope": "发布者 TED 英文同集逐字稿，自 00:06 起至最后时间段 04:30 的结尾。发布者页面标注片长 4:48。",
+      "duration_seconds": 288,
+      "duration_source": "发布者作品网页片长；YouTube 原生片长未回查",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-29/DR-20261229-01/youtube.md#a08",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "YouTube 原生页登录验证使本轮未取得该公开指标"
+        },
+        "likes": {
+          "value": null,
+          "reason": "YouTube 原生页登录验证使本轮未取得该公开指标"
+        },
+        "comments": {
+          "value": null,
+          "reason": "YouTube 原生页登录验证使本轮未取得该公开指标"
+        }
+      },
+      "performance": "待判断。无当次原生指标、同类可比值或相对播放。",
+      "comparable_baseline": null,
+      "grade": null,
+      "ip_fit": "可学习用循环图示讲清担忧和睡眠体验的相互影响。适配持续负荷下的睡眠主题。",
+      "current_goal": null,
+      "research_use": "仅学习观察",
+      "evidence_limit": "原片音画、受众构成、评论及来源文献未独立核验。老科普不作诊断。慢性失眠、作息障碍、用药及临床干预另按现行指南核实。",
+      "structure": "由偶发难眠的场景转入怕睡不着的循环，再区分压力、身体因素和作息偏移，结尾提醒维持节律。",
+      "published_display": null,
+      "fully_read_text": true,
+      "batch": 3,
+      "publisher_url": "https://www.ted.com/talks/dan_kwartler_what_causes_insomnia?view=transcript",
+      "study": "可学习用循环图示讲清担忧和睡眠体验的相互影响。适配持续负荷下的睡眠主题。",
+      "five_gates": {
+        "source": "通过。公开 YouTube 索引的标题、讲者和 TED／TEDx／TED-Ed 发布标识与发布方作品页的同集主题及正文相符。",
+        "direction": "通过。明确可学习的受众场景和对应 Brain 方向。",
+        "reliable_answer": "待补证。已读同集原稿。健康或心理推论、跨人群适用性与具体数字需独立核查。",
+        "original_production": "待补证。仅存原创中文观察与公开入口。独立素材及制作和审核安排未判定。",
+        "ethics_and_risk": "研究用途通过。避免识别受众、临床建议、羞辱或疗效承诺，转制作需再评。"
+      }
+    },
+    {
+      "id": "YTR-20261229-01/A09",
+      "source_id": "FWTNMzK9vG4",
+      "platform": "youtube",
+      "title": "Why you procrastinate even when it feels bad",
+      "title_zh": "明知不好受，为什么仍会拖延",
+      "author": "TED-Ed",
+      "channel": "TED-Ed",
+      "published_at": null,
+      "publication_limit": "未取得 YouTube 原生公历发布日期，不采用搜索相对日期",
+      "observed_at": "2026-12-29T03:11:25+08:00",
+      "format": "A｜普通短视频",
+      "topic": "成长｜压力与行动",
+      "source_url": "https://www.youtube.com/watch?v=FWTNMzK9vG4",
+      "evidence_url": "https://www.ted.com/talks/ted_ed_why_you_procrastinate_even_when_it_feels_bad?view=transcript",
+      "reading_scope": "发布者 TED 英文同集逐字稿，自 00:07 起至最后时间段 04:23 的结尾。发布者页面标注片长 5:26。",
+      "duration_seconds": 326,
+      "duration_source": "发布者作品网页片长；YouTube 原生片长未回查",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-29/DR-20261229-01/youtube.md#a09",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "YouTube 原生页登录验证使本轮未取得该公开指标"
+        },
+        "likes": {
+          "value": null,
+          "reason": "YouTube 原生页登录验证使本轮未取得该公开指标"
+        },
+        "comments": {
+          "value": null,
+          "reason": "YouTube 原生页登录验证使本轮未取得该公开指标"
+        }
+      },
+      "performance": "待判断。无当次原生指标、同类可比值或相对播放。",
+      "comparable_baseline": null,
+      "grade": null,
+      "ip_fit": "适合一人多职的创业女性。可学先辨行为目的，再讨论具体的启动阻力。",
+      "current_goal": null,
+      "research_use": "仅学习观察",
+      "evidence_limit": "原片音画、受众构成、评论及来源文献未独立核验。动画中的脑区解释是简化模型。不能用一个行为标签判断个体的心理状态或病因。",
+      "structure": "用临近交付却刷手机串起故事，区分重新排序和回避，解释短暂缓解如何形成循环，最后回到小步骤和自我体察。",
+      "published_display": null,
+      "fully_read_text": true,
+      "batch": 3,
+      "publisher_url": "https://www.ted.com/talks/ted_ed_why_you_procrastinate_even_when_it_feels_bad?view=transcript",
+      "study": "适合一人多职的创业女性。可学先辨行为目的，再讨论具体的启动阻力。",
+      "five_gates": {
+        "source": "通过。公开 YouTube 索引的标题、讲者和 TED／TEDx／TED-Ed 发布标识与发布方作品页的同集主题及正文相符。",
+        "direction": "通过。明确可学习的受众场景和对应 Brain 方向。",
+        "reliable_answer": "待补证。已读同集原稿。健康或心理推论、跨人群适用性与具体数字需独立核查。",
+        "original_production": "待补证。仅存原创中文观察与公开入口。独立素材及制作和审核安排未判定。",
+        "ethics_and_risk": "研究用途通过。避免识别受众、临床建议、羞辱或疗效承诺，转制作需再评。"
+      }
+    },
+    {
+      "id": "YTR-20261229-01/A10",
+      "source_id": "-SPRPkLoKp8",
+      "platform": "youtube",
+      "title": "How do your hormones work?",
+      "title_zh": "激素在身体里怎样起作用",
+      "author": "Emma Bryce",
+      "channel": "TED-Ed",
+      "published_at": null,
+      "publication_limit": "未取得 YouTube 原生公历发布日期，不采用搜索相对日期",
+      "observed_at": "2026-12-29T03:11:25+08:00",
+      "format": "A｜普通短视频",
+      "topic": "女性健康｜内分泌基础",
+      "source_url": "https://www.youtube.com/watch?v=-SPRPkLoKp8",
+      "evidence_url": "https://www.ted.com/talks/emma_bryce_how_do_your_hormones_work?view=transcript",
+      "reading_scope": "发布者 TED 英文同集逐字稿，自 00:06 起至最后时间段 04:33 的结尾。发布者页面标注片长 4:45。",
+      "duration_seconds": 285,
+      "duration_source": "发布者作品网页片长；YouTube 原生片长未回查",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-29/DR-20261229-01/youtube.md#a10",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "YouTube 原生页登录验证使本轮未取得该公开指标"
+        },
+        "likes": {
+          "value": null,
+          "reason": "YouTube 原生页登录验证使本轮未取得该公开指标"
+        },
+        "comments": {
+          "value": null,
+          "reason": "YouTube 原生页登录验证使本轮未取得该公开指标"
+        }
+      },
+      "performance": "待判断。无当次原生指标、同类可比值或相对播放。",
+      "comparable_baseline": null,
+      "grade": null,
+      "ip_fit": "可学习一张图把机制讲清，也适合为女性生命周期讨论准备概念。",
+      "current_goal": null,
+      "research_use": "仅学习观察",
+      "evidence_limit": "原片音画、受众构成、评论及来源文献未独立核验。普通内分泌入门，没有围绝经治疗适应证或用药结论。临床问题需转现行指南和专业审核。",
+      "structure": "用人体成长变化引出腺体、激素、受体三个层次，依次举甲状腺与青春期例子，结尾说明行为还受多种因素影响。",
+      "published_display": null,
+      "fully_read_text": true,
+      "batch": 3,
+      "publisher_url": "https://www.ted.com/talks/emma_bryce_how_do_your_hormones_work?view=transcript",
+      "study": "可学习一张图把机制讲清，也适合为女性生命周期讨论准备概念。",
+      "five_gates": {
+        "source": "通过。公开 YouTube 索引的标题、讲者和 TED／TEDx／TED-Ed 发布标识与发布方作品页的同集主题及正文相符。",
+        "direction": "通过。明确可学习的受众场景和对应 Brain 方向。",
+        "reliable_answer": "待补证。已读同集原稿。健康或心理推论、跨人群适用性与具体数字需独立核查。",
+        "original_production": "待补证。仅存原创中文观察与公开入口。独立素材及制作和审核安排未判定。",
+        "ethics_and_risk": "研究用途通过。避免识别受众、临床建议、羞辱或疗效承诺，转制作需再评。"
+      }
+    },
+    {
+      "id": "YTR-20261229-01/A11",
+      "source_id": "wr6fQ4KpbRM",
+      "platform": "youtube",
+      "title": "Why is it so hard to break a bad habit?",
+      "title_zh": "为什么习惯很难改",
+      "author": "TED-Ed",
+      "channel": "TED-Ed",
+      "published_at": null,
+      "publication_limit": "未取得 YouTube 原生公历发布日期，不采用搜索相对日期",
+      "observed_at": "2026-12-29T03:11:25+08:00",
+      "format": "A｜普通短视频",
+      "topic": "成长｜行为与训练坚持",
+      "source_url": "https://www.youtube.com/watch?v=wr6fQ4KpbRM",
+      "evidence_url": "https://www.ted.com/talks/ted_ed_why_is_it_so_hard_to_break_a_bad_habit?view=transcript",
+      "reading_scope": "发布者 TED 英文同集逐字稿，自 00:07 起至最后时间段 04:26 的结尾。发布者页面标注片长 4:43。",
+      "duration_seconds": 283,
+      "duration_source": "发布者作品网页片长；YouTube 原生片长未回查",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-29/DR-20261229-01/youtube.md#a11",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "YouTube 原生页登录验证使本轮未取得该公开指标"
+        },
+        "likes": {
+          "value": null,
+          "reason": "YouTube 原生页登录验证使本轮未取得该公开指标"
+        },
+        "comments": {
+          "value": null,
+          "reason": "YouTube 原生页登录验证使本轮未取得该公开指标"
+        }
+      },
+      "performance": "待判断。无当次原生指标、同类可比值或相对播放。",
+      "comparable_baseline": null,
+      "grade": null,
+      "ip_fit": "适配训练坚持与家庭日常。可学先观察开始动作的情境，再讨论怎样改变提示。",
+      "current_goal": null,
+      "research_use": "仅学习观察",
+      "evidence_limit": "原片音画、受众构成、评论及来源文献未独立核验。习惯逆转训练涉及临床语境。练习坚持机制只用于研究讨论，不替个体制定干预。",
+      "structure": "从咬指甲例子进入情境、行为及回报，并用环境变化解释习惯何时松动，最后展示替代行为的例子。",
+      "published_display": null,
+      "fully_read_text": true,
+      "batch": 4,
+      "publisher_url": "https://www.ted.com/talks/ted_ed_why_is_it_so_hard_to_break_a_bad_habit?view=transcript",
+      "study": "适配训练坚持与家庭日常。可学先观察开始动作的情境，再讨论怎样改变提示。",
+      "five_gates": {
+        "source": "通过。公开 YouTube 索引的标题、讲者和 TED／TEDx／TED-Ed 发布标识与发布方作品页的同集主题及正文相符。",
+        "direction": "通过。明确可学习的受众场景和对应 Brain 方向。",
+        "reliable_answer": "待补证。已读同集原稿。健康或心理推论、跨人群适用性与具体数字需独立核查。",
+        "original_production": "待补证。仅存原创中文观察与公开入口。独立素材及制作和审核安排未判定。",
+        "ethics_and_risk": "研究用途通过。避免识别受众、临床建议、羞辱或疗效承诺，转制作需再评。"
+      }
+    },
+    {
+      "id": "YTR-20261229-01/A12",
+      "source_id": "8goi3AD4RWo",
+      "platform": "youtube",
+      "title": "How to be a team player — without burning out",
+      "title_zh": "如何团队协作又不让自己耗竭",
+      "author": "Rob Cross",
+      "channel": "TED · The Way We Work",
+      "published_at": null,
+      "publication_limit": "未取得 YouTube 原生公历发布日期，不采用搜索相对日期",
+      "observed_at": "2026-12-29T03:11:25+08:00",
+      "format": "A｜普通短视频",
+      "topic": "成长｜工作边界",
+      "source_url": "https://www.youtube.com/watch?v=8goi3AD4RWo",
+      "evidence_url": "https://www.ted.com/talks/rob_cross_how_to_be_a_team_player_without_burning_out?view=transcript",
+      "reading_scope": "发布者 TED 英文同集逐字稿，自 00:00 起至最后时间段 05:21 的结尾。发布者页面标注片长 5:36。",
+      "duration_seconds": 336,
+      "duration_source": "发布者作品网页片长；YouTube 原生片长未回查",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-29/DR-20261229-01/youtube.md#a12",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "YouTube 原生页登录验证使本轮未取得该公开指标"
+        },
+        "likes": {
+          "value": null,
+          "reason": "YouTube 原生页登录验证使本轮未取得该公开指标"
+        },
+        "comments": {
+          "value": null,
+          "reason": "YouTube 原生页登录验证使本轮未取得该公开指标"
+        }
+      },
+      "performance": "待判断。无当次原生指标、同类可比值或相对播放。",
+      "comparable_baseline": null,
+      "grade": null,
+      "ip_fit": "适合带团队的女性创业者。可学先列现有承诺来讨论取舍，降低讨论变成性格评判的风险。",
+      "current_goal": null,
+      "research_use": "仅学习观察",
+      "evidence_limit": "原片音画、受众构成、评论及来源文献未独立核验。作者研究的岗位与时期有限，不能把讲稿统计套给中国团队或家务照护。",
+      "structure": "先说明协作为何有价值，再拆解乐于帮忙、追求完成感和担心错过三个触发点，最后给出说清优先级、委派和按目标协作。",
+      "published_display": null,
+      "fully_read_text": true,
+      "batch": 4,
+      "publisher_url": "https://www.ted.com/talks/rob_cross_how_to_be_a_team_player_without_burning_out?view=transcript",
+      "study": "适合带团队的女性创业者。可学先列现有承诺来讨论取舍，降低讨论变成性格评判的风险。",
+      "five_gates": {
+        "source": "通过。公开 YouTube 索引的标题、讲者和 TED／TEDx／TED-Ed 发布标识与发布方作品页的同集主题及正文相符。",
+        "direction": "通过。明确可学习的受众场景和对应 Brain 方向。",
+        "reliable_answer": "待补证。已读同集原稿。健康或心理推论、跨人群适用性与具体数字需独立核查。",
+        "original_production": "待补证。仅存原创中文观察与公开入口。独立素材及制作和审核安排未判定。",
+        "ethics_and_risk": "研究用途通过。避免识别受众、临床建议、羞辱或疗效承诺，转制作需再评。"
+      }
+    },
+    {
+      "id": "YTR-20261229-01/A13",
+      "source_id": "PZr142ka96k",
+      "platform": "youtube",
+      "title": "3 steps to stop remote work burnout",
+      "title_zh": "远程工作精力边界的三个做法",
+      "author": "Morra Aarons-Mele",
+      "channel": "TED · The Way We Work",
+      "published_at": null,
+      "publication_limit": "未取得 YouTube 原生公历发布日期，不采用搜索相对日期",
+      "observed_at": "2026-12-29T03:11:25+08:00",
+      "format": "A｜普通短视频",
+      "topic": "成长｜远程工作与恢复",
+      "source_url": "https://www.youtube.com/watch?v=PZr142ka96k",
+      "evidence_url": "https://www.ted.com/talks/morra_aarons_mele_3_steps_to_stop_remote_work_burnout?view=transcript",
+      "reading_scope": "发布者 TED 英文同集逐字稿，自 00:00 起至最后时间段 03:50 的结尾。发布者页面标注片长 4:09。",
+      "duration_seconds": 249,
+      "duration_source": "发布者作品网页片长；YouTube 原生片长未回查",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-29/DR-20261229-01/youtube.md#a13",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "YouTube 原生页登录验证使本轮未取得该公开指标"
+        },
+        "likes": {
+          "value": null,
+          "reason": "YouTube 原生页登录验证使本轮未取得该公开指标"
+        },
+        "comments": {
+          "value": null,
+          "reason": "YouTube 原生页登录验证使本轮未取得该公开指标"
+        }
+      },
+      "performance": "待判断。无当次原生指标、同类可比值或相对播放。",
+      "comparable_baseline": null,
+      "grade": null,
+      "ip_fit": "适合同时承担线上工作和家庭事务的人。可学把个人做法与团队制度放进一条解释线。",
+      "current_goal": null,
+      "research_use": "仅学习观察",
+      "evidence_limit": "原片音画、受众构成、评论及来源文献未独立核验。疫情初期远程语境和赞助标识已见。会议习惯的影响不能当作职业耗竭临床结论。",
+      "structure": "由视频会议负荷进入，先谈一天中的过渡仪式，再讲节奏、空间和独处，最后转向管理者如何调整会议。",
+      "published_display": null,
+      "fully_read_text": true,
+      "batch": 4,
+      "publisher_url": "https://www.ted.com/talks/morra_aarons_mele_3_steps_to_stop_remote_work_burnout?view=transcript",
+      "study": "适合同时承担线上工作和家庭事务的人。可学把个人做法与团队制度放进一条解释线。",
+      "five_gates": {
+        "source": "通过。公开 YouTube 索引的标题、讲者和 TED／TEDx／TED-Ed 发布标识与发布方作品页的同集主题及正文相符。",
+        "direction": "通过。明确可学习的受众场景和对应 Brain 方向。",
+        "reliable_answer": "待补证。已读同集原稿。健康或心理推论、跨人群适用性与具体数字需独立核查。",
+        "original_production": "待补证。仅存原创中文观察与公开入口。独立素材及制作和审核安排未判定。",
+        "ethics_and_risk": "研究用途通过。避免识别受众、临床建议、羞辱或疗效承诺，转制作需再评。"
+      }
+    },
+    {
+      "id": "YTR-20261229-01/B01",
+      "source_id": "1YlG1FeOqoQ",
+      "platform": "youtube",
+      "title": "How to make friends (and keep them)",
+      "title_zh": "成年后如何交到并维持朋友",
+      "author": "Sheridan Voysey",
+      "channel": "TED",
+      "published_at": null,
+      "publication_limit": "未取得 YouTube 原生公历发布日期，不采用搜索相对日期",
+      "observed_at": "2026-12-29T03:11:25+08:00",
+      "format": "B｜专题演讲或访谈",
+      "topic": "关系｜成年友谊",
+      "source_url": "https://www.youtube.com/watch?v=1YlG1FeOqoQ",
+      "evidence_url": "https://www.ted.com/talks/sheridan_voysey_how_to_make_friends_and_keep_them?view=transcript",
+      "reading_scope": "发布者 TED 英文同集逐字稿，自 00:00 起至最后时间段 12:54 的结尾。发布者页面标注片长 12:59。",
+      "duration_seconds": 779,
+      "duration_source": "发布者作品网页片长；YouTube 原生片长未回查",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-29/DR-20261229-01/youtube.md#b01",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "YouTube 原生页登录验证使本轮未取得该公开指标"
+        },
+        "likes": {
+          "value": null,
+          "reason": "YouTube 原生页登录验证使本轮未取得该公开指标"
+        },
+        "comments": {
+          "value": null,
+          "reason": "YouTube 原生页登录验证使本轮未取得该公开指标"
+        }
+      },
+      "performance": "待判断。无当次原生指标、同类可比值或相对播放。",
+      "comparable_baseline": null,
+      "grade": null,
+      "ip_fit": "适合工作与照护挤压社交时间的受众。可学用明确的互相支持行为区分人脉与关系。",
+      "current_goal": null,
+      "research_use": "仅学习观察",
+      "evidence_limit": "原片音画、受众构成、评论及来源文献未独立核验。友谊投入时间和健康数据是讲者援引的研究，不能当作个人社交指标或临床因果。",
+      "structure": "用深夜谁能接电话的设问组织全文，谈迁移、繁忙和忽略三个障碍，最后用持续照护转为双向友谊的例子回扣。",
+      "published_display": null,
+      "fully_read_text": true,
+      "batch": 2,
+      "publisher_url": "https://www.ted.com/talks/sheridan_voysey_how_to_make_friends_and_keep_them?view=transcript",
+      "study": "适合工作与照护挤压社交时间的受众。可学用明确的互相支持行为区分人脉与关系。",
+      "five_gates": {
+        "source": "通过。公开 YouTube 索引的标题、讲者和 TED／TEDx／TED-Ed 发布标识与发布方作品页的同集主题及正文相符。",
+        "direction": "通过。明确可学习的受众场景和对应 Brain 方向。",
+        "reliable_answer": "待补证。已读同集原稿。健康或心理推论、跨人群适用性与具体数字需独立核查。",
+        "original_production": "待补证。仅存原创中文观察与公开入口。独立素材及制作和审核安排未判定。",
+        "ethics_and_risk": "研究用途通过。避免识别受众、临床建议、羞辱或疗效承诺，转制作需再评。"
+      }
+    },
+    {
+      "id": "YTR-20261229-01/B02",
+      "source_id": "hmJyWreER7A",
+      "platform": "youtube",
+      "title": "Frientimacy: the 3 requirements of all healthy friendships",
+      "title_zh": "亲密友谊的三个要素",
+      "author": "Shasta Nelson",
+      "channel": "TEDx Talks · TEDxLaSierraUniversity",
+      "published_at": null,
+      "publication_limit": "未取得 YouTube 原生公历发布日期，不采用搜索相对日期",
+      "observed_at": "2026-12-29T03:11:25+08:00",
+      "format": "B｜专题演讲或访谈",
+      "topic": "关系｜被看见与表达需要",
+      "source_url": "https://www.youtube.com/watch?v=hmJyWreER7A",
+      "evidence_url": "https://www.ted.com/talks/shasta_nelson_frientimacy_the_3_requirements_of_all_healthy_friendships?view=transcript",
+      "reading_scope": "发布者 TED 英文同集逐字稿，自 00:00 起至说话结尾（页面仅显示起点时间戳）。发布者页面标注片长 16:24。",
+      "duration_seconds": 984,
+      "duration_source": "发布者作品网页片长；YouTube 原生片长未回查",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-29/DR-20261229-01/youtube.md#b02",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "YouTube 原生页登录验证使本轮未取得该公开指标"
+        },
+        "likes": {
+          "value": null,
+          "reason": "YouTube 原生页登录验证使本轮未取得该公开指标"
+        },
+        "comments": {
+          "value": null,
+          "reason": "YouTube 原生页登录验证使本轮未取得该公开指标"
+        }
+      },
+      "performance": "待判断。无当次原生指标、同类可比值或相对播放。",
+      "comparable_baseline": null,
+      "grade": null,
+      "ip_fit": "适合研究熟人很多仍感觉疏离的表达。可学用事件开场，用同一事件的另一种理解收尾。",
+      "current_goal": null,
+      "research_use": "仅学习观察",
+      "evidence_limit": "原片音画、受众构成、评论及来源文献未独立核验。三要素属于讲者模型。未经本轮核验的互动比例及跨健康风险类比不作为结论。",
+      "structure": "从朋友聚会中未轮到自己发言的经历切入，拆解正向互动、持续联系与自我表达，再回到聚会重审自己的需要。",
+      "published_display": null,
+      "fully_read_text": true,
+      "batch": 2,
+      "publisher_url": "https://www.ted.com/talks/shasta_nelson_frientimacy_the_3_requirements_of_all_healthy_friendships?view=transcript",
+      "study": "适合研究熟人很多仍感觉疏离的表达。可学用事件开场，用同一事件的另一种理解收尾。",
+      "five_gates": {
+        "source": "通过。公开 YouTube 索引的标题、讲者和 TED／TEDx／TED-Ed 发布标识与发布方作品页的同集主题及正文相符。",
+        "direction": "通过。明确可学习的受众场景和对应 Brain 方向。",
+        "reliable_answer": "待补证。已读同集原稿。健康或心理推论、跨人群适用性与具体数字需独立核查。",
+        "original_production": "待补证。仅存原创中文观察与公开入口。独立素材及制作和审核安排未判定。",
+        "ethics_and_risk": "研究用途通过。避免识别受众、临床建议、羞辱或疗效承诺，转制作需再评。"
+      }
+    },
+    {
+      "id": "YTR-20261229-01/B03",
+      "source_id": "BFZtNN6eNvQ",
+      "platform": "youtube",
+      "title": "How to have constructive conversations",
+      "title_zh": "如何开展有建设性的对话",
+      "author": "Julia Dhar",
+      "channel": "TED",
+      "published_at": null,
+      "publication_limit": "未取得 YouTube 原生公历发布日期，不采用搜索相对日期",
+      "observed_at": "2026-12-29T03:11:25+08:00",
+      "format": "B｜专题演讲或访谈",
+      "topic": "关系｜有分歧时的对话",
+      "source_url": "https://www.youtube.com/watch?v=BFZtNN6eNvQ",
+      "evidence_url": "https://www.ted.com/talks/julia_dhar_how_to_have_constructive_conversations?view=transcript",
+      "reading_scope": "发布者 TED 英文同集逐字稿，自 00:04 起至最后时间段 10:28 的结尾。发布者页面标注片长 10:30。",
+      "duration_seconds": 630,
+      "duration_source": "发布者作品网页片长；YouTube 原生片长未回查",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-29/DR-20261229-01/youtube.md#b03",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "YouTube 原生页登录验证使本轮未取得该公开指标"
+        },
+        "likes": {
+          "value": null,
+          "reason": "YouTube 原生页登录验证使本轮未取得该公开指标"
+        },
+        "comments": {
+          "value": null,
+          "reason": "YouTube 原生页登录验证使本轮未取得该公开指标"
+        }
+      },
+      "performance": "待判断。无当次原生指标、同类可比值或相对播放。",
+      "comparable_baseline": null,
+      "grade": null,
+      "ip_fit": "可作为伴侣与团队谈话结构参考。可学区分理解对方和决定接下来怎么做。",
+      "current_goal": null,
+      "research_use": "仅学习观察",
+      "evidence_limit": "原片音画、受众构成、评论及来源文献未独立核验。示例来自辩论、谈判和公共议题。高冲突或关系安全受威胁时不照搬。",
+      "structure": "从父亲访问不同立场的人开始，讨论以好奇心理解、让观点随交流发展、寻找共同目的三个环节，最后回扣原场景。",
+      "published_display": null,
+      "fully_read_text": true,
+      "batch": 2,
+      "publisher_url": "https://www.ted.com/talks/julia_dhar_how_to_have_constructive_conversations?view=transcript",
+      "study": "可作为伴侣与团队谈话结构参考。可学区分理解对方和决定接下来怎么做。",
+      "five_gates": {
+        "source": "通过。公开 YouTube 索引的标题、讲者和 TED／TEDx／TED-Ed 发布标识与发布方作品页的同集主题及正文相符。",
+        "direction": "通过。明确可学习的受众场景和对应 Brain 方向。",
+        "reliable_answer": "待补证。已读同集原稿。健康或心理推论、跨人群适用性与具体数字需独立核查。",
+        "original_production": "待补证。仅存原创中文观察与公开入口。独立素材及制作和审核安排未判定。",
+        "ethics_and_risk": "研究用途通过。避免识别受众、临床建议、羞辱或疗效承诺，转制作需再评。"
+      }
+    },
+    {
+      "id": "YTR-20261229-01/B04",
+      "source_id": "PY_kd46RfVE",
+      "platform": "youtube",
+      "title": "Dare to disagree",
+      "title_zh": "敢于提出有建设性的异议",
+      "author": "Margaret Heffernan",
+      "channel": "TED",
+      "published_at": null,
+      "publication_limit": "未取得 YouTube 原生公历发布日期，不采用搜索相对日期",
+      "observed_at": "2026-12-29T03:11:25+08:00",
+      "format": "B｜专题演讲或访谈",
+      "topic": "关系｜异议与共同判断",
+      "source_url": "https://www.youtube.com/watch?v=PY_kd46RfVE",
+      "evidence_url": "https://www.ted.com/talks/margaret_heffernan_dare_to_disagree?view=transcript",
+      "reading_scope": "发布者 TED 英文同集逐字稿，自 00:03 起至最后时间段 12:25 的结尾。发布者页面标注片长 12:39。",
+      "duration_seconds": 759,
+      "duration_source": "发布者作品网页片长；YouTube 原生片长未回查",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-29/DR-20261229-01/youtube.md#b04",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "YouTube 原生页登录验证使本轮未取得该公开指标"
+        },
+        "likes": {
+          "value": null,
+          "reason": "YouTube 原生页登录验证使本轮未取得该公开指标"
+        },
+        "comments": {
+          "value": null,
+          "reason": "YouTube 原生页登录验证使本轮未取得该公开指标"
+        }
+      },
+      "performance": "待判断。无当次原生指标、同类可比值或相对播放。",
+      "comparable_baseline": null,
+      "grade": null,
+      "ip_fit": "适合团队复盘与合作决策。可学把检验观点与评判当事人分开。",
+      "current_goal": null,
+      "research_use": "仅学习观察",
+      "evidence_limit": "原片音画、受众构成、评论及来源文献未独立核验。讲座中的医疗案例是历史叙事，只借鉴协作结构。公共风险或护理决策须另核专业依据。",
+      "structure": "先讲流行病学研究者和统计伙伴怎样主动找反证，再接企业内员工提出安全疑虑，最后谈团队如何练习发言。",
+      "published_display": null,
+      "fully_read_text": true,
+      "batch": 2,
+      "publisher_url": "https://www.ted.com/talks/margaret_heffernan_dare_to_disagree?view=transcript",
+      "study": "适合团队复盘与合作决策。可学把检验观点与评判当事人分开。",
+      "five_gates": {
+        "source": "通过。公开 YouTube 索引的标题、讲者和 TED／TEDx／TED-Ed 发布标识与发布方作品页的同集主题及正文相符。",
+        "direction": "通过。明确可学习的受众场景和对应 Brain 方向。",
+        "reliable_answer": "待补证。已读同集原稿。健康或心理推论、跨人群适用性与具体数字需独立核查。",
+        "original_production": "待补证。仅存原创中文观察与公开入口。独立素材及制作和审核安排未判定。",
+        "ethics_and_risk": "研究用途通过。避免识别受众、临床建议、羞辱或疗效承诺，转制作需再评。"
+      }
+    },
+    {
+      "id": "YTR-20261229-01/B05",
+      "source_id": "dJIw-hljICY",
+      "platform": "youtube",
+      "title": "The wonder of weightlifting",
+      "title_zh": "女性力量训练的价值和常见顾虑",
+      "author": "Jaime Seeman",
+      "channel": "TED",
+      "published_at": null,
+      "publication_limit": "未取得 YouTube 原生公历发布日期，不采用搜索相对日期",
+      "observed_at": "2026-12-29T03:11:25+08:00",
+      "format": "B｜专题演讲或访谈",
+      "topic": "女性健康｜力量与身体形象",
+      "source_url": "https://www.youtube.com/watch?v=dJIw-hljICY",
+      "evidence_url": "https://www.ted.com/talks/jaime_seeman_the_wonder_of_weightlifting?view=transcript",
+      "reading_scope": "发布者 TED 英文同集逐字稿，自 00:04 起至最后时间段 10:17 的结尾。发布者页面标注片长 10:23。",
+      "duration_seconds": 623,
+      "duration_source": "发布者作品网页片长；YouTube 原生片长未回查",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-29/DR-20261229-01/youtube.md#b05",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "YouTube 原生页登录验证使本轮未取得该公开指标"
+        },
+        "likes": {
+          "value": null,
+          "reason": "YouTube 原生页登录验证使本轮未取得该公开指标"
+        },
+        "comments": {
+          "value": null,
+          "reason": "YouTube 原生页登录验证使本轮未取得该公开指标"
+        }
+      },
+      "performance": "待判断。无当次原生指标、同类可比值或相对播放。",
+      "comparable_baseline": null,
+      "grade": null,
+      "ip_fit": "与中年女性谈力量和身体功能贴近。可学从生活顾虑切入，再分清结构证据和经验。",
+      "current_goal": null,
+      "research_use": "仅学习观察",
+      "evidence_limit": "原片音画、受众构成、评论及来源文献未独立核验。讲者举例与统计仍须单独核验，不能据此保证疗效或对盆底情况给通用负重剂量。",
+      "structure": "用运动员经历及被外貌评价的反差起头，依次回应体型、入门难度与性别刻板印象，最后带到非器械入门例子。",
+      "published_display": null,
+      "fully_read_text": true,
+      "batch": 2,
+      "publisher_url": "https://www.ted.com/talks/jaime_seeman_the_wonder_of_weightlifting?view=transcript",
+      "study": "与中年女性谈力量和身体功能贴近。可学从生活顾虑切入，再分清结构证据和经验。",
+      "five_gates": {
+        "source": "通过。公开 YouTube 索引的标题、讲者和 TED／TEDx／TED-Ed 发布标识与发布方作品页的同集主题及正文相符。",
+        "direction": "通过。明确可学习的受众场景和对应 Brain 方向。",
+        "reliable_answer": "待补证。已读同集原稿。健康或心理推论、跨人群适用性与具体数字需独立核查。",
+        "original_production": "待补证。仅存原创中文观察与公开入口。独立素材及制作和审核安排未判定。",
+        "ethics_and_risk": "研究用途通过。避免识别受众、临床建议、羞辱或疗效承诺，转制作需再评。"
+      }
+    },
+    {
+      "id": "YTR-20261229-01/B06",
+      "source_id": "PrJAX-iQ-O4",
+      "platform": "youtube",
+      "title": "The cure for burnout (hint: it isn't self-care)",
+      "title_zh": "谈耗竭时为什么要看见相互支持",
+      "author": "Emily Nagoski、Amelia Nagoski",
+      "channel": "TED",
+      "published_at": null,
+      "publication_limit": "未取得 YouTube 原生公历发布日期，不采用搜索相对日期",
+      "observed_at": "2026-12-29T03:11:25+08:00",
+      "format": "B｜专题演讲或访谈",
+      "topic": "身心｜压力源与支持",
+      "source_url": "https://www.youtube.com/watch?v=PrJAX-iQ-O4",
+      "evidence_url": "https://www.ted.com/talks/emily_nagoski_and_amelia_nagoski_the_cure_for_burnout_hint_it_isn_t_self_care?view=transcript",
+      "reading_scope": "发布者 TED 英文同集逐字稿，自 00:05 起至最后时间段 18:11 的结尾。发布者页面标注片长 18:14。",
+      "duration_seconds": 1094,
+      "duration_source": "发布者作品网页片长；YouTube 原生片长未回查",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-29/DR-20261229-01/youtube.md#b06",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "YouTube 原生页登录验证使本轮未取得该公开指标"
+        },
+        "likes": {
+          "value": null,
+          "reason": "YouTube 原生页登录验证使本轮未取得该公开指标"
+        },
+        "comments": {
+          "value": null,
+          "reason": "YouTube 原生页登录验证使本轮未取得该公开指标"
+        }
+      },
+      "performance": "待判断。无当次原生指标、同类可比值或相对播放。",
+      "comparable_baseline": null,
+      "grade": null,
+      "ip_fit": "适合女性照护者与创业者。可学把自我觉察、外部负担与他人帮助放在同一叙事中。",
+      "current_goal": null,
+      "research_use": "仅学习观察",
+      "evidence_limit": "原片音画、受众构成、评论及来源文献未独立核验。是教育访谈。躯体症状、显著情绪和用力练习不能根据讲者故事自行判断或处置。",
+      "structure": "访谈从个人经历转入几个耗竭维度，借通勤讲压力源与身体体验的差异，再讨论如何向职场与家人要支持。",
+      "published_display": null,
+      "fully_read_text": true,
+      "batch": 2,
+      "publisher_url": "https://www.ted.com/talks/emily_nagoski_and_amelia_nagoski_the_cure_for_burnout_hint_it_isn_t_self_care?view=transcript",
+      "study": "适合女性照护者与创业者。可学把自我觉察、外部负担与他人帮助放在同一叙事中。",
+      "five_gates": {
+        "source": "通过。公开 YouTube 索引的标题、讲者和 TED／TEDx／TED-Ed 发布标识与发布方作品页的同集主题及正文相符。",
+        "direction": "通过。明确可学习的受众场景和对应 Brain 方向。",
+        "reliable_answer": "待补证。已读同集原稿。健康或心理推论、跨人群适用性与具体数字需独立核查。",
+        "original_production": "待补证。仅存原创中文观察与公开入口。独立素材及制作和审核安排未判定。",
+        "ethics_and_risk": "研究用途通过。避免识别受众、临床建议、羞辱或疗效承诺，转制作需再评。"
+      }
+    },
+    {
+      "id": "YTR-20261229-01/B07",
+      "source_id": "Jc97OeIpaEY",
+      "platform": "youtube",
+      "title": "The key to navigating change with confidence",
+      "title_zh": "在变化中怎样找到行动的抓手",
+      "author": "Kristy Ellmer",
+      "channel": "TED",
+      "published_at": null,
+      "publication_limit": "未取得 YouTube 原生公历发布日期，不采用搜索相对日期",
+      "observed_at": "2026-12-29T03:11:25+08:00",
+      "format": "B｜专题演讲或访谈",
+      "topic": "成长｜职业转变与承载能力",
+      "source_url": "https://www.youtube.com/watch?v=Jc97OeIpaEY",
+      "evidence_url": "https://www.ted.com/talks/kristy_ellmer_the_key_to_navigating_change_with_confidence?view=transcript",
+      "reading_scope": "发布者 TED 英文同集逐字稿，自 00:04 起至最后时间段 12:42 的结尾。发布者页面标注片长 12:47。",
+      "duration_seconds": 767,
+      "duration_source": "发布者作品网页片长；YouTube 原生片长未回查",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-29/DR-20261229-01/youtube.md#b07",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "YouTube 原生页登录验证使本轮未取得该公开指标"
+        },
+        "likes": {
+          "value": null,
+          "reason": "YouTube 原生页登录验证使本轮未取得该公开指标"
+        },
+        "comments": {
+          "value": null,
+          "reason": "YouTube 原生页登录验证使本轮未取得该公开指标"
+        }
+      },
+      "performance": "待判断。无当次原生指标、同类可比值或相对播放。",
+      "comparable_baseline": null,
+      "grade": null,
+      "ip_fit": "适合管理者或经历调整的女性。可学用资源与信心两条线拆解行动停滞。",
+      "current_goal": null,
+      "research_use": "仅学习观察",
+      "evidence_limit": "原片音画、受众构成、评论及来源文献未独立核验。案例有组织支持和资源前提。不能把裁员说成一定有利，也不适合作为心理测评。",
+      "structure": "先从组织裁员引出变化体验，提出用个人动机解释转变，后半段把承担变化的信心和实际时间、精力分开讨论。",
+      "published_display": null,
+      "fully_read_text": true,
+      "batch": 4,
+      "publisher_url": "https://www.ted.com/talks/kristy_ellmer_the_key_to_navigating_change_with_confidence?view=transcript",
+      "study": "适合管理者或经历调整的女性。可学用资源与信心两条线拆解行动停滞。",
+      "five_gates": {
+        "source": "通过。公开 YouTube 索引的标题、讲者和 TED／TEDx／TED-Ed 发布标识与发布方作品页的同集主题及正文相符。",
+        "direction": "通过。明确可学习的受众场景和对应 Brain 方向。",
+        "reliable_answer": "待补证。已读同集原稿。健康或心理推论、跨人群适用性与具体数字需独立核查。",
+        "original_production": "待补证。仅存原创中文观察与公开入口。独立素材及制作和审核安排未判定。",
+        "ethics_and_risk": "研究用途通过。避免识别受众、临床建议、羞辱或疗效承诺，转制作需再评。"
+      }
+    }
+  ],
+  "scope": "供现有 08:00 Chat 读取的后台研究快照"
+}
