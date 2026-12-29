@@ -1,0 +1,1186 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-30",
+  "run_id": "DR-20261230-01",
+  "status": "partial",
+  "observed_at": "2026-12-30T03:07:02+08:00",
+  "rule_ref": "054101c0b77999f3e91b77c4fb8c970c0501c780",
+  "scope": "供现有 08:00 Chat 读取的后台研究快照",
+  "current_goal": null,
+  "manifest": "澜心内容Brain/Content/研究资料/每日研究/2026-12-30/DR-20261230-01/manifest.json",
+  "receipt": "澜心内容Brain/Content/研究资料/每日研究/2026-12-30/DR-20261230-01/receipt.md",
+  "reports": {
+    "xiaohongshu": "澜心内容Brain/Content/研究资料/每日研究/2026-12-30/DR-20261230-01/xiaohongshu.md",
+    "youtube": "澜心内容Brain/Content/研究资料/每日研究/2026-12-30/DR-20261230-01/youtube.md"
+  },
+  "platforms": {
+    "xiaohongshu": {
+      "status": "not_completed",
+      "report": "澜心内容Brain/Content/研究资料/每日研究/2026-12-30/DR-20261230-01/xiaohongshu.md",
+      "reason": "小红书官方入口跳转至 RED 官方区域站。无可复用的登录，搜索要求登录。一次公开详情仅有题目和标签，视频正文未核读。另一次详情打开超时，标签恢复后可看分类。",
+      "discovered": 56,
+      "discovered_unique": 56,
+      "attempted": 2,
+      "collected": 1,
+      "deduplicated": 56,
+      "after_history_dedup": 56,
+      "full_read": 0,
+      "full_read_effective": 0,
+      "effective": 0,
+      "graded": 0,
+      "gap": 20,
+      "grade_coverage": null,
+      "metric_coverage": null,
+      "elapsed_seconds": null,
+      "elapsed_window": "约 02:58–03:05，北京时间，含与另一平台交错操作"
+    },
+    "youtube": {
+      "status": "complete",
+      "report": "澜心内容Brain/Content/研究资料/每日研究/2026-12-30/DR-20261230-01/youtube.md",
+      "reason": "原生公开 YouTube 逐字稿核读 20 条。19 条读取到点赞、19 条读取到评论计数，20 条读取到播放量。可比基线未建立。",
+      "discovered": 40,
+      "discovered_unique": 40,
+      "attempted": 23,
+      "navigation_attempts": 24,
+      "collected": 22,
+      "deduplicated": 40,
+      "after_history_dedup": 35,
+      "full_read": 20,
+      "full_read_effective": 20,
+      "effective": 20,
+      "graded": 0,
+      "gap": 0,
+      "grade_coverage": 0,
+      "metric_coverage": {
+        "views": 20,
+        "likes": 19,
+        "comments": 19
+      },
+      "elapsed_seconds": null,
+      "elapsed_window": "约 02:58–03:05，北京时间，含与另一平台交错操作",
+      "archive_history_ids": [
+        "v-t1Z5-oPtU",
+        "lV-Gyx5LxPk",
+        "PJprXsSvdag",
+        "Zb9L4XQNwPw",
+        "PrJAX-iQ-O4"
+      ],
+      "exclusions": [
+        {
+          "id": "-o6GEpJ5870",
+          "reason": "云端工具超时，未取得逐字稿"
+        },
+        {
+          "id": "xBxi8HBrNVA",
+          "reason": "已调出逐字稿，未进行全文核读"
+        },
+        {
+          "id": "Oht0-qKeUGE",
+          "reason": "已调出逐字稿，未进行全文核读"
+        },
+        {
+          "id": "BEK9f5EdKTI",
+          "reason": "索引所示另一账号发布的同讲者同标题作品，候选中不重复算"
+        }
+      ]
+    }
+  },
+  "candidates": [
+    {
+      "id": "YTR-20261230-01/A01",
+      "source_id": "zyVxM-gTvXI",
+      "platform": "youtube",
+      "title": "How to relax your pelvic floor to reduce pelvic pain my Physio SA Adelaide Womens Physiotherapist",
+      "title_zh": "盆底放松与盆腔不适教育",
+      "author": "myPhysioSA Adelaide",
+      "published_at": "2016-01-10",
+      "observed_at": "2026-12-30T03:07:02+08:00",
+      "format": "A 普通视频",
+      "topic": "身体｜盆底放松",
+      "batch": 1,
+      "source_url": "https://www.youtube.com/watch?v=zyVxM-gTvXI",
+      "evidence_url": "https://www.youtube.com/watch?v=zyVxM-gTvXI",
+      "reading_scope": "YouTube 原生逐字稿（英文，轨道生成方式未单独核明），0:06 至 5:02 最后一段及其句尾。作品时长 5:17。未以音画复验逐字稿。",
+      "fully_read_text": true,
+      "duration_seconds": 317,
+      "duration_source": "原生作品播放器片长",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-30/DR-20261230-01/youtube.md#a01",
+      "metrics": {
+        "views": {
+          "value": 60675,
+          "source": "原生作品展开说明区",
+          "observed_at": "2026-12-30T03:07:02+08:00",
+          "precision": "页面公开整数"
+        },
+        "likes": {
+          "value": 531,
+          "source": "原生点赞键公开计数",
+          "observed_at": "2026-12-30T03:07:02+08:00",
+          "precision": "页面公开整数"
+        },
+        "comments": {
+          "value": 22,
+          "source": "原生评论区标题计数",
+          "observed_at": "2026-12-30T03:07:02+08:00",
+          "precision": "页面公开整数"
+        }
+      },
+      "performance": "有数据，未分级。无同频道、同形式且发布年龄相近的可比基线。",
+      "comparable_baseline": null,
+      "grade": null,
+      "ip_fit": "适配难以分辨哪里在用力的女性。可学部位图、感觉提示和专业求助的衔接。",
+      "structure": "先解释盆底位置和紧张体验，再以呼吸和从上到下的身体察觉组织教学，最后提醒专业支持。",
+      "evidence_limit": "这份旧视频研究结构，盆痛成因和动作适应证须另核。",
+      "current_goal": null,
+      "research_use": "仅学习观察",
+      "five_gates": {
+        "source": "通过。原生作品页、发布频道、字幕和时间范围可回查。",
+        "direction": "通过。对应 Brain 方向和已具体描述的受众情境。",
+        "reliable_answer": "待补证。正文可读，专业、统计及跨人群主张未作独立核证。",
+        "original_production": "待补证。仅学结构与语言，素材、改编权和制作需另核。",
+        "ethics_and_risk": "研究使用通过。避免用户识别、诊断、疗效宣称与逐字搬用。"
+      }
+    },
+    {
+      "id": "YTR-20261230-01/A02",
+      "source_id": "bhPfuWLgNbs",
+      "platform": "youtube",
+      "title": "Pelvic Release For Tight Pelvic Floor Relief | Physio Guided",
+      "title_zh": "盆底与髋周放松教学",
+      "author": "Michelle Kenway",
+      "published_at": "2024-06-30",
+      "observed_at": "2026-12-30T03:07:02+08:00",
+      "format": "A 普通视频",
+      "topic": "身体｜盆底及髋部",
+      "batch": 1,
+      "source_url": "https://www.youtube.com/watch?v=bhPfuWLgNbs",
+      "evidence_url": "https://www.youtube.com/watch?v=bhPfuWLgNbs",
+      "reading_scope": "YouTube 原生逐字稿（英文，轨道生成方式未单独核明），0:00 至 8:13 最后一段及其句尾。作品时长 8:32。未以音画复验逐字稿。",
+      "fully_read_text": true,
+      "duration_seconds": 512,
+      "duration_source": "原生作品播放器片长",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-30/DR-20261230-01/youtube.md#a02",
+      "metrics": {
+        "views": {
+          "value": 105130,
+          "source": "原生作品展开说明区",
+          "observed_at": "2026-12-30T03:07:02+08:00",
+          "precision": "页面公开整数"
+        },
+        "likes": {
+          "value": 2097,
+          "source": "原生点赞键公开计数",
+          "observed_at": "2026-12-30T03:07:02+08:00",
+          "precision": "页面公开整数"
+        },
+        "comments": {
+          "value": 95,
+          "source": "原生评论区标题计数",
+          "observed_at": "2026-12-30T03:07:02+08:00",
+          "precision": "页面公开整数"
+        }
+      },
+      "performance": "有数据，未分级。无同频道、同形式且发布年龄相近的可比基线。",
+      "comparable_baseline": null,
+      "grade": null,
+      "ip_fit": "适配总以为练习必须做到位的人。可研究每个段落同时展示退阶的写法。",
+      "structure": "从舒适范围开场，把呼吸提示贯穿跪姿、俯卧和仰卧的不同段落，在每段说明支持或简化选项。",
+      "evidence_limit": "字幕无法验证动作画面，疼痛、动作组合和负荷不可由此直接指导。",
+      "current_goal": null,
+      "research_use": "仅学习观察",
+      "five_gates": {
+        "source": "通过。原生作品页、发布频道、字幕和时间范围可回查。",
+        "direction": "通过。对应 Brain 方向和已具体描述的受众情境。",
+        "reliable_answer": "待补证。正文可读，专业、统计及跨人群主张未作独立核证。",
+        "original_production": "待补证。仅学结构与语言，素材、改编权和制作需另核。",
+        "ethics_and_risk": "研究使用通过。避免用户识别、诊断、疗效宣称与逐字搬用。"
+      }
+    },
+    {
+      "id": "YTR-20261230-01/A03",
+      "source_id": "1LFjSrBEx7s",
+      "platform": "youtube",
+      "title": "Pelvic Stretches For Easing Pelvic Floor Muscle Tightness | Physio Guided Routine",
+      "title_zh": "给初学者的盆底伸展教学",
+      "author": "Michelle Kenway",
+      "published_at": "2023-06-17",
+      "observed_at": "2026-12-30T03:07:02+08:00",
+      "format": "A 普通视频",
+      "topic": "身体｜初学者的动作学习",
+      "batch": 1,
+      "source_url": "https://www.youtube.com/watch?v=1LFjSrBEx7s",
+      "evidence_url": "https://www.youtube.com/watch?v=1LFjSrBEx7s",
+      "reading_scope": "YouTube 原生逐字稿（英文，轨道生成方式未单独核明），0:00 至 8:30 最后一段及其句尾。作品时长 8:48。未以音画复验逐字稿。",
+      "fully_read_text": true,
+      "duration_seconds": 528,
+      "duration_source": "原生作品播放器片长",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-30/DR-20261230-01/youtube.md#a03",
+      "metrics": {
+        "views": {
+          "value": 482392,
+          "source": "原生作品展开说明区",
+          "observed_at": "2026-12-30T03:07:02+08:00",
+          "precision": "页面公开整数"
+        },
+        "likes": {
+          "value": 9212,
+          "source": "原生点赞键公开计数",
+          "observed_at": "2026-12-30T03:07:02+08:00",
+          "precision": "页面公开整数"
+        },
+        "comments": {
+          "value": 280,
+          "source": "原生评论区标题计数",
+          "observed_at": "2026-12-30T03:07:02+08:00",
+          "precision": "页面公开整数"
+        }
+      },
+      "performance": "有数据，未分级。无同频道、同形式且发布年龄相近的可比基线。",
+      "comparable_baseline": null,
+      "grade": null,
+      "ip_fit": "可学开头与结尾用同一姿势帮助比较感觉，适配担心做错的初学者。",
+      "structure": "由有支撑的起始位进入呼吸，再依序讲三个伸展场景，结尾回到原来的放松位并观察个体反应。",
+      "evidence_limit": "与同频道其他作品内容相近，开头、动作组合和回环结构独立。具体方式需专业审核。",
+      "current_goal": null,
+      "research_use": "仅学习观察",
+      "five_gates": {
+        "source": "通过。原生作品页、发布频道、字幕和时间范围可回查。",
+        "direction": "通过。对应 Brain 方向和已具体描述的受众情境。",
+        "reliable_answer": "待补证。正文可读，专业、统计及跨人群主张未作独立核证。",
+        "original_production": "待补证。仅学结构与语言，素材、改编权和制作需另核。",
+        "ethics_and_risk": "研究使用通过。避免用户识别、诊断、疗效宣称与逐字搬用。"
+      }
+    },
+    {
+      "id": "YTR-20261230-01/A04",
+      "source_id": "Auca88tmUu8",
+      "platform": "youtube",
+      "title": "Pelvic Floor Relaxation Exercises for Pelvic Pain",
+      "title_zh": "用三个层次说明盆底放松",
+      "author": "Michelle Kenway",
+      "published_at": "2014-12-03",
+      "observed_at": "2026-12-30T03:07:02+08:00",
+      "format": "A 普通视频",
+      "topic": "身体｜觉察与放松",
+      "batch": 1,
+      "source_url": "https://www.youtube.com/watch?v=Auca88tmUu8",
+      "evidence_url": "https://www.youtube.com/watch?v=Auca88tmUu8",
+      "reading_scope": "YouTube 原生逐字稿（英文，轨道生成方式未单独核明），0:00 至 5:28 最后一段及其句尾。作品时长 5:57。未以音画复验逐字稿。",
+      "fully_read_text": true,
+      "duration_seconds": 357,
+      "duration_source": "原生作品播放器片长",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-30/DR-20261230-01/youtube.md#a04",
+      "metrics": {
+        "views": {
+          "value": 373916,
+          "source": "原生作品展开说明区",
+          "observed_at": "2026-12-30T03:07:02+08:00",
+          "precision": "页面公开整数"
+        },
+        "likes": {
+          "value": 3775,
+          "source": "原生点赞键公开计数",
+          "observed_at": "2026-12-30T03:07:02+08:00",
+          "precision": "页面公开整数"
+        },
+        "comments": {
+          "value": 179,
+          "source": "原生评论区标题计数",
+          "observed_at": "2026-12-30T03:07:02+08:00",
+          "precision": "页面公开整数"
+        }
+      },
+      "performance": "有数据，未分级。无同频道、同形式且发布年龄相近的可比基线。",
+      "comparable_baseline": null,
+      "grade": null,
+      "ip_fit": "可学把看不见的感觉拆成由外到内的提示。",
+      "structure": "按呼吸、腹壁和盆底局部觉察三个层次讲解，结尾重新复述顺序。",
+      "evidence_limit": "旧视频的自动转写有术语错误，练习及适用对象需按专业资料复核。",
+      "current_goal": null,
+      "research_use": "仅学习观察",
+      "five_gates": {
+        "source": "通过。原生作品页、发布频道、字幕和时间范围可回查。",
+        "direction": "通过。对应 Brain 方向和已具体描述的受众情境。",
+        "reliable_answer": "待补证。正文可读，专业、统计及跨人群主张未作独立核证。",
+        "original_production": "待补证。仅学结构与语言，素材、改编权和制作需另核。",
+        "ethics_and_risk": "研究使用通过。避免用户识别、诊断、疗效宣称与逐字搬用。"
+      }
+    },
+    {
+      "id": "YTR-20261230-01/B01",
+      "source_id": "uFcm6Wbqv_g",
+      "platform": "youtube",
+      "title": "Pelvic floor exercises to help with bowel problems | UHL NHS Trust",
+      "title_zh": "从排便问题理解盆底功能",
+      "author": "Leicester's Hospitals",
+      "published_at": "2024-03-19",
+      "observed_at": "2026-12-30T03:07:02+08:00",
+      "format": "B 专题长视频",
+      "topic": "身体｜功能与排便",
+      "batch": 1,
+      "source_url": "https://www.youtube.com/watch?v=uFcm6Wbqv_g",
+      "evidence_url": "https://www.youtube.com/watch?v=uFcm6Wbqv_g",
+      "reading_scope": "YouTube 原生逐字稿（英文，轨道生成方式未单独核明），0:01 至 12:07 最后一段及其句尾。作品时长 12:09。未以音画复验逐字稿。",
+      "fully_read_text": true,
+      "duration_seconds": 729,
+      "duration_source": "原生作品播放器片长",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-30/DR-20261230-01/youtube.md#b01",
+      "metrics": {
+        "views": {
+          "value": 48371,
+          "source": "原生作品展开说明区",
+          "observed_at": "2026-12-30T03:07:02+08:00",
+          "precision": "页面公开整数"
+        },
+        "likes": {
+          "value": 349,
+          "source": "原生点赞键公开计数",
+          "observed_at": "2026-12-30T03:07:02+08:00",
+          "precision": "页面公开整数"
+        },
+        "comments": {
+          "value": 2,
+          "source": "原生评论区标题计数",
+          "observed_at": "2026-12-30T03:07:02+08:00",
+          "precision": "页面公开整数"
+        }
+      },
+      "performance": "有数据，未分级。无同频道、同形式且发布年龄相近的可比基线。",
+      "comparable_baseline": null,
+      "grade": null,
+      "ip_fit": "可学从一个具体功能问题进入身体教育，以及给判断不确定的人留专业入口。",
+      "structure": "由解剖图进入可控与不可控肌群，再讨论用力反馈、动作进阶与何时回到门诊。",
+      "evidence_limit": "医院患者教育有适用对象和医疗服务语境。训练剂量及反馈方式不直接转用。",
+      "current_goal": null,
+      "research_use": "仅学习观察",
+      "five_gates": {
+        "source": "通过。原生作品页、发布频道、字幕和时间范围可回查。",
+        "direction": "通过。对应 Brain 方向和已具体描述的受众情境。",
+        "reliable_answer": "待补证。正文可读，专业、统计及跨人群主张未作独立核证。",
+        "original_production": "待补证。仅学结构与语言，素材、改编权和制作需另核。",
+        "ethics_and_risk": "研究使用通过。避免用户识别、诊断、疗效宣称与逐字搬用。"
+      }
+    },
+    {
+      "id": "YTR-20261230-01/A05",
+      "source_id": "af-356SbCkY",
+      "platform": "youtube",
+      "title": "What Is Menopause?",
+      "title_zh": "什么是绝经",
+      "author": "National Institute on Aging",
+      "published_at": "2022-05-07",
+      "observed_at": "2026-12-30T03:07:02+08:00",
+      "format": "A 普通视频",
+      "topic": "女性健康｜围绝经基础",
+      "batch": 2,
+      "source_url": "https://www.youtube.com/watch?v=af-356SbCkY",
+      "evidence_url": "https://www.youtube.com/watch?v=af-356SbCkY",
+      "reading_scope": "YouTube 原生逐字稿（英文，轨道生成方式未单独核明），0:00 至 1:25 最后一段及其句尾。作品时长 1:34。未以音画复验逐字稿。",
+      "fully_read_text": true,
+      "duration_seconds": 94,
+      "duration_source": "原生作品播放器片长",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-30/DR-20261230-01/youtube.md#a05",
+      "metrics": {
+        "views": {
+          "value": 203078,
+          "source": "原生作品展开说明区",
+          "observed_at": "2026-12-30T03:07:02+08:00",
+          "precision": "页面公开整数"
+        },
+        "likes": {
+          "value": 857,
+          "source": "原生点赞键公开计数",
+          "observed_at": "2026-12-30T03:07:02+08:00",
+          "precision": "页面公开整数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "未读到公开评论计数"
+        }
+      },
+      "performance": "有数据，未分级。无同频道、同形式且发布年龄相近的可比基线。",
+      "comparable_baseline": null,
+      "grade": null,
+      "ip_fit": "适配需要把几个常用术语先分清的受众。可学一人一问配一条时间线。",
+      "structure": "以一位女性察觉身体变化起头，按时间线区分围绝经过渡与绝经后的阶段，最后说明个体差异和询问医生。",
+      "evidence_limit": "时长和年龄范围是来源的人群概述，不当作个体判断。",
+      "current_goal": null,
+      "research_use": "仅学习观察",
+      "five_gates": {
+        "source": "通过。原生作品页、发布频道、字幕和时间范围可回查。",
+        "direction": "通过。对应 Brain 方向和已具体描述的受众情境。",
+        "reliable_answer": "待补证。正文可读，专业、统计及跨人群主张未作独立核证。",
+        "original_production": "待补证。仅学结构与语言，素材、改编权和制作需另核。",
+        "ethics_and_risk": "研究使用通过。避免用户识别、诊断、疗效宣称与逐字搬用。"
+      }
+    },
+    {
+      "id": "YTR-20261230-01/A06",
+      "source_id": "EleAr7VCAPw",
+      "platform": "youtube",
+      "title": "Defining Perimenopause",
+      "title_zh": "怎样理解围绝经过渡",
+      "author": "University of California Television (UCTV)",
+      "published_at": "2026-04-28",
+      "observed_at": "2026-12-30T03:07:02+08:00",
+      "format": "A 普通视频",
+      "topic": "女性健康｜围绝经访谈",
+      "batch": 2,
+      "source_url": "https://www.youtube.com/watch?v=EleAr7VCAPw",
+      "evidence_url": "https://www.youtube.com/watch?v=EleAr7VCAPw",
+      "reading_scope": "YouTube 原生逐字稿（英文，轨道生成方式未单独核明），0:07 至 4:42 最后一段及其句尾。作品时长 5:04。未以音画复验逐字稿。",
+      "fully_read_text": true,
+      "duration_seconds": 304,
+      "duration_source": "原生作品播放器片长",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-30/DR-20261230-01/youtube.md#a06",
+      "metrics": {
+        "views": {
+          "value": 553,
+          "source": "原生作品展开说明区",
+          "observed_at": "2026-12-30T03:07:02+08:00",
+          "precision": "页面公开整数"
+        },
+        "likes": {
+          "value": 14,
+          "source": "原生点赞键公开计数",
+          "observed_at": "2026-12-30T03:07:02+08:00",
+          "precision": "页面公开整数"
+        },
+        "comments": {
+          "value": 0,
+          "source": "原生评论区标题计数",
+          "observed_at": "2026-12-30T03:07:02+08:00",
+          "precision": "页面公开整数"
+        }
+      },
+      "performance": "有数据，未分级。无同频道、同形式且发布年龄相近的可比基线。",
+      "comparable_baseline": null,
+      "grade": null,
+      "ip_fit": "适配准备与专业人员对话的女性。可学以就诊时会说的语言组织采访。",
+      "structure": "主持人依次追问定义、常见困扰、整体健康和末尾提醒。受访者把症状差异和个体化决策放在同一条线。",
+      "evidence_limit": "文稿含用药和避孕讨论，均需另核适用条件和专业证据。",
+      "current_goal": null,
+      "research_use": "仅学习观察",
+      "five_gates": {
+        "source": "通过。原生作品页、发布频道、字幕和时间范围可回查。",
+        "direction": "通过。对应 Brain 方向和已具体描述的受众情境。",
+        "reliable_answer": "待补证。正文可读，专业、统计及跨人群主张未作独立核证。",
+        "original_production": "待补证。仅学结构与语言，素材、改编权和制作需另核。",
+        "ethics_and_risk": "研究使用通过。避免用户识别、诊断、疗效宣称与逐字搬用。"
+      }
+    },
+    {
+      "id": "YTR-20261230-01/A07",
+      "source_id": "WKNKh5uGGIQ",
+      "platform": "youtube",
+      "title": "Perimenopause and Menopause: What you need to know",
+      "title_zh": "一分钟区分围绝经与绝经",
+      "author": "KaleidaHealth",
+      "published_at": "2026-11-05",
+      "observed_at": "2026-12-30T03:07:02+08:00",
+      "format": "A 普通视频",
+      "topic": "女性健康｜围绝经与情绪",
+      "batch": 2,
+      "source_url": "https://www.youtube.com/watch?v=WKNKh5uGGIQ",
+      "evidence_url": "https://www.youtube.com/watch?v=WKNKh5uGGIQ",
+      "reading_scope": "YouTube 原生逐字稿（英文，轨道生成方式未单独核明），0:00 至 0:52 最后一段及其句尾。作品时长 1:00。未以音画复验逐字稿。",
+      "fully_read_text": true,
+      "duration_seconds": 60,
+      "duration_source": "原生作品播放器片长",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-30/DR-20261230-01/youtube.md#a07",
+      "metrics": {
+        "views": {
+          "value": 17,
+          "source": "原生作品展开说明区",
+          "observed_at": "2026-12-30T03:07:02+08:00",
+          "precision": "页面公开整数"
+        },
+        "likes": {
+          "value": 1,
+          "source": "原生点赞键公开计数",
+          "observed_at": "2026-12-30T03:07:02+08:00",
+          "precision": "页面公开整数"
+        },
+        "comments": {
+          "value": 0,
+          "source": "原生评论区标题计数",
+          "observed_at": "2026-12-30T03:07:02+08:00",
+          "precision": "页面公开整数"
+        }
+      },
+      "performance": "有数据，未分级。无同频道、同形式且发布年龄相近的可比基线。",
+      "comparable_baseline": null,
+      "grade": null,
+      "ip_fit": "适配碎片时间科普。可学在一个定义之后保留心理和身体并列的小节。",
+      "structure": "极短篇幅里依次讲阶段、表现差异、心理健康与持续妇科照护，全文在健康服务场景收尾。",
+      "evidence_limit": "机构短内容篇幅有限，症状、激素或检查建议均不直接采用。",
+      "current_goal": null,
+      "research_use": "仅学习观察",
+      "five_gates": {
+        "source": "通过。原生作品页、发布频道、字幕和时间范围可回查。",
+        "direction": "通过。对应 Brain 方向和已具体描述的受众情境。",
+        "reliable_answer": "待补证。正文可读，专业、统计及跨人群主张未作独立核证。",
+        "original_production": "待补证。仅学结构与语言，素材、改编权和制作需另核。",
+        "ethics_and_risk": "研究使用通过。避免用户识别、诊断、疗效宣称与逐字搬用。"
+      }
+    },
+    {
+      "id": "YTR-20261230-01/A08",
+      "source_id": "8q57K4sAqJ0",
+      "platform": "youtube",
+      "title": "Perimenopause Explained: Symptoms, Hormones and What Actually Helps",
+      "title_zh": "围绝经的症状时间线与常见误区",
+      "author": "UNBIASED",
+      "published_at": "2026-12-24",
+      "observed_at": "2026-12-30T03:07:02+08:00",
+      "format": "A 普通视频",
+      "topic": "女性健康｜科普表达",
+      "batch": 2,
+      "source_url": "https://www.youtube.com/watch?v=8q57K4sAqJ0",
+      "evidence_url": "https://www.youtube.com/watch?v=8q57K4sAqJ0",
+      "reading_scope": "YouTube 原生逐字稿（英文，轨道生成方式未单独核明），0:00 至 8:22 最后一段及其句尾。作品时长 8:31。未以音画复验逐字稿。",
+      "fully_read_text": true,
+      "duration_seconds": 511,
+      "duration_source": "原生作品播放器片长",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-30/DR-20261230-01/youtube.md#a08",
+      "metrics": {
+        "views": {
+          "value": 12,
+          "source": "原生作品展开说明区",
+          "observed_at": "2026-12-30T03:07:02+08:00",
+          "precision": "页面公开整数"
+        },
+        "likes": {
+          "value": null,
+          "reason": "点赞键未提供数字"
+        },
+        "comments": {
+          "value": 1,
+          "source": "原生评论区标题计数",
+          "observed_at": "2026-12-30T03:07:02+08:00",
+          "precision": "页面公开整数"
+        }
+      },
+      "performance": "有数据，未分级。无同频道、同形式且发布年龄相近的可比基线。",
+      "comparable_baseline": null,
+      "grade": null,
+      "ip_fit": "仅学习互动问答及视觉信息组织。适配习惯先说表现再做专业核查的内容。",
+      "structure": "先用问答找时间概念误解，接着用时间轴、情景和症状图，最后切到鉴别、求助和证据局限。",
+      "evidence_limit": "作品明确为 AI 旁白。涉及筛查、用药和医学主张不采信，不能用作专业结论。",
+      "current_goal": null,
+      "research_use": "仅学习观察",
+      "five_gates": {
+        "source": "通过。原生作品页、发布频道、字幕和时间范围可回查。",
+        "direction": "通过。对应 Brain 方向和已具体描述的受众情境。",
+        "reliable_answer": "待补证。正文可读，专业、统计及跨人群主张未作独立核证。",
+        "original_production": "待补证。仅学结构与语言，素材、改编权和制作需另核。",
+        "ethics_and_risk": "研究使用通过。避免用户识别、诊断、疗效宣称与逐字搬用。"
+      }
+    },
+    {
+      "id": "YTR-20261230-01/A09",
+      "source_id": "GrJxl6F0D2E",
+      "platform": "youtube",
+      "title": "How Women Over 40 Should Workout for Best Results & Injury Prevention | Dr. Stacy Sims w Mel Robbins",
+      "title_zh": "40 岁之后的力量练习与入门",
+      "author": "Dr. Stacy Sims Official",
+      "published_at": "2025-06-04",
+      "observed_at": "2026-12-30T03:07:02+08:00",
+      "format": "A 普通视频",
+      "topic": "身体｜女性力量训练",
+      "batch": 3,
+      "source_url": "https://www.youtube.com/watch?v=GrJxl6F0D2E",
+      "evidence_url": "https://www.youtube.com/watch?v=GrJxl6F0D2E",
+      "reading_scope": "YouTube 原生逐字稿（英文，轨道生成方式未单独核明），0:00 至 6:04 最后一段及其句尾。作品时长 6:19。未以音画复验逐字稿。",
+      "fully_read_text": true,
+      "duration_seconds": 379,
+      "duration_source": "原生作品播放器片长",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-30/DR-20261230-01/youtube.md#a09",
+      "metrics": {
+        "views": {
+          "value": 1231339,
+          "source": "原生作品展开说明区",
+          "observed_at": "2026-12-30T03:07:02+08:00",
+          "precision": "页面公开整数"
+        },
+        "likes": {
+          "value": 16837,
+          "source": "原生点赞键公开计数",
+          "observed_at": "2026-12-30T03:07:02+08:00",
+          "precision": "页面公开整数"
+        },
+        "comments": {
+          "value": 1019,
+          "source": "原生评论区标题计数",
+          "observed_at": "2026-12-30T03:07:02+08:00",
+          "precision": "页面公开整数"
+        }
+      },
+      "performance": "有数据，未分级。无同频道、同形式且发布年龄相近的可比基线。",
+      "comparable_baseline": null,
+      "grade": null,
+      "ip_fit": "适合研究从外观转向日常能力的对话。可学先回答新手顾虑再解释训练。",
+      "structure": "年龄段提问引入阻力训练，接着用对话区分动作学习与负重，再转到器械选择和日常功能。",
+      "evidence_limit": "这是发布者发布的访谈片段。年龄分界、训练强度和受伤风险的具体说法需另核。",
+      "current_goal": null,
+      "research_use": "仅学习观察",
+      "five_gates": {
+        "source": "通过。原生作品页、发布频道、字幕和时间范围可回查。",
+        "direction": "通过。对应 Brain 方向和已具体描述的受众情境。",
+        "reliable_answer": "待补证。正文可读，专业、统计及跨人群主张未作独立核证。",
+        "original_production": "待补证。仅学结构与语言，素材、改编权和制作需另核。",
+        "ethics_and_risk": "研究使用通过。避免用户识别、诊断、疗效宣称与逐字搬用。"
+      }
+    },
+    {
+      "id": "YTR-20261230-01/B02",
+      "source_id": "rtsHUeKnkC8",
+      "platform": "youtube",
+      "title": "Good boundaries free you | Sarri Gilman | TEDxSnoIsleLibraries",
+      "title_zh": "好界限怎样帮助人作决定",
+      "author": "TEDx Talks",
+      "published_at": "2015-12-18",
+      "observed_at": "2026-12-30T03:07:02+08:00",
+      "format": "B 专题长视频",
+      "topic": "关系｜拒绝与照护",
+      "batch": 4,
+      "source_url": "https://www.youtube.com/watch?v=rtsHUeKnkC8",
+      "evidence_url": "https://www.youtube.com/watch?v=rtsHUeKnkC8",
+      "reading_scope": "YouTube 原生逐字稿（英文字幕开头署名人工转写、审校，轨道菜单未另核），0:00 至 15:38 最后一段及其句尾。作品时长 15:55。未以音画复验逐字稿。",
+      "fully_read_text": true,
+      "duration_seconds": 955,
+      "duration_source": "原生作品播放器片长",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-30/DR-20261230-01/youtube.md#b02",
+      "metrics": {
+        "views": {
+          "value": 1718739,
+          "source": "原生作品展开说明区",
+          "observed_at": "2026-12-30T03:07:02+08:00",
+          "precision": "页面公开整数"
+        },
+        "likes": {
+          "value": 32094,
+          "source": "原生点赞键公开计数",
+          "observed_at": "2026-12-30T03:07:02+08:00",
+          "precision": "页面公开整数"
+        },
+        "comments": {
+          "value": 896,
+          "source": "原生评论区标题计数",
+          "observed_at": "2026-12-30T03:07:02+08:00",
+          "precision": "页面公开整数"
+        }
+      },
+      "performance": "有数据，未分级。无同频道、同形式且发布年龄相近的可比基线。",
+      "comparable_baseline": null,
+      "grade": null,
+      "ip_fit": "适配照护者和管理者。可学让一个反复出现的问题贯穿多个生命场景。",
+      "structure": "由答应和拒绝引入，再写家庭关系、职业转向和照护责任，末尾把自我照顾、外部支持和承担范围合起来。",
+      "evidence_limit": "演讲为个人经验和观点，数字未独立核查。关系安全情形不可照搬。",
+      "current_goal": null,
+      "research_use": "仅学习观察",
+      "five_gates": {
+        "source": "通过。原生作品页、发布频道、字幕和时间范围可回查。",
+        "direction": "通过。对应 Brain 方向和已具体描述的受众情境。",
+        "reliable_answer": "待补证。正文可读，专业、统计及跨人群主张未作独立核证。",
+        "original_production": "待补证。仅学结构与语言，素材、改编权和制作需另核。",
+        "ethics_and_risk": "研究使用通过。避免用户识别、诊断、疗效宣称与逐字搬用。"
+      }
+    },
+    {
+      "id": "YTR-20261230-01/A10",
+      "source_id": "XAap_uMPbGY",
+      "platform": "youtube",
+      "title": "What are Healthy Boundaries?",
+      "title_zh": "怎样理解健康的关系界限",
+      "author": "Therapist Aid",
+      "published_at": "2024-12-11",
+      "observed_at": "2026-12-30T03:07:02+08:00",
+      "format": "A 普通视频",
+      "topic": "关系｜开放与保护",
+      "batch": 4,
+      "source_url": "https://www.youtube.com/watch?v=XAap_uMPbGY",
+      "evidence_url": "https://www.youtube.com/watch?v=XAap_uMPbGY",
+      "reading_scope": "YouTube 原生逐字稿（英文，轨道生成方式未单独核明），0:00 至 6:00 最后一段及其句尾。作品时长 6:12。未以音画复验逐字稿。",
+      "fully_read_text": true,
+      "duration_seconds": 372,
+      "duration_source": "原生作品播放器片长",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-30/DR-20261230-01/youtube.md#a10",
+      "metrics": {
+        "views": {
+          "value": 102743,
+          "source": "原生作品展开说明区",
+          "observed_at": "2026-12-30T03:07:02+08:00",
+          "precision": "页面公开整数"
+        },
+        "likes": {
+          "value": 591,
+          "source": "原生点赞键公开计数",
+          "observed_at": "2026-12-30T03:07:02+08:00",
+          "precision": "页面公开整数"
+        },
+        "comments": {
+          "value": 23,
+          "source": "原生评论区标题计数",
+          "observed_at": "2026-12-30T03:07:02+08:00",
+          "precision": "页面公开整数"
+        }
+      },
+      "performance": "有数据，未分级。无同频道、同形式且发布年龄相近的可比基线。",
+      "comparable_baseline": null,
+      "grade": null,
+      "ip_fit": "适配讨论需要被看见同时保持边界的内容。可学先给连续谱再用语境修正。",
+      "structure": "先用不同交往距离讲概念，再呈现开放与防御的两端，最后补文化、群体及个人价值对行为的影响。",
+      "evidence_limit": "分类仅作教育用途，不能用来给具体对象贴心理标签。",
+      "current_goal": null,
+      "research_use": "仅学习观察",
+      "five_gates": {
+        "source": "通过。原生作品页、发布频道、字幕和时间范围可回查。",
+        "direction": "通过。对应 Brain 方向和已具体描述的受众情境。",
+        "reliable_answer": "待补证。正文可读，专业、统计及跨人群主张未作独立核证。",
+        "original_production": "待补证。仅学结构与语言，素材、改编权和制作需另核。",
+        "ethics_and_risk": "研究使用通过。避免用户识别、诊断、疗效宣称与逐字搬用。"
+      }
+    },
+    {
+      "id": "YTR-20261230-01/A11",
+      "source_id": "4SCrXqbhmCY",
+      "platform": "youtube",
+      "title": "Your 3-Step Guide to Setting Better Boundaries at Work | The Way We Work, a TED series",
+      "title_zh": "职场里的界限怎样说清楚",
+      "author": "TED",
+      "published_at": "2023-03-15",
+      "observed_at": "2026-12-30T03:07:02+08:00",
+      "format": "A 普通视频",
+      "topic": "成长｜职场界限",
+      "batch": 4,
+      "source_url": "https://www.youtube.com/watch?v=4SCrXqbhmCY",
+      "evidence_url": "https://www.youtube.com/watch?v=4SCrXqbhmCY",
+      "reading_scope": "YouTube 原生逐字稿（英文，轨道生成方式未单独核明），0:00 至 6:04 最后一段及其句尾。作品时长 6:11。未以音画复验逐字稿。",
+      "fully_read_text": true,
+      "duration_seconds": 371,
+      "duration_source": "原生作品播放器片长",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-30/DR-20261230-01/youtube.md#a11",
+      "metrics": {
+        "views": {
+          "value": 163935,
+          "source": "原生作品展开说明区",
+          "observed_at": "2026-12-30T03:07:02+08:00",
+          "precision": "页面公开整数"
+        },
+        "likes": {
+          "value": 3197,
+          "source": "原生点赞键公开计数",
+          "observed_at": "2026-12-30T03:07:02+08:00",
+          "precision": "页面公开整数"
+        },
+        "comments": {
+          "value": 74,
+          "source": "原生评论区标题计数",
+          "observed_at": "2026-12-30T03:07:02+08:00",
+          "precision": "页面公开整数"
+        }
+      },
+      "performance": "有数据，未分级。无同频道、同形式且发布年龄相近的可比基线。",
+      "comparable_baseline": null,
+      "grade": null,
+      "ip_fit": "适配带团队或重返职场的人。可学用具体协作场景代替性格评判。",
+      "structure": "从不敢表达需要的问题进入，依次拆界限对象、表达时间和执行一致性，例子落在日程、反馈和沟通。",
+      "evidence_limit": "当事人角色、权力和合同不同，不能假定所有人有同样的选择空间。",
+      "current_goal": null,
+      "research_use": "仅学习观察",
+      "five_gates": {
+        "source": "通过。原生作品页、发布频道、字幕和时间范围可回查。",
+        "direction": "通过。对应 Brain 方向和已具体描述的受众情境。",
+        "reliable_answer": "待补证。正文可读，专业、统计及跨人群主张未作独立核证。",
+        "original_production": "待补证。仅学结构与语言，素材、改编权和制作需另核。",
+        "ethics_and_risk": "研究使用通过。避免用户识别、诊断、疗效宣称与逐字搬用。"
+      }
+    },
+    {
+      "id": "YTR-20261230-01/A12",
+      "source_id": "ZGNN4EPJzGk",
+      "platform": "youtube",
+      "title": "The real reason why we are tired and what to do about it | Saundra Dalton-Smith | TEDxAtlanta",
+      "title_zh": "从不同精力消耗理解休息",
+      "author": "TEDx Talks",
+      "published_at": "2019-04-10",
+      "observed_at": "2026-12-30T03:07:02+08:00",
+      "format": "A 普通视频",
+      "topic": "身心｜休息与精力",
+      "batch": 5,
+      "source_url": "https://www.youtube.com/watch?v=ZGNN4EPJzGk",
+      "evidence_url": "https://www.youtube.com/watch?v=ZGNN4EPJzGk",
+      "reading_scope": "YouTube 原生逐字稿（英文，轨道生成方式未单独核明），0:14 至 9:32 最后一段及其句尾。作品时长 9:34。未以音画复验逐字稿。",
+      "fully_read_text": true,
+      "duration_seconds": 574,
+      "duration_source": "原生作品播放器片长",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-30/DR-20261230-01/youtube.md#a12",
+      "metrics": {
+        "views": {
+          "value": 703238,
+          "source": "原生作品展开说明区",
+          "observed_at": "2026-12-30T03:07:02+08:00",
+          "precision": "页面公开整数"
+        },
+        "likes": {
+          "value": 18358,
+          "source": "原生点赞键公开计数",
+          "observed_at": "2026-12-30T03:07:02+08:00",
+          "precision": "页面公开整数"
+        },
+        "comments": {
+          "value": 312,
+          "source": "原生评论区标题计数",
+          "observed_at": "2026-12-30T03:07:02+08:00",
+          "precision": "页面公开整数"
+        }
+      },
+      "performance": "有数据，未分级。无同频道、同形式且发布年龄相近的可比基线。",
+      "comparable_baseline": null,
+      "grade": null,
+      "ip_fit": "适配一人多职的女性。可学先问精力花在哪里，再讨论怎样恢复。",
+      "structure": "从睡过仍累的矛盾进入，在工作、感官、情绪和社交情景中展示不同消耗，最后回收日常恢复的主题。",
+      "evidence_limit": "休息分类是讲者框架，不能用于判断持续疲劳病因或替换专业评估。",
+      "current_goal": null,
+      "research_use": "仅学习观察",
+      "five_gates": {
+        "source": "通过。原生作品页、发布频道、字幕和时间范围可回查。",
+        "direction": "通过。对应 Brain 方向和已具体描述的受众情境。",
+        "reliable_answer": "待补证。正文可读，专业、统计及跨人群主张未作独立核证。",
+        "original_production": "待补证。仅学结构与语言，素材、改编权和制作需另核。",
+        "ethics_and_risk": "研究使用通过。避免用户识别、诊断、疗效宣称与逐字搬用。"
+      }
+    },
+    {
+      "id": "YTR-20261230-01/A13",
+      "source_id": "UcKXkukBJ_k",
+      "platform": "youtube",
+      "title": "How to heal yourself from burnout | Sophie Scott | TEDxKatoomba",
+      "title_zh": "用职业经历谈过劳恢复",
+      "author": "TEDx Talks",
+      "published_at": "2023-07-18",
+      "observed_at": "2026-12-30T03:07:02+08:00",
+      "format": "A 普通视频",
+      "topic": "成长｜职业耗竭",
+      "batch": 5,
+      "source_url": "https://www.youtube.com/watch?v=UcKXkukBJ_k",
+      "evidence_url": "https://www.youtube.com/watch?v=UcKXkukBJ_k",
+      "reading_scope": "YouTube 原生逐字稿（英文，轨道生成方式未单独核明），0:02 至 8:46 最后一段及其句尾。作品时长 8:55。未以音画复验逐字稿。",
+      "fully_read_text": true,
+      "duration_seconds": 535,
+      "duration_source": "原生作品播放器片长",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-30/DR-20261230-01/youtube.md#a13",
+      "metrics": {
+        "views": {
+          "value": 110443,
+          "source": "原生作品展开说明区",
+          "observed_at": "2026-12-30T03:07:02+08:00",
+          "precision": "页面公开整数"
+        },
+        "likes": {
+          "value": 1104,
+          "source": "原生点赞键公开计数",
+          "observed_at": "2026-12-30T03:07:02+08:00",
+          "precision": "页面公开整数"
+        },
+        "comments": {
+          "value": 39,
+          "source": "原生评论区标题计数",
+          "observed_at": "2026-12-30T03:07:02+08:00",
+          "precision": "页面公开整数"
+        }
+      },
+      "performance": "有数据，未分级。无同频道、同形式且发布年龄相近的可比基线。",
+      "comparable_baseline": null,
+      "grade": null,
+      "ip_fit": "适配把忙碌与自我价值连得很紧的受众。可学从岗位故事转入反思。",
+      "structure": "先展示热爱工作与身心过载可以并存，再回顾过度投入的信号、寻求支持和微小调整，结尾回到长期价值。",
+      "evidence_limit": "个人案例和相关数字只能作叙事观察，不作为医疗或患病比例证据。",
+      "current_goal": null,
+      "research_use": "仅学习观察",
+      "five_gates": {
+        "source": "通过。原生作品页、发布频道、字幕和时间范围可回查。",
+        "direction": "通过。对应 Brain 方向和已具体描述的受众情境。",
+        "reliable_answer": "待补证。正文可读，专业、统计及跨人群主张未作独立核证。",
+        "original_production": "待补证。仅学结构与语言，素材、改编权和制作需另核。",
+        "ethics_and_risk": "研究使用通过。避免用户识别、诊断、疗效宣称与逐字搬用。"
+      }
+    },
+    {
+      "id": "YTR-20261230-01/A14",
+      "source_id": "WuyPuH9ojCE",
+      "platform": "youtube",
+      "title": "How stress affects your brain - Madhumita Murgia",
+      "title_zh": "长期压力如何影响大脑的科普叙事",
+      "author": "TED-Ed",
+      "published_at": "2015-11-09",
+      "observed_at": "2026-12-30T03:07:02+08:00",
+      "format": "A 普通视频",
+      "topic": "身心｜压力解释",
+      "batch": 5,
+      "source_url": "https://www.youtube.com/watch?v=WuyPuH9ojCE",
+      "evidence_url": "https://www.youtube.com/watch?v=WuyPuH9ojCE",
+      "reading_scope": "YouTube 原生逐字稿（英文，轨道生成方式未单独核明），0:06 至 3:51 最后一段及其句尾。作品时长 4:16。未以音画复验逐字稿。",
+      "fully_read_text": true,
+      "duration_seconds": 256,
+      "duration_source": "原生作品播放器片长",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-30/DR-20261230-01/youtube.md#a14",
+      "metrics": {
+        "views": {
+          "value": 9095757,
+          "source": "原生作品展开说明区",
+          "observed_at": "2026-12-30T03:07:02+08:00",
+          "precision": "页面公开整数"
+        },
+        "likes": {
+          "value": 209440,
+          "source": "原生点赞键公开计数",
+          "observed_at": "2026-12-30T03:07:02+08:00",
+          "precision": "页面公开整数"
+        },
+        "comments": {
+          "value": 5130,
+          "source": "原生评论区标题计数",
+          "observed_at": "2026-12-30T03:07:02+08:00",
+          "precision": "页面公开整数"
+        }
+      },
+      "performance": "有数据，未分级。无同频道、同形式且发布年龄相近的可比基线。",
+      "comparable_baseline": null,
+      "grade": null,
+      "ip_fit": "适配身体感受的科普表达。可学先分时程，然后解释机制。",
+      "structure": "由熟悉感受区分急性和长期压力，然后介绍应激系统、脑区和动物实验，结尾转向恢复。",
+      "evidence_limit": "动物实验不能直接推广到个体。旧稿中的影响与因果、预防说法需独立复核。",
+      "current_goal": null,
+      "research_use": "仅学习观察",
+      "five_gates": {
+        "source": "通过。原生作品页、发布频道、字幕和时间范围可回查。",
+        "direction": "通过。对应 Brain 方向和已具体描述的受众情境。",
+        "reliable_answer": "待补证。正文可读，专业、统计及跨人群主张未作独立核证。",
+        "original_production": "待补证。仅学结构与语言，素材、改编权和制作需另核。",
+        "ethics_and_risk": "研究使用通过。避免用户识别、诊断、疗效宣称与逐字搬用。"
+      }
+    },
+    {
+      "id": "YTR-20261230-01/B03",
+      "source_id": "sA0uwuCA9d0",
+      "platform": "youtube",
+      "title": "The Way You Are Coping With Burnout is Keeping You Stuck | Dr. Rebecca Hubbard | TEDxNormal",
+      "title_zh": "为什么把休息当奖励容易继续耗竭",
+      "author": "TEDx Talks",
+      "published_at": "2025-06-13",
+      "observed_at": "2026-12-30T03:07:02+08:00",
+      "format": "B 专题长视频",
+      "topic": "成长｜身份与过度工作",
+      "batch": 5,
+      "source_url": "https://www.youtube.com/watch?v=sA0uwuCA9d0",
+      "evidence_url": "https://www.youtube.com/watch?v=sA0uwuCA9d0",
+      "reading_scope": "YouTube 原生逐字稿（英文，轨道生成方式未单独核明），0:17 至 10:10 最后一段及其句尾。作品时长 10:14。未以音画复验逐字稿。",
+      "fully_read_text": true,
+      "duration_seconds": 614,
+      "duration_source": "原生作品播放器片长",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-30/DR-20261230-01/youtube.md#b03",
+      "metrics": {
+        "views": {
+          "value": 79472,
+          "source": "原生作品展开说明区",
+          "observed_at": "2026-12-30T03:07:02+08:00",
+          "precision": "页面公开整数"
+        },
+        "likes": {
+          "value": 5588,
+          "source": "原生点赞键公开计数",
+          "observed_at": "2026-12-30T03:07:02+08:00",
+          "precision": "页面公开整数"
+        },
+        "comments": {
+          "value": 72,
+          "source": "原生评论区标题计数",
+          "observed_at": "2026-12-30T03:07:02+08:00",
+          "precision": "页面公开整数"
+        }
+      },
+      "performance": "有数据，未分级。无同频道、同形式且发布年龄相近的可比基线。",
+      "comparable_baseline": null,
+      "grade": null,
+      "ip_fit": "适合女性多角色的研讨。可学把内在评价和外部期待写成两个层次。",
+      "structure": "运动成绩的开场回扣之后的工作模式，再用成为母亲后的观察转向身份期待，结尾将休息放回人的日常需要。",
+      "evidence_limit": "个人健康叙事不留详情。不据此作心理诊断或解释特定疾病成因。",
+      "current_goal": null,
+      "research_use": "仅学习观察",
+      "five_gates": {
+        "source": "通过。原生作品页、发布频道、字幕和时间范围可回查。",
+        "direction": "通过。对应 Brain 方向和已具体描述的受众情境。",
+        "reliable_answer": "待补证。正文可读，专业、统计及跨人群主张未作独立核证。",
+        "original_production": "待补证。仅学结构与语言，素材、改编权和制作需另核。",
+        "ethics_and_risk": "研究使用通过。避免用户识别、诊断、疗效宣称与逐字搬用。"
+      }
+    },
+    {
+      "id": "YTR-20261230-01/B04",
+      "source_id": "Z1BmiXIdwIc",
+      "platform": "youtube",
+      "title": "Why Women Gain Visceral Fat & Lose Muscle During Perimenopause? The Role of HRT & Exercise",
+      "title_zh": "围绝经运动与激素治疗的访谈结构",
+      "author": "Dr. Stacy Sims Official",
+      "published_at": "2025-05-14",
+      "observed_at": "2026-12-30T03:07:02+08:00",
+      "format": "B 专题长视频",
+      "topic": "女性健康｜围绝经问题地图",
+      "batch": 2,
+      "source_url": "https://www.youtube.com/watch?v=Z1BmiXIdwIc",
+      "evidence_url": "https://www.youtube.com/watch?v=Z1BmiXIdwIc",
+      "reading_scope": "YouTube 原生逐字稿（英文，轨道生成方式未单独核明），0:00 至 13:12 最后一段及其句尾。作品时长 13:27。未以音画复验逐字稿。",
+      "fully_read_text": true,
+      "duration_seconds": 807,
+      "duration_source": "原生作品播放器片长",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-30/DR-20261230-01/youtube.md#b04",
+      "metrics": {
+        "views": {
+          "value": 254459,
+          "source": "原生作品展开说明区",
+          "observed_at": "2026-12-30T03:07:02+08:00",
+          "precision": "页面公开整数"
+        },
+        "likes": {
+          "value": 5932,
+          "source": "原生点赞键公开计数",
+          "observed_at": "2026-12-30T03:07:02+08:00",
+          "precision": "页面公开整数"
+        },
+        "comments": {
+          "value": 326,
+          "source": "原生评论区标题计数",
+          "observed_at": "2026-12-30T03:07:02+08:00",
+          "precision": "页面公开整数"
+        }
+      },
+      "performance": "有数据，未分级。无同频道、同形式且发布年龄相近的可比基线。",
+      "comparable_baseline": null,
+      "grade": null,
+      "ip_fit": "仅学习采访如何把不同问题拆开讨论。可对照同频道另一个力量入门片段。",
+      "structure": "由周期和体感变化进入，问到运动、日常饮食和激素治疗，后段把身体变化与抗衰叙述分开。",
+      "evidence_limit": "与力量入门作品问题重点及逐字稿不同。机制、用药与运动主张均待独立核证。",
+      "current_goal": null,
+      "research_use": "仅学习观察",
+      "five_gates": {
+        "source": "通过。原生作品页、发布频道、字幕和时间范围可回查。",
+        "direction": "通过。对应 Brain 方向和已具体描述的受众情境。",
+        "reliable_answer": "待补证。正文可读，专业、统计及跨人群主张未作独立核证。",
+        "original_production": "待补证。仅学结构与语言，素材、改编权和制作需另核。",
+        "ethics_and_risk": "研究使用通过。避免用户识别、诊断、疗效宣称与逐字搬用。"
+      }
+    },
+    {
+      "id": "YTR-20261230-01/A15",
+      "source_id": "dtklY0Uy0Lo",
+      "platform": "youtube",
+      "title": "5 Minute Pelvic Floor Release - Relax Pelvic Tension FAST!",
+      "title_zh": "短时盆底放松课程的教学节奏",
+      "author": "Dr. Bri's Vibrant Pelvic Health",
+      "published_at": "2021-11-10",
+      "observed_at": "2026-12-30T03:07:02+08:00",
+      "format": "A 普通视频",
+      "topic": "身体｜短时跟练",
+      "batch": 1,
+      "source_url": "https://www.youtube.com/watch?v=dtklY0Uy0Lo",
+      "evidence_url": "https://www.youtube.com/watch?v=dtklY0Uy0Lo",
+      "reading_scope": "YouTube 原生逐字稿（英文，轨道生成方式未单独核明），0:00 至 7:36 最后一段及其句尾。作品时长 7:36。未以音画复验逐字稿。",
+      "fully_read_text": true,
+      "duration_seconds": 456,
+      "duration_source": "原生作品播放器片长",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-30/DR-20261230-01/youtube.md#a15",
+      "metrics": {
+        "views": {
+          "value": 2447393,
+          "source": "原生作品展开说明区",
+          "observed_at": "2026-12-30T03:07:02+08:00",
+          "precision": "页面公开整数"
+        },
+        "likes": {
+          "value": 45434,
+          "source": "原生点赞键公开计数",
+          "observed_at": "2026-12-30T03:07:02+08:00",
+          "precision": "页面公开整数"
+        },
+        "comments": {
+          "value": 1487,
+          "source": "原生评论区标题计数",
+          "observed_at": "2026-12-30T03:07:02+08:00",
+          "precision": "页面公开整数"
+        }
+      },
+      "performance": "有数据，未分级。无同频道、同形式且发布年龄相近的可比基线。",
+      "comparable_baseline": null,
+      "grade": null,
+      "ip_fit": "只研究短练的节奏与双侧重复提示。与澜心日常场景相关。",
+      "structure": "用快速练习承诺开场，安排激活与放松的对照、左右两侧重复和简短收尾，末尾有付费项目入口。",
+      "evidence_limit": "商业引流及效果暗示列为风险。字幕范围不能核验动作画面，课程和做法不照搬。",
+      "current_goal": null,
+      "research_use": "仅学习观察",
+      "five_gates": {
+        "source": "通过。原生作品页、发布频道、字幕和时间范围可回查。",
+        "direction": "通过。对应 Brain 方向和已具体描述的受众情境。",
+        "reliable_answer": "待补证。正文可读，专业、统计及跨人群主张未作独立核证。",
+        "original_production": "待补证。仅学结构与语言，素材、改编权和制作需另核。",
+        "ethics_and_risk": "研究使用通过。避免用户识别、诊断、疗效宣称与逐字搬用。"
+      }
+    },
+    {
+      "id": "YTR-20261230-01/B05",
+      "source_id": "dXvlwXMNbXI",
+      "platform": "youtube",
+      "title": "Boundaries: Why You Need Them & How to Set Them",
+      "title_zh": "关系界限的五种常见情境",
+      "author": "The Holistic Psychologist",
+      "published_at": "2019-09-17",
+      "observed_at": "2026-12-30T03:07:02+08:00",
+      "format": "B 专题长视频",
+      "topic": "关系｜情绪与相处",
+      "batch": 4,
+      "source_url": "https://www.youtube.com/watch?v=dXvlwXMNbXI",
+      "evidence_url": "https://www.youtube.com/watch?v=dXvlwXMNbXI",
+      "reading_scope": "YouTube 原生逐字稿（英文，轨道生成方式未单独核明），0:00 至 11:32 最后一段及其句尾。作品时长 11:36。未以音画复验逐字稿。",
+      "fully_read_text": true,
+      "duration_seconds": 696,
+      "duration_source": "原生检索结果片长，观看页播放器时长受广告影响",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-30/DR-20261230-01/youtube.md#b05",
+      "metrics": {
+        "views": {
+          "value": 478789,
+          "source": "原生作品展开说明区",
+          "observed_at": "2026-12-30T03:07:02+08:00",
+          "precision": "页面公开整数"
+        },
+        "likes": {
+          "value": 19397,
+          "source": "原生点赞键公开计数",
+          "observed_at": "2026-12-30T03:07:02+08:00",
+          "precision": "页面公开整数"
+        },
+        "comments": {
+          "value": 589,
+          "source": "原生评论区标题计数",
+          "observed_at": "2026-12-30T03:07:02+08:00",
+          "precision": "页面公开整数"
+        }
+      },
+      "performance": "有数据，未分级。无同频道、同形式且发布年龄相近的可比基线。",
+      "comparable_baseline": null,
+      "grade": null,
+      "ip_fit": "适配从抽象的界限回到具体互动。可学由轻到重组织例子。",
+      "structure": "依次谈情绪、物品、时间精力、意见和身体空间，例子横跨朋友、职场与亲密关系，结尾回到清楚提出需要。",
+      "evidence_limit": "个案例子不用于诊断或曝光。高冲突、胁迫及安全问题需独立处理。",
+      "current_goal": null,
+      "research_use": "仅学习观察",
+      "five_gates": {
+        "source": "通过。原生作品页、发布频道、字幕和时间范围可回查。",
+        "direction": "通过。对应 Brain 方向和已具体描述的受众情境。",
+        "reliable_answer": "待补证。正文可读，专业、统计及跨人群主张未作独立核证。",
+        "original_production": "待补证。仅学结构与语言，素材、改编权和制作需另核。",
+        "ethics_and_risk": "研究使用通过。避免用户识别、诊断、疗效宣称与逐字搬用。"
+      }
+    }
+  ]
+}
