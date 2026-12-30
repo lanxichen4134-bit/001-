@@ -1,0 +1,1143 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-31",
+  "run_id": "DR-20261231-01",
+  "status": "partial",
+  "observed_at": "2026-12-31T03:09:48+08:00",
+  "rule_ref": "8e84dccca55e7344deffc3c8b5d5d03a73ccfbb0",
+  "environment": "当前 ChatGPT Work 云端远程 Chrome 实际可用。小红书和 YouTube 的页面均未显示可复用登录。GitHub 连接为正式仓库提供实际可查 pull 和 push 权限。",
+  "limits": "小红书由官网跳转 RED 官方区域站，页面为未登录状态，公开分类可浏览，关键词与对标账号检索受登录限制。两个采集样本正文不足。 原生搜索与作品标题可见，播放器明确要求登录验证。转读可核同集的 TED、TED-Ed 正式英文逐字稿。20 条原生指标均留空，分级无基线。",
+  "receipt": "澜心内容Brain/Content/研究资料/每日研究/2026-12-31/DR-20261231-01/receipt.md",
+  "platforms": {
+    "xiaohongshu": {
+      "status": "not_completed",
+      "report": "澜心内容Brain/Content/研究资料/每日研究/2026-12-31/DR-20261231-01/xiaohongshu.md",
+      "reason": "小红书由官网跳转 RED 官方区域站，页面为未登录状态，公开分类可浏览，关键词与对标账号检索受登录限制。两个采集样本正文不足。",
+      "discovered": 36,
+      "discovered_unique": 36,
+      "attempted": 2,
+      "collected": 2,
+      "deduplicated": 36,
+      "after_history_dedup": 36,
+      "full_read": 0,
+      "full_read_effective": 0,
+      "effective": 0,
+      "graded": 0,
+      "gap": 20,
+      "grade_coverage": null,
+      "metric_coverage": null,
+      "elapsed_seconds": null,
+      "elapsed_window": "约 02:58–03:04（北京时间，交错操作）"
+    },
+    "youtube": {
+      "status": "partial",
+      "report": "澜心内容Brain/Content/研究资料/每日研究/2026-12-31/DR-20261231-01/youtube.md",
+      "reason": "原生搜索与作品标题可见，播放器明确要求登录验证。转读可核同集的 TED、TED-Ed 正式英文逐字稿。20 条原生指标均留空，分级无基线。",
+      "discovered": 99,
+      "discovered_unique": 98,
+      "attempted": 27,
+      "collected": 27,
+      "deduplicated": 98,
+      "after_history_dedup": 79,
+      "full_read": 20,
+      "full_read_effective": 20,
+      "effective": 20,
+      "graded": 0,
+      "gap": 0,
+      "grade_coverage": 0,
+      "metric_coverage": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
+      "elapsed_seconds": null,
+      "elapsed_window": "约 02:59–03:07（北京时间，交错操作）",
+      "archive_history_ids": [
+        "ysRvYxznrq4",
+        "v-t1Z5-oPtU",
+        "fc3c3OrpKSI",
+        "cjbgZwgdY7Q",
+        "gedoSfZvBgE",
+        "2tM1LFFxeKg",
+        "iNyUmbmQQZg",
+        "NOaeKRft-gc",
+        "ayzN5f3qN8g",
+        "RRDKeQSSJR4",
+        "mjtgXb_U6gU",
+        "hrISPUpa3sc",
+        "shgYbdOVgpY",
+        "ngjMB3Cq8tk",
+        "PrJAX-iQ-O4",
+        "ZGNN4EPJzGk",
+        "UcKXkukBJ_k",
+        "WuyPuH9ojCE",
+        "sA0uwuCA9d0"
+      ]
+    }
+  },
+  "candidates": [
+    {
+      "id": "YTR-20261231-01/A01",
+      "platform": "youtube",
+      "source_id": "yJoQj5-TIvE",
+      "title": "How to grow a bone",
+      "title_zh": "骨组织怎样生成与重塑",
+      "title_indexed": "How to grow a bone - Nina Tandon",
+      "author": "Nina Tandon",
+      "published_at": null,
+      "publication_limit": "未核 YouTube 原生日期。",
+      "observed_at": "2026-12-31T03:09:48+08:00",
+      "format": "A 普通视频",
+      "topic": "女性健康｜骨骼",
+      "batch": 2,
+      "source_url": "https://www.youtube.com/watch?v=yJoQj5-TIvE",
+      "evidence_url": "https://www.ted.com/talks/nina_tandon_how_to_grow_a_bone?view=transcript",
+      "publisher_url": "https://www.ted.com/talks/nina_tandon_how_to_grow_a_bone?view=transcript",
+      "reading_scope": "发布者 TED／TED-Ed 同集英文逐字稿，从 00:06 到最后时间段 04:07 的句尾。发布者作品页片长 4:21。未回听原片。",
+      "fully_read_text": true,
+      "duration_seconds": 261,
+      "duration_source": "发布者作品页面片长",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-31/DR-20261231-01/youtube.md#a01",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "当前云端 YouTube 播放页要求登录验证，未取得此候选原生公开计数"
+        },
+        "likes": {
+          "value": null,
+          "reason": "当前云端 YouTube 播放页要求登录验证，未取得此候选原生公开计数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当前云端 YouTube 播放页要求登录验证，未取得此候选原生公开计数"
+        }
+      },
+      "performance": "待判断。原生指标与同频道、同类型、相近发布年龄基线均缺。",
+      "comparable_baseline": null,
+      "grade": null,
+      "current_goal": null,
+      "ip_fit": "可借用从日常承重切入骨骼的讲法，适配主动了解中年身体的女性。",
+      "structure": "先讲骨形成，再对照骨组织持续更新和失重场景，最后回到再生研究的范围。",
+      "study": "可借用从日常承重切入骨骼的讲法，适配主动了解中年身体的女性。",
+      "evidence_limit": "这是一部早期资料，探索性部分不能作为当前医疗可用性或运动处方证据。",
+      "research_use": "仅学习观察",
+      "five_gates": {
+        "source": "通过。公开索引的 YouTube 标题与讲者或系列标识吻合，发布者作品页逐字稿可回查。",
+        "direction": "通过。有对应 Brain 方向及受众使用场景。",
+        "reliable_answer": "待补证。专业主张与相关统计未作独立核证。",
+        "original_production": "待补证。公开入口及原创概括已经保留，素材授权与制作另核。",
+        "ethics_and_risk": "仅研究用途通过。不登记私人细节、医疗建议或疗效承诺。"
+      }
+    },
+    {
+      "id": "YTR-20261231-01/A02",
+      "platform": "youtube",
+      "source_id": "FWsBm3hr3B0",
+      "title": "Why haven't we cured arthritis?",
+      "title_zh": "关节炎为什么难以一概而论",
+      "title_indexed": "Why haven’t we cured arthritis? - Kaitlyn Sadtler and Heather J. Faust",
+      "author": "Kaitlyn Sadtler、Heather J. Faust",
+      "published_at": null,
+      "publication_limit": "未核 YouTube 原生日期。",
+      "observed_at": "2026-12-31T03:09:48+08:00",
+      "format": "A 普通视频",
+      "topic": "身体｜关节与活动",
+      "batch": 2,
+      "source_url": "https://www.youtube.com/watch?v=FWsBm3hr3B0",
+      "evidence_url": "https://www.ted.com/talks/kaitlyn_sadtler_and_heather_j_faust_why_haven_t_we_cured_arthritis?view=transcript",
+      "publisher_url": "https://www.ted.com/talks/kaitlyn_sadtler_and_heather_j_faust_why_haven_t_we_cured_arthritis?view=transcript",
+      "reading_scope": "发布者 TED／TED-Ed 同集英文逐字稿，从 00:06 到最后时间段 03:46 的句尾。发布者作品页片长 4:10。未回听原片。",
+      "fully_read_text": true,
+      "duration_seconds": 250,
+      "duration_source": "发布者作品页面片长",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-31/DR-20261231-01/youtube.md#a02",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "当前云端 YouTube 播放页要求登录验证，未取得此候选原生公开计数"
+        },
+        "likes": {
+          "value": null,
+          "reason": "当前云端 YouTube 播放页要求登录验证，未取得此候选原生公开计数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当前云端 YouTube 播放页要求登录验证，未取得此候选原生公开计数"
+        }
+      },
+      "performance": "待判断。原生指标与同频道、同类型、相近发布年龄基线均缺。",
+      "comparable_baseline": null,
+      "grade": null,
+      "current_goal": null,
+      "ip_fit": "可学同样的生活困扰可能有不同原因，适配关注关节的中年女性。",
+      "structure": "用一个长辈的反差故事引出共同表现，再对比三类关节炎的来源，结尾说明研究与处理目标不同。",
+      "study": "可学同样的生活困扰可能有不同原因，适配关注关节的中年女性。",
+      "evidence_limit": "疾病分类、治疗技术与行动边界需独立复核，不据此解释个人疼痛。",
+      "research_use": "仅学习观察",
+      "five_gates": {
+        "source": "通过。公开索引的 YouTube 标题与讲者或系列标识吻合，发布者作品页逐字稿可回查。",
+        "direction": "通过。有对应 Brain 方向及受众使用场景。",
+        "reliable_answer": "待补证。专业主张与相关统计未作独立核证。",
+        "original_production": "待补证。公开入口及原创概括已经保留，素材授权与制作另核。",
+        "ethics_and_risk": "仅研究用途通过。不登记私人细节、医疗建议或疗效承诺。"
+      }
+    },
+    {
+      "id": "YTR-20261231-01/A03",
+      "platform": "youtube",
+      "source_id": "ISZLTJH5lYg",
+      "title": "How do vitamins work?",
+      "title_zh": "维生素怎样在身体里发挥作用",
+      "title_indexed": "How do vitamins work? - Ginnie Trinh Nguyen",
+      "author": "Ginnie Trinh Nguyen",
+      "published_at": null,
+      "publication_limit": "未核 YouTube 原生日期。",
+      "observed_at": "2026-12-31T03:09:48+08:00",
+      "format": "A 普通视频",
+      "topic": "女性健康｜营养常识",
+      "batch": 2,
+      "source_url": "https://www.youtube.com/watch?v=ISZLTJH5lYg",
+      "evidence_url": "https://www.ted.com/talks/ginnie_nguyen_how_do_vitamins_work?view=transcript",
+      "publisher_url": "https://www.ted.com/talks/ginnie_nguyen_how_do_vitamins_work?view=transcript",
+      "reading_scope": "发布者 TED／TED-Ed 同集英文逐字稿，从 00:06 到最后时间段 04:04 的句尾。发布者作品页片长 4:29。未回听原片。",
+      "fully_read_text": true,
+      "duration_seconds": 269,
+      "duration_source": "发布者作品页面片长",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-31/DR-20261231-01/youtube.md#a03",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "当前云端 YouTube 播放页要求登录验证，未取得此候选原生公开计数"
+        },
+        "likes": {
+          "value": null,
+          "reason": "当前云端 YouTube 播放页要求登录验证，未取得此候选原生公开计数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当前云端 YouTube 播放页要求登录验证，未取得此候选原生公开计数"
+        }
+      },
+      "performance": "待判断。原生指标与同频道、同类型、相近发布年龄基线均缺。",
+      "comparable_baseline": null,
+      "grade": null,
+      "current_goal": null,
+      "ip_fit": "适合与日常营养相连的教育结构，尤其可学分清功能与剂量。",
+      "structure": "从字母串和历史例子定义维生素，用两条吸收与储存路径作并列，最后把不同功能及过量风险收回同一框架。",
+      "study": "适合与日常营养相连的教育结构，尤其可学分清功能与剂量。",
+      "evidence_limit": "讲稿不作补充剂或用量依据，个别机理是简化，适用性需核证。",
+      "research_use": "仅学习观察",
+      "five_gates": {
+        "source": "通过。公开索引的 YouTube 标题与讲者或系列标识吻合，发布者作品页逐字稿可回查。",
+        "direction": "通过。有对应 Brain 方向及受众使用场景。",
+        "reliable_answer": "待补证。专业主张与相关统计未作独立核证。",
+        "original_production": "待补证。公开入口及原创概括已经保留，素材授权与制作另核。",
+        "ethics_and_risk": "仅研究用途通过。不登记私人细节、医疗建议或疗效承诺。"
+      }
+    },
+    {
+      "id": "YTR-20261231-01/A04",
+      "platform": "youtube",
+      "source_id": "Ze4Qmpq48AQ",
+      "title": "Is it bad to hold your pee?",
+      "title_zh": "想上厕所时，身体在做什么",
+      "title_indexed": "Is it bad to hold your pee? - Heba Shaheed",
+      "author": "Heba Shaheed",
+      "published_at": null,
+      "publication_limit": "未核 YouTube 原生日期。",
+      "observed_at": "2026-12-31T03:09:48+08:00",
+      "format": "A 普通视频",
+      "topic": "身体｜盆底与膀胱",
+      "batch": 2,
+      "source_url": "https://www.youtube.com/watch?v=Ze4Qmpq48AQ",
+      "evidence_url": "https://www.ted.com/talks/heba_shaheed_is_it_bad_to_hold_your_pee?view=transcript",
+      "publisher_url": "https://www.ted.com/talks/heba_shaheed_is_it_bad_to_hold_your_pee?view=transcript",
+      "reading_scope": "发布者 TED／TED-Ed 同集英文逐字稿，从 00:06 到正文末句（仅有起点时间标记）。发布者作品页片长 3:43。未回听原片。",
+      "fully_read_text": true,
+      "duration_seconds": 223,
+      "duration_source": "发布者作品页面片长",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-31/DR-20261231-01/youtube.md#a04",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "当前云端 YouTube 播放页要求登录验证，未取得此候选原生公开计数"
+        },
+        "likes": {
+          "value": null,
+          "reason": "当前云端 YouTube 播放页要求登录验证，未取得此候选原生公开计数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当前云端 YouTube 播放页要求登录验证，未取得此候选原生公开计数"
+        }
+      },
+      "performance": "待判断。原生指标与同频道、同类型、相近发布年龄基线均缺。",
+      "comparable_baseline": null,
+      "grade": null,
+      "current_goal": null,
+      "ip_fit": "可学用感觉提示连接身体部位与功能，贴近有尿急困扰的受众。",
+      "structure": "从有尿意却不能立刻去厕所切入，依序解释储尿、反射和主动控制，最后回到盆底在日常动作里的作用。",
+      "study": "可学用感觉提示连接身体部位与功能，贴近有尿急困扰的受众。",
+      "evidence_limit": "量化阈值与个体症状不能直接套用。不能用来诊断盆底或膀胱问题。",
+      "research_use": "仅学习观察",
+      "five_gates": {
+        "source": "通过。公开索引的 YouTube 标题与讲者或系列标识吻合，发布者作品页逐字稿可回查。",
+        "direction": "通过。有对应 Brain 方向及受众使用场景。",
+        "reliable_answer": "待补证。专业主张与相关统计未作独立核证。",
+        "original_production": "待补证。公开入口及原创概括已经保留，素材授权与制作另核。",
+        "ethics_and_risk": "仅研究用途通过。不登记私人细节、医疗建议或疗效承诺。"
+      }
+    },
+    {
+      "id": "YTR-20261231-01/A05",
+      "platform": "youtube",
+      "source_id": "0IVO50DuMCs",
+      "title": "What causes constipation?",
+      "title_zh": "排便困难可能涉及哪些环节",
+      "title_indexed": "What causes constipation? - Heba Shaheed",
+      "author": "Heba Shaheed",
+      "published_at": null,
+      "publication_limit": "未核 YouTube 原生日期。",
+      "observed_at": "2026-12-31T03:09:48+08:00",
+      "format": "A 普通视频",
+      "topic": "身体｜盆底与排便",
+      "batch": 2,
+      "source_url": "https://www.youtube.com/watch?v=0IVO50DuMCs",
+      "evidence_url": "https://www.ted.com/talks/heba_shaheed_what_causes_constipation?view=transcript",
+      "publisher_url": "https://www.ted.com/talks/heba_shaheed_what_causes_constipation?view=transcript",
+      "reading_scope": "发布者 TED／TED-Ed 同集英文逐字稿，从 00:06 到最后时间段 02:57 的句尾。发布者作品页片长 3:17。未回听原片。",
+      "fully_read_text": true,
+      "duration_seconds": 197,
+      "duration_source": "发布者作品页面片长",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-31/DR-20261231-01/youtube.md#a05",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "当前云端 YouTube 播放页要求登录验证，未取得此候选原生公开计数"
+        },
+        "likes": {
+          "value": null,
+          "reason": "当前云端 YouTube 播放页要求登录验证，未取得此候选原生公开计数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当前云端 YouTube 播放页要求登录验证，未取得此候选原生公开计数"
+        }
+      },
+      "performance": "待判断。原生指标与同频道、同类型、相近发布年龄基线均缺。",
+      "comparable_baseline": null,
+      "grade": null,
+      "current_goal": null,
+      "ip_fit": "可学把简单的日常问题拆成两个机制，避免把盆底等同于单一训练。",
+      "structure": "先沿大肠讲水分变化，再到直肠、括约肌和盆底，最后区分运送慢与排出困难两条路径。",
+      "study": "可学把简单的日常问题拆成两个机制，避免把盆底等同于单一训练。",
+      "evidence_limit": "饮食、体位及训练段只标为讲稿内容。持续困扰需以现行专业资料核证。",
+      "research_use": "仅学习观察",
+      "five_gates": {
+        "source": "通过。公开索引的 YouTube 标题与讲者或系列标识吻合，发布者作品页逐字稿可回查。",
+        "direction": "通过。有对应 Brain 方向及受众使用场景。",
+        "reliable_answer": "待补证。专业主张与相关统计未作独立核证。",
+        "original_production": "待补证。公开入口及原创概括已经保留，素材授权与制作另核。",
+        "ethics_and_risk": "仅研究用途通过。不登记私人细节、医疗建议或疗效承诺。"
+      }
+    },
+    {
+      "id": "YTR-20261231-01/A06",
+      "platform": "youtube",
+      "source_id": "8NUxvJS-_0k",
+      "title": "How do the lungs work?",
+      "title_zh": "一次呼吸经过哪些部位",
+      "title_indexed": "How do lungs work? - Emma Bryce",
+      "author": "Emma Bryce",
+      "published_at": null,
+      "publication_limit": "未核 YouTube 原生日期。",
+      "observed_at": "2026-12-31T03:09:48+08:00",
+      "format": "A 普通视频",
+      "topic": "身体｜呼吸常识",
+      "batch": 2,
+      "source_url": "https://www.youtube.com/watch?v=8NUxvJS-_0k",
+      "evidence_url": "https://www.ted.com/talks/emma_bryce_how_do_the_lungs_work?view=transcript",
+      "publisher_url": "https://www.ted.com/talks/emma_bryce_how_do_the_lungs_work?view=transcript",
+      "reading_scope": "发布者 TED／TED-Ed 同集英文逐字稿，从 00:06 到最后时间段 02:51 的句尾。发布者作品页片长 3:06。未回听原片。",
+      "fully_read_text": true,
+      "duration_seconds": 186,
+      "duration_source": "发布者作品页面片长",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-31/DR-20261231-01/youtube.md#a06",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "当前云端 YouTube 播放页要求登录验证，未取得此候选原生公开计数"
+        },
+        "likes": {
+          "value": null,
+          "reason": "当前云端 YouTube 播放页要求登录验证，未取得此候选原生公开计数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当前云端 YouTube 播放页要求登录验证，未取得此候选原生公开计数"
+        }
+      },
+      "performance": "待判断。原生指标与同频道、同类型、相近发布年龄基线均缺。",
+      "comparable_baseline": null,
+      "grade": null,
+      "current_goal": null,
+      "ip_fit": "可学以一条路线图解释呼吸过程，帮助带练时说清相关部位。",
+      "structure": "从不用提醒的呼吸切入，跟着空气经过肌肉、气道和肺泡，肺泡交换之后回到呼气。",
+      "study": "可学以一条路线图解释呼吸过程，帮助带练时说清相关部位。",
+      "evidence_limit": "属于基础生理教育，没有论证具体呼吸练习能改善盆底或慢病。",
+      "research_use": "仅学习观察",
+      "five_gates": {
+        "source": "通过。公开索引的 YouTube 标题与讲者或系列标识吻合，发布者作品页逐字稿可回查。",
+        "direction": "通过。有对应 Brain 方向及受众使用场景。",
+        "reliable_answer": "待补证。专业主张与相关统计未作独立核证。",
+        "original_production": "待补证。公开入口及原创概括已经保留，素材授权与制作另核。",
+        "ethics_and_risk": "仅研究用途通过。不登记私人细节、医疗建议或疗效承诺。"
+      }
+    },
+    {
+      "id": "YTR-20261231-01/A07",
+      "platform": "youtube",
+      "source_id": "WW4skW6gucU",
+      "title": "How mucus keeps us healthy",
+      "title_zh": "黏液为何值得了解",
+      "title_indexed": "How mucus keeps us healthy - Katharina Ribbeck",
+      "author": "Katharina Ribbeck",
+      "published_at": null,
+      "publication_limit": "未核 YouTube 原生日期。",
+      "observed_at": "2026-12-31T03:09:48+08:00",
+      "format": "A 普通视频",
+      "topic": "女性健康｜身体屏障表达",
+      "batch": 2,
+      "source_url": "https://www.youtube.com/watch?v=WW4skW6gucU",
+      "evidence_url": "https://www.ted.com/talks/katharina_ribbeck_how_mucus_keeps_us_healthy?view=transcript",
+      "publisher_url": "https://www.ted.com/talks/katharina_ribbeck_how_mucus_keeps_us_healthy?view=transcript",
+      "reading_scope": "发布者 TED／TED-Ed 同集英文逐字稿，从 00:11 到最后时间段 03:07 的句尾。发布者作品页片长 3:53。未回听原片。",
+      "fully_read_text": true,
+      "duration_seconds": 233,
+      "duration_source": "发布者作品页面片长",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-31/DR-20261231-01/youtube.md#a07",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "当前云端 YouTube 播放页要求登录验证，未取得此候选原生公开计数"
+        },
+        "likes": {
+          "value": null,
+          "reason": "当前云端 YouTube 播放页要求登录验证，未取得此候选原生公开计数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当前云端 YouTube 播放页要求登录验证，未取得此候选原生公开计数"
+        }
+      },
+      "performance": "待判断。原生指标与同频道、同类型、相近发布年龄基线均缺。",
+      "comparable_baseline": null,
+      "grade": null,
+      "current_goal": null,
+      "ip_fit": "适合学习不羞辱地谈身体分泌物，选取自己的范围与术语。",
+      "structure": "从感冒时的直观经验进入，先说润滑和屏障，再解释关键分子、微生物与防御，结尾回扣常见印象。",
+      "study": "适合学习不羞辱地谈身体分泌物，选取自己的范围与术语。",
+      "evidence_limit": "呼吸道等例子不能代替生殖健康证据，不能用分泌物外观推断个体状态。",
+      "research_use": "仅学习观察",
+      "five_gates": {
+        "source": "通过。公开索引的 YouTube 标题与讲者或系列标识吻合，发布者作品页逐字稿可回查。",
+        "direction": "通过。有对应 Brain 方向及受众使用场景。",
+        "reliable_answer": "待补证。专业主张与相关统计未作独立核证。",
+        "original_production": "待补证。公开入口及原创概括已经保留，素材授权与制作另核。",
+        "ethics_and_risk": "仅研究用途通过。不登记私人细节、医疗建议或疗效承诺。"
+      }
+    },
+    {
+      "id": "YTR-20261231-01/A08",
+      "platform": "youtube",
+      "source_id": "2W85Dwxx218",
+      "title": "Why do we dream?",
+      "title_zh": "梦境的多种解释从何而来",
+      "title_indexed": "Why do we dream? - Amy Adkins",
+      "author": "Amy Adkins",
+      "published_at": null,
+      "publication_limit": "未核 YouTube 原生日期。",
+      "observed_at": "2026-12-31T03:09:48+08:00",
+      "format": "A 普通视频",
+      "topic": "身心｜睡眠科普",
+      "batch": 2,
+      "source_url": "https://www.youtube.com/watch?v=2W85Dwxx218",
+      "evidence_url": "https://www.ted.com/talks/amy_adkins_why_do_we_dream?view=transcript",
+      "publisher_url": "https://www.ted.com/talks/amy_adkins_why_do_we_dream?view=transcript",
+      "reading_scope": "发布者 TED／TED-Ed 同集英文逐字稿，从 00:06 到正文末句（仅有起点时间标记）。发布者作品页片长 5:22。未回听原片。",
+      "fully_read_text": true,
+      "duration_seconds": 322,
+      "duration_source": "发布者作品页面片长",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-31/DR-20261231-01/youtube.md#a08",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "当前云端 YouTube 播放页要求登录验证，未取得此候选原生公开计数"
+        },
+        "likes": {
+          "value": null,
+          "reason": "当前云端 YouTube 播放页要求登录验证，未取得此候选原生公开计数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当前云端 YouTube 播放页要求登录验证，未取得此候选原生公开计数"
+        }
+      },
+      "performance": "待判断。原生指标与同频道、同类型、相近发布年龄基线均缺。",
+      "comparable_baseline": null,
+      "grade": null,
+      "current_goal": null,
+      "ip_fit": "适配希望理解睡眠体验的受众。可学把相互不排斥的解释放在同一幅图上。",
+      "structure": "从记录梦的历史引出持续未解的问题，并列回忆、忘却、演练等假说，最后明确不确定性。",
+      "study": "适配希望理解睡眠体验的受众。可学把相互不排斥的解释放在同一幅图上。",
+      "evidence_limit": "仅用于科学表达观察，不分析个人梦境、创伤或心理状态。",
+      "research_use": "仅学习观察",
+      "five_gates": {
+        "source": "通过。公开索引的 YouTube 标题与讲者或系列标识吻合，发布者作品页逐字稿可回查。",
+        "direction": "通过。有对应 Brain 方向及受众使用场景。",
+        "reliable_answer": "待补证。专业主张与相关统计未作独立核证。",
+        "original_production": "待补证。公开入口及原创概括已经保留，素材授权与制作另核。",
+        "ethics_and_risk": "仅研究用途通过。不登记私人细节、医疗建议或疗效承诺。"
+      }
+    },
+    {
+      "id": "YTR-20261231-01/A09",
+      "platform": "youtube",
+      "source_id": "hyg7lcU4g8E",
+      "title": "The surprising link between stress and memory",
+      "title_zh": "压力影响记忆的哪一步",
+      "title_indexed": "Does stress affect your memory? - Elizabeth Cox",
+      "author": "Elizabeth Cox",
+      "published_at": null,
+      "publication_limit": "未核 YouTube 原生日期。",
+      "observed_at": "2026-12-31T03:09:48+08:00",
+      "format": "A 普通视频",
+      "topic": "身心｜压力与行动",
+      "batch": 2,
+      "source_url": "https://www.youtube.com/watch?v=hyg7lcU4g8E",
+      "evidence_url": "https://www.ted.com/talks/elizabeth_cox_the_surprising_link_between_stress_and_memory?view=transcript",
+      "publisher_url": "https://www.ted.com/talks/elizabeth_cox_the_surprising_link_between_stress_and_memory?view=transcript",
+      "reading_scope": "发布者 TED／TED-Ed 同集英文逐字稿，从 00:08 到最后时间段 04:21 的句尾。发布者作品页片长 4:46。未回听原片。",
+      "fully_read_text": true,
+      "duration_seconds": 286,
+      "duration_source": "发布者作品页面片长",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-31/DR-20261231-01/youtube.md#a09",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "当前云端 YouTube 播放页要求登录验证，未取得此候选原生公开计数"
+        },
+        "likes": {
+          "value": null,
+          "reason": "当前云端 YouTube 播放页要求登录验证，未取得此候选原生公开计数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当前云端 YouTube 播放页要求登录验证，未取得此候选原生公开计数"
+        }
+      },
+      "performance": "待判断。原生指标与同频道、同类型、相近发布年龄基线均缺。",
+      "comparable_baseline": null,
+      "grade": null,
+      "current_goal": null,
+      "ip_fit": "可学先限定讨论的是哪一种记忆，再解释熟悉的临场体验。",
+      "structure": "从考试突然想不起来进入，区分获得、巩固和提取，再说明时间、情境和压力强度的区别。",
+      "study": "可学先限定讨论的是哪一种记忆，再解释熟悉的临场体验。",
+      "evidence_limit": "实验情境与动物研究不能直接解释中年女性所有认知体验，勿据此判断个体。",
+      "research_use": "仅学习观察",
+      "five_gates": {
+        "source": "通过。公开索引的 YouTube 标题与讲者或系列标识吻合，发布者作品页逐字稿可回查。",
+        "direction": "通过。有对应 Brain 方向及受众使用场景。",
+        "reliable_answer": "待补证。专业主张与相关统计未作独立核证。",
+        "original_production": "待补证。公开入口及原创概括已经保留，素材授权与制作另核。",
+        "ethics_and_risk": "仅研究用途通过。不登记私人细节、医疗建议或疗效承诺。"
+      }
+    },
+    {
+      "id": "YTR-20261231-01/B01",
+      "platform": "youtube",
+      "source_id": "gsHOvTvSJ_0",
+      "title": "How to repair harm — in relationships and nations",
+      "title_zh": "关系受损后，修复有哪些环节",
+      "title_indexed": "How to Repair Harm — in Relationships and Nations | Aria Florant | TED",
+      "author": "Aria Florant",
+      "published_at": null,
+      "publication_limit": "未核 YouTube 原生日期。",
+      "observed_at": "2026-12-31T03:09:48+08:00",
+      "format": "B 专题长视频",
+      "topic": "关系｜冲突修复",
+      "batch": 3,
+      "source_url": "https://www.youtube.com/watch?v=gsHOvTvSJ_0",
+      "evidence_url": "https://www.ted.com/talks/aria_florant_how_to_repair_harm_in_relationships_and_nations?view=transcript",
+      "publisher_url": "https://www.ted.com/talks/aria_florant_how_to_repair_harm_in_relationships_and_nations?view=transcript",
+      "reading_scope": "发布者 TED／TED-Ed 同集英文逐字稿，从 00:00 到最后时间段 14:13 的句尾。发布者作品页片长 14:18。未回听原片。",
+      "fully_read_text": true,
+      "duration_seconds": 858,
+      "duration_source": "发布者作品页面片长",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-31/DR-20261231-01/youtube.md#b01",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "当前云端 YouTube 播放页要求登录验证，未取得此候选原生公开计数"
+        },
+        "likes": {
+          "value": null,
+          "reason": "当前云端 YouTube 播放页要求登录验证，未取得此候选原生公开计数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当前云端 YouTube 播放页要求登录验证，未取得此候选原生公开计数"
+        }
+      },
+      "performance": "待判断。原生指标与同频道、同类型、相近发布年龄基线均缺。",
+      "comparable_baseline": null,
+      "grade": null,
+      "current_goal": null,
+      "ip_fit": "适合研究如何把道歉展开为理解、承认和后续行动。",
+      "structure": "由合伙冲突引进四个反复迭代的修复环节，来回对照个人和社会尺度，结尾回到自己对关系的面对。",
+      "study": "适合研究如何把道歉展开为理解、承认和后续行动。",
+      "evidence_limit": "不同历史与制度背景不互相替代。涉及伤害或胁迫的关系要独立考虑安全条件。",
+      "research_use": "仅学习观察",
+      "five_gates": {
+        "source": "通过。公开索引的 YouTube 标题与讲者或系列标识吻合，发布者作品页逐字稿可回查。",
+        "direction": "通过。有对应 Brain 方向及受众使用场景。",
+        "reliable_answer": "待补证。专业主张与相关统计未作独立核证。",
+        "original_production": "待补证。公开入口及原创概括已经保留，素材授权与制作另核。",
+        "ethics_and_risk": "仅研究用途通过。不登记私人细节、医疗建议或疗效承诺。"
+      }
+    },
+    {
+      "id": "YTR-20261231-01/B02",
+      "platform": "youtube",
+      "source_id": "7vqnazqmceQ",
+      "title": "How to discover your authentic self -- at any age",
+      "title_zh": "在人生不同阶段选择更真实的自己",
+      "title_indexed": "How to Discover Your Authentic Self -- at Any Age | Bevy Smith | TED",
+      "author": "Bevy Smith",
+      "published_at": null,
+      "publication_limit": "未核 YouTube 原生日期。",
+      "observed_at": "2026-12-31T03:09:48+08:00",
+      "format": "B 专题长视频",
+      "topic": "女性成长｜中年身份",
+      "batch": 3,
+      "source_url": "https://www.youtube.com/watch?v=7vqnazqmceQ",
+      "evidence_url": "https://www.ted.com/talks/bevy_smith_how_to_discover_your_authentic_self_at_any_age?view=transcript",
+      "publisher_url": "https://www.ted.com/talks/bevy_smith_how_to_discover_your_authentic_self_at_any_age?view=transcript",
+      "reading_scope": "发布者 TED／TED-Ed 同集英文逐字稿，从 00:04 到最后时间段 15:01 的句尾。发布者作品页片长 15:09。未回听原片。",
+      "fully_read_text": true,
+      "duration_seconds": 909,
+      "duration_source": "发布者作品页面片长",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-31/DR-20261231-01/youtube.md#b02",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "当前云端 YouTube 播放页要求登录验证，未取得此候选原生公开计数"
+        },
+        "likes": {
+          "value": null,
+          "reason": "当前云端 YouTube 播放页要求登录验证，未取得此候选原生公开计数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当前云端 YouTube 播放页要求登录验证，未取得此候选原生公开计数"
+        }
+      },
+      "performance": "待判断。原生指标与同频道、同类型、相近发布年龄基线均缺。",
+      "comparable_baseline": null,
+      "grade": null,
+      "current_goal": null,
+      "ip_fit": "适配四十岁后调整角色的女性，可学如何用生活事件组织价值观叙事。",
+      "structure": "借母女两代的年龄态度、工作选择与比较心引出三个自我提问，叙事用幽默回到开场的后发身份。",
+      "study": "适配四十岁后调整角色的女性，可学如何用生活事件组织价值观叙事。",
+      "evidence_limit": "保留演讲结构，不外推职业或财务决定，也不借用讲者个人经历。",
+      "research_use": "仅学习观察",
+      "five_gates": {
+        "source": "通过。公开索引的 YouTube 标题与讲者或系列标识吻合，发布者作品页逐字稿可回查。",
+        "direction": "通过。有对应 Brain 方向及受众使用场景。",
+        "reliable_answer": "待补证。专业主张与相关统计未作独立核证。",
+        "original_production": "待补证。公开入口及原创概括已经保留，素材授权与制作另核。",
+        "ethics_and_risk": "仅研究用途通过。不登记私人细节、医疗建议或疗效承诺。"
+      }
+    },
+    {
+      "id": "YTR-20261231-01/B03",
+      "platform": "youtube",
+      "source_id": "H-vvS1zonI0",
+      "title": "The bias behind your undiagnosed chronic pain",
+      "title_zh": "疼痛就医时，哪些偏差会影响沟通",
+      "title_indexed": "The Bias behind Your Undiagnosed Chronic Pain | Sheetal DeCaria | TED",
+      "author": "Sheetal DeCaria",
+      "published_at": null,
+      "publication_limit": "未核 YouTube 原生日期。",
+      "observed_at": "2026-12-31T03:09:48+08:00",
+      "format": "B 专题长视频",
+      "topic": "女性健康｜疼痛被听见",
+      "batch": 3,
+      "source_url": "https://www.youtube.com/watch?v=H-vvS1zonI0",
+      "evidence_url": "https://www.ted.com/talks/sheetal_decaria_the_bias_behind_your_undiagnosed_chronic_pain?view=transcript",
+      "publisher_url": "https://www.ted.com/talks/sheetal_decaria_the_bias_behind_your_undiagnosed_chronic_pain?view=transcript",
+      "reading_scope": "发布者 TED／TED-Ed 同集英文逐字稿，从 00:04 到最后时间段 12:49 的句尾。发布者作品页片长 12:50。未回听原片。",
+      "fully_read_text": true,
+      "duration_seconds": 770,
+      "duration_source": "发布者作品页面片长",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-31/DR-20261231-01/youtube.md#b03",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "当前云端 YouTube 播放页要求登录验证，未取得此候选原生公开计数"
+        },
+        "likes": {
+          "value": null,
+          "reason": "当前云端 YouTube 播放页要求登录验证，未取得此候选原生公开计数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当前云端 YouTube 播放页要求登录验证，未取得此候选原生公开计数"
+        }
+      },
+      "performance": "待判断。原生指标与同频道、同类型、相近发布年龄基线均缺。",
+      "comparable_baseline": null,
+      "grade": null,
+      "current_goal": null,
+      "ip_fit": "适配重视女性身体体验的科普，可学让感受被听见与核对病因分步发生。",
+      "structure": "在医生与就医者视角间转换，用疼痛感受和测量的落差解释偏差可能出现在哪里，结尾回到倾听。",
+      "study": "适配重视女性身体体验的科普，可学让感受被听见与核对病因分步发生。",
+      "evidence_limit": "仅限研究叙事。讲者健康经历、个人解释及调查数字不作为临床或总体证据。",
+      "research_use": "仅学习观察",
+      "five_gates": {
+        "source": "通过。公开索引的 YouTube 标题与讲者或系列标识吻合，发布者作品页逐字稿可回查。",
+        "direction": "通过。有对应 Brain 方向及受众使用场景。",
+        "reliable_answer": "待补证。专业主张与相关统计未作独立核证。",
+        "original_production": "待补证。公开入口及原创概括已经保留，素材授权与制作另核。",
+        "ethics_and_risk": "仅研究用途通过。不登记私人细节、医疗建议或疗效承诺。"
+      }
+    },
+    {
+      "id": "YTR-20261231-01/B04",
+      "platform": "youtube",
+      "source_id": "3e8QO6pT4Rw",
+      "title": "How the US medical community fails Black mothers",
+      "title_zh": "美国孕产照护中的倾听与问责",
+      "title_indexed": "How the US medical community fails Black mothers",
+      "author": "Wanda Irving",
+      "published_at": null,
+      "publication_limit": "未核 YouTube 原生日期。",
+      "observed_at": "2026-12-31T03:09:48+08:00",
+      "format": "B 专题长视频",
+      "topic": "女性健康｜孕产照护",
+      "batch": 3,
+      "source_url": "https://www.youtube.com/watch?v=3e8QO6pT4Rw",
+      "evidence_url": "https://www.ted.com/talks/wanda_irving_how_the_us_medical_community_fails_black_mothers?view=transcript",
+      "publisher_url": "https://www.ted.com/talks/wanda_irving_how_the_us_medical_community_fails_black_mothers?view=transcript",
+      "reading_scope": "发布者 TED／TED-Ed 同集英文逐字稿，从 00:04 到最后时间段 14:50 的句尾。发布者作品页片长 14:57。未回听原片。",
+      "fully_read_text": true,
+      "duration_seconds": 897,
+      "duration_source": "发布者作品页面片长",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-31/DR-20261231-01/youtube.md#b04",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "当前云端 YouTube 播放页要求登录验证，未取得此候选原生公开计数"
+        },
+        "likes": {
+          "value": null,
+          "reason": "当前云端 YouTube 播放页要求登录验证，未取得此候选原生公开计数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当前云端 YouTube 播放页要求登录验证，未取得此候选原生公开计数"
+        }
+      },
+      "performance": "待判断。原生指标与同频道、同类型、相近发布年龄基线均缺。",
+      "comparable_baseline": null,
+      "grade": null,
+      "current_goal": null,
+      "ip_fit": "可学习如何从当事人被忽略的感受转到服务流程，关联产后教育服务。",
+      "structure": "由社会倡导者的公开经历转向就医流程与制度责任，再从记录、回应和参与三方面推动行动。",
+      "study": "可学习如何从当事人被忽略的感受转到服务流程，关联产后教育服务。",
+      "evidence_limit": "不转述可识别的健康经历及未成年人信息。不将美国情境、历史数字推广到其他地区。",
+      "research_use": "仅学习观察",
+      "five_gates": {
+        "source": "通过。公开索引的 YouTube 标题与讲者或系列标识吻合，发布者作品页逐字稿可回查。",
+        "direction": "通过。有对应 Brain 方向及受众使用场景。",
+        "reliable_answer": "待补证。专业主张与相关统计未作独立核证。",
+        "original_production": "待补证。公开入口及原创概括已经保留，素材授权与制作另核。",
+        "ethics_and_risk": "仅研究用途通过。不登记私人细节、医疗建议或疗效承诺。"
+      }
+    },
+    {
+      "id": "YTR-20261231-01/B05",
+      "platform": "youtube",
+      "source_id": "vhVWzkbAW4I",
+      "title": "His and hers ... health care",
+      "title_zh": "女性健康研究怎样反映性别差异",
+      "title_indexed": "Paula Johnson: His and hers ... healthcare",
+      "author": "Paula Johnson",
+      "published_at": null,
+      "publication_limit": "未核 YouTube 原生日期。",
+      "observed_at": "2026-12-31T03:09:48+08:00",
+      "format": "B 专题长视频",
+      "topic": "女性健康｜专业证据",
+      "batch": 3,
+      "source_url": "https://www.youtube.com/watch?v=vhVWzkbAW4I",
+      "evidence_url": "https://www.ted.com/talks/paula_johnson_his_and_hers_health_care?view=transcript",
+      "publisher_url": "https://www.ted.com/talks/paula_johnson_his_and_hers_health_care?view=transcript",
+      "reading_scope": "发布者 TED／TED-Ed 同集英文逐字稿，从 00:04 到最后时间段 14:14 的句尾。发布者作品页片长 14:28。未回听原片。",
+      "fully_read_text": true,
+      "duration_seconds": 868,
+      "duration_source": "发布者作品页面片长",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-31/DR-20261231-01/youtube.md#b05",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "当前云端 YouTube 播放页要求登录验证，未取得此候选原生公开计数"
+        },
+        "likes": {
+          "value": null,
+          "reason": "当前云端 YouTube 播放页要求登录验证，未取得此候选原生公开计数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当前云端 YouTube 播放页要求登录验证，未取得此候选原生公开计数"
+        }
+      },
+      "performance": "待判断。原生指标与同频道、同类型、相近发布年龄基线均缺。",
+      "comparable_baseline": null,
+      "grade": null,
+      "current_goal": null,
+      "ip_fit": "适合用来观察如何说明女性专属研究问题。",
+      "structure": "由照护经历引出研究人群问题，跨心脏、肺和情绪案例比较纳入样本与分组分析，结尾提出应追问的证据条件。",
+      "study": "适合用来观察如何说明女性专属研究问题。",
+      "evidence_limit": "历史医学演讲。临床统计和检查方案要用现行证据重新核查。",
+      "research_use": "仅学习观察",
+      "five_gates": {
+        "source": "通过。公开索引的 YouTube 标题与讲者或系列标识吻合，发布者作品页逐字稿可回查。",
+        "direction": "通过。有对应 Brain 方向及受众使用场景。",
+        "reliable_answer": "待补证。专业主张与相关统计未作独立核证。",
+        "original_production": "待补证。公开入口及原创概括已经保留，素材授权与制作另核。",
+        "ethics_and_risk": "仅研究用途通过。不登记私人细节、医疗建议或疗效承诺。"
+      }
+    },
+    {
+      "id": "YTR-20261231-01/A10",
+      "platform": "youtube",
+      "source_id": "foLf5Bi9qXs",
+      "title": "How does caffeine keep us awake?",
+      "title_zh": "咖啡因为什么会让人清醒",
+      "title_indexed": "How does caffeine keep us awake? - Hanan Qasim",
+      "author": "Hanan Qasim",
+      "published_at": null,
+      "publication_limit": "未核 YouTube 原生日期。",
+      "observed_at": "2026-12-31T03:09:48+08:00",
+      "format": "A 普通视频",
+      "topic": "身心｜清醒与恢复",
+      "batch": 4,
+      "source_url": "https://www.youtube.com/watch?v=foLf5Bi9qXs",
+      "evidence_url": "https://www.ted.com/talks/hanan_qasim_how_does_caffeine_keep_us_awake?view=transcript",
+      "publisher_url": "https://www.ted.com/talks/hanan_qasim_how_does_caffeine_keep_us_awake?view=transcript",
+      "reading_scope": "发布者 TED／TED-Ed 同集英文逐字稿，从 00:06 到最后时间段 04:40 的句尾。发布者作品页片长 4:54。未回听原片。",
+      "fully_read_text": true,
+      "duration_seconds": 294,
+      "duration_source": "发布者作品页面片长",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-31/DR-20261231-01/youtube.md#a10",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "当前云端 YouTube 播放页要求登录验证，未取得此候选原生公开计数"
+        },
+        "likes": {
+          "value": null,
+          "reason": "当前云端 YouTube 播放页要求登录验证，未取得此候选原生公开计数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当前云端 YouTube 播放页要求登录验证，未取得此候选原生公开计数"
+        }
+      },
+      "performance": "待判断。原生指标与同频道、同类型、相近发布年龄基线均缺。",
+      "comparable_baseline": null,
+      "grade": null,
+      "current_goal": null,
+      "ip_fit": "可学用两个动作关系讲清一个机制，与睡眠习惯研究相连。",
+      "structure": "从日常饮品进入，解释与困倦有关的受体机制，再谈耐受、停止摄入后的反应和个体差异边界。",
+      "study": "可学用两个动作关系讲清一个机制，与睡眠习惯研究相连。",
+      "evidence_limit": "不能据此给出饮用量或时间限制，也不沿用讲稿中未经核对的疾病推论。",
+      "research_use": "仅学习观察",
+      "five_gates": {
+        "source": "通过。公开索引的 YouTube 标题与讲者或系列标识吻合，发布者作品页逐字稿可回查。",
+        "direction": "通过。有对应 Brain 方向及受众使用场景。",
+        "reliable_answer": "待补证。专业主张与相关统计未作独立核证。",
+        "original_production": "待补证。公开入口及原创概括已经保留，素材授权与制作另核。",
+        "ethics_and_risk": "仅研究用途通过。不登记私人细节、医疗建议或疗效承诺。"
+      }
+    },
+    {
+      "id": "YTR-20261231-01/A11",
+      "platform": "youtube",
+      "source_id": "FpiWSFcL3-c",
+      "title": "How to calm your anxiety, from a neuroscientist",
+      "title_zh": "怎样理解职场里的焦虑信号",
+      "title_indexed": "How to Calm Your Anxiety, From a Neuroscientist | The Way We Work, a TED series",
+      "author": "Wendy Suzuki",
+      "published_at": null,
+      "publication_limit": "未核 YouTube 原生日期。",
+      "observed_at": "2026-12-31T03:09:48+08:00",
+      "format": "A 普通视频",
+      "topic": "身心｜工作压力",
+      "batch": 4,
+      "source_url": "https://www.youtube.com/watch?v=FpiWSFcL3-c",
+      "evidence_url": "https://www.ted.com/talks/wendy_suzuki_how_to_calm_your_anxiety_from_a_neuroscientist?view=transcript",
+      "publisher_url": "https://www.ted.com/talks/wendy_suzuki_how_to_calm_your_anxiety_from_a_neuroscientist?view=transcript",
+      "reading_scope": "发布者 TED／TED-Ed 同集英文逐字稿，从 00:00 到最后时间段 06:57 的句尾。发布者作品页片长 7:18。未回听原片。",
+      "fully_read_text": true,
+      "duration_seconds": 438,
+      "duration_source": "发布者作品页面片长",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-31/DR-20261231-01/youtube.md#a11",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "当前云端 YouTube 播放页要求登录验证，未取得此候选原生公开计数"
+        },
+        "likes": {
+          "value": null,
+          "reason": "当前云端 YouTube 播放页要求登录验证，未取得此候选原生公开计数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当前云端 YouTube 播放页要求登录验证，未取得此候选原生公开计数"
+        }
+      },
+      "performance": "待判断。原生指标与同频道、同类型、相近发布年龄基线均缺。",
+      "comparable_baseline": null,
+      "grade": null,
+      "current_goal": null,
+      "ip_fit": "适合研究觉察怎样连到沟通。可学以同一工作场景反复组织论证。",
+      "structure": "由一封模糊邮件开始，讲身体感觉、唤起与两类行动，转向寻找压力具体来源和向同事求助。",
+      "study": "适合研究觉察怎样连到沟通。可学以同一工作场景反复组织论证。",
+      "evidence_limit": "这是一般压力教育。个体呼吸练习、临床焦虑和量化效果需另核。",
+      "research_use": "仅学习观察",
+      "five_gates": {
+        "source": "通过。公开索引的 YouTube 标题与讲者或系列标识吻合，发布者作品页逐字稿可回查。",
+        "direction": "通过。有对应 Brain 方向及受众使用场景。",
+        "reliable_answer": "待补证。专业主张与相关统计未作独立核证。",
+        "original_production": "待补证。公开入口及原创概括已经保留，素材授权与制作另核。",
+        "ethics_and_risk": "仅研究用途通过。不登记私人细节、医疗建议或疗效承诺。"
+      }
+    },
+    {
+      "id": "YTR-20261231-01/A12",
+      "platform": "youtube",
+      "source_id": "6F8wFkScnME",
+      "title": "How sleep affects your emotions",
+      "title_zh": "睡眠与情绪反应怎样联系",
+      "title_indexed": "How sleep affects your emotions | Sleeping with Science, a TED series",
+      "author": "Matt Walker",
+      "published_at": null,
+      "publication_limit": "未核 YouTube 原生日期。",
+      "observed_at": "2026-12-31T03:09:48+08:00",
+      "format": "A 普通视频",
+      "topic": "身心｜睡眠与情绪",
+      "batch": 4,
+      "source_url": "https://www.youtube.com/watch?v=6F8wFkScnME",
+      "evidence_url": "https://www.ted.com/talks/matt_walker_how_sleep_affects_your_emotions?view=transcript",
+      "publisher_url": "https://www.ted.com/talks/matt_walker_how_sleep_affects_your_emotions?view=transcript",
+      "reading_scope": "发布者 TED／TED-Ed 同集英文逐字稿，从 00:00 到最后时间段 03:23 的句尾。发布者作品页片长 3:40。未回听原片。",
+      "fully_read_text": true,
+      "duration_seconds": 220,
+      "duration_source": "发布者作品页面片长",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-31/DR-20261231-01/youtube.md#a12",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "当前云端 YouTube 播放页要求登录验证，未取得此候选原生公开计数"
+        },
+        "likes": {
+          "value": null,
+          "reason": "当前云端 YouTube 播放页要求登录验证，未取得此候选原生公开计数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当前云端 YouTube 播放页要求登录验证，未取得此候选原生公开计数"
+        }
+      },
+      "performance": "待判断。原生指标与同频道、同类型、相近发布年龄基线均缺。",
+      "comparable_baseline": null,
+      "grade": null,
+      "current_goal": null,
+      "ip_fit": "可学先讲观察条件，再讲比喻，贴近高负荷工作后的感受。",
+      "structure": "提出睡少后反应为何更强，用对照实验和两处脑区的分工解释，再回到睡眠与情绪体验。",
+      "study": "可学先讲观察条件，再讲比喻，贴近高负荷工作后的感受。",
+      "evidence_limit": "片中实验不代表所有人。未复核原始样本和数值，不用于解释诊断。",
+      "research_use": "仅学习观察",
+      "five_gates": {
+        "source": "通过。公开索引的 YouTube 标题与讲者或系列标识吻合，发布者作品页逐字稿可回查。",
+        "direction": "通过。有对应 Brain 方向及受众使用场景。",
+        "reliable_answer": "待补证。专业主张与相关统计未作独立核证。",
+        "original_production": "待补证。公开入口及原创概括已经保留，素材授权与制作另核。",
+        "ethics_and_risk": "仅研究用途通过。不登记私人细节、医疗建议或疗效承诺。"
+      }
+    },
+    {
+      "id": "YTR-20261231-01/A13",
+      "platform": "youtube",
+      "source_id": "KQ9FfzMKBNc",
+      "title": "How caffeine and alcohol affect your sleep",
+      "title_zh": "咖啡因、酒精与睡眠体验",
+      "title_indexed": "How caffeine and alcohol affect your sleep | Sleeping with Science, a TED series",
+      "author": "Matt Walker",
+      "published_at": null,
+      "publication_limit": "未核 YouTube 原生日期。",
+      "observed_at": "2026-12-31T03:09:48+08:00",
+      "format": "A 普通视频",
+      "topic": "身心｜日常睡眠观察",
+      "batch": 4,
+      "source_url": "https://www.youtube.com/watch?v=KQ9FfzMKBNc",
+      "evidence_url": "https://www.ted.com/talks/matt_walker_how_caffeine_and_alcohol_affect_your_sleep?view=transcript",
+      "publisher_url": "https://www.ted.com/talks/matt_walker_how_caffeine_and_alcohol_affect_your_sleep?view=transcript",
+      "reading_scope": "发布者 TED／TED-Ed 同集英文逐字稿，从 00:00 到最后时间段 04:30 的句尾。发布者作品页片长 4:54。未回听原片。",
+      "fully_read_text": true,
+      "duration_seconds": 294,
+      "duration_source": "发布者作品页面片长",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-31/DR-20261231-01/youtube.md#a13",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "当前云端 YouTube 播放页要求登录验证，未取得此候选原生公开计数"
+        },
+        "likes": {
+          "value": null,
+          "reason": "当前云端 YouTube 播放页要求登录验证，未取得此候选原生公开计数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当前云端 YouTube 播放页要求登录验证，未取得此候选原生公开计数"
+        }
+      },
+      "performance": "待判断。原生指标与同频道、同类型、相近发布年龄基线均缺。",
+      "comparable_baseline": null,
+      "grade": null,
+      "current_goal": null,
+      "ip_fit": "可学区分入睡体验和整夜睡眠，便于组织生活问题。",
+      "structure": "并列晨间咖啡与晚间饮品，分别经过停留时间、深度与睡眠片段，结尾留给听众理解自己的情景。",
+      "study": "可学区分入睡体验和整夜睡眠，便于组织生活问题。",
+      "evidence_limit": "与咖啡因机制动画不同内容。个体饮用建议、时机和引用数据需另核。",
+      "research_use": "仅学习观察",
+      "five_gates": {
+        "source": "通过。公开索引的 YouTube 标题与讲者或系列标识吻合，发布者作品页逐字稿可回查。",
+        "direction": "通过。有对应 Brain 方向及受众使用场景。",
+        "reliable_answer": "待补证。专业主张与相关统计未作独立核证。",
+        "original_production": "待补证。公开入口及原创概括已经保留，素材授权与制作另核。",
+        "ethics_and_risk": "仅研究用途通过。不登记私人细节、医疗建议或疗效承诺。"
+      }
+    },
+    {
+      "id": "YTR-20261231-01/B06",
+      "platform": "youtube",
+      "source_id": "dxA6D4dJWn8",
+      "title": "3 steps to better connect with your fellow humans",
+      "title_zh": "怎样在差异中理解并支持别人",
+      "title_indexed": "3 Steps to Better Connect With Your Fellow Humans | Amber Cabral | TED",
+      "author": "Amber Cabral",
+      "published_at": null,
+      "publication_limit": "未核 YouTube 原生日期。",
+      "observed_at": "2026-12-31T03:09:48+08:00",
+      "format": "B 专题长视频",
+      "topic": "关系｜同理与支持",
+      "batch": 4,
+      "source_url": "https://www.youtube.com/watch?v=dxA6D4dJWn8",
+      "evidence_url": "https://www.ted.com/talks/amber_cabral_3_steps_to_better_connect_with_your_fellow_humans?view=transcript",
+      "publisher_url": "https://www.ted.com/talks/amber_cabral_3_steps_to_better_connect_with_your_fellow_humans?view=transcript",
+      "reading_scope": "发布者 TED／TED-Ed 同集英文逐字稿，从 00:04 到最后时间段 12:45 的句尾。发布者作品页片长 12:49。未回听原片。",
+      "fully_read_text": true,
+      "duration_seconds": 769,
+      "duration_source": "发布者作品页面片长",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-31/DR-20261231-01/youtube.md#b06",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "当前云端 YouTube 播放页要求登录验证，未取得此候选原生公开计数"
+        },
+        "likes": {
+          "value": null,
+          "reason": "当前云端 YouTube 播放页要求登录验证，未取得此候选原生公开计数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当前云端 YouTube 播放页要求登录验证，未取得此候选原生公开计数"
+        }
+      },
+      "performance": "待判断。原生指标与同频道、同类型、相近发布年龄基线均缺。",
+      "comparable_baseline": null,
+      "grade": null,
+      "current_goal": null,
+      "ip_fit": "适配带团队与女性互助场景。可学用招聘等日常情境转换提问视角。",
+      "structure": "从工作归属进入，经常被忽视的条件、了解对方经历、把理解落进行动三步，最后回收支持的意思。",
+      "study": "适配带团队与女性互助场景。可学用招聘等日常情境转换提问视角。",
+      "evidence_limit": "案例处于特定组织和文化语境，不将个别叙事当作所有人的行为规则。",
+      "research_use": "仅学习观察",
+      "five_gates": {
+        "source": "通过。公开索引的 YouTube 标题与讲者或系列标识吻合，发布者作品页逐字稿可回查。",
+        "direction": "通过。有对应 Brain 方向及受众使用场景。",
+        "reliable_answer": "待补证。专业主张与相关统计未作独立核证。",
+        "original_production": "待补证。公开入口及原创概括已经保留，素材授权与制作另核。",
+        "ethics_and_risk": "仅研究用途通过。不登记私人细节、医疗建议或疗效承诺。"
+      }
+    },
+    {
+      "id": "YTR-20261231-01/A14",
+      "platform": "youtube",
+      "source_id": "ciDjhKKxOaY",
+      "title": "How to train employees to have difficult conversations",
+      "title_zh": "怎样训练团队进行困难沟通",
+      "title_indexed": "How to train employees to have difficult conversations | Tamekia MizLadi Smith",
+      "author": "Tamekia MizLadi Smith",
+      "published_at": null,
+      "publication_limit": "未核 YouTube 原生日期。",
+      "observed_at": "2026-12-31T03:09:48+08:00",
+      "format": "A 普通视频",
+      "topic": "女性成长｜服务对话",
+      "batch": 4,
+      "source_url": "https://www.youtube.com/watch?v=ciDjhKKxOaY",
+      "evidence_url": "https://www.ted.com/talks/tamekia_mizladi_smith_how_to_train_employees_to_have_difficult_conversations?view=transcript",
+      "publisher_url": "https://www.ted.com/talks/tamekia_mizladi_smith_how_to_train_employees_to_have_difficult_conversations?view=transcript",
+      "reading_scope": "发布者 TED／TED-Ed 同集英文逐字稿，从 00:04 到最后时间段 07:59 的句尾。发布者作品页片长 8:01。未回听原片。",
+      "fully_read_text": true,
+      "duration_seconds": 481,
+      "duration_source": "发布者作品页面片长",
+      "detail": "澜心内容Brain/Content/研究资料/每日研究/2026-12-31/DR-20261231-01/youtube.md#a14",
+      "metrics": {
+        "views": {
+          "value": null,
+          "reason": "当前云端 YouTube 播放页要求登录验证，未取得此候选原生公开计数"
+        },
+        "likes": {
+          "value": null,
+          "reason": "当前云端 YouTube 播放页要求登录验证，未取得此候选原生公开计数"
+        },
+        "comments": {
+          "value": null,
+          "reason": "当前云端 YouTube 播放页要求登录验证，未取得此候选原生公开计数"
+        }
+      },
+      "performance": "待判断。原生指标与同频道、同类型、相近发布年龄基线均缺。",
+      "comparable_baseline": null,
+      "grade": null,
+      "current_goal": null,
+      "ip_fit": "适配女性健康服务团队研究。可学比较告知目的与机械提问造成的体验差异。",
+      "structure": "用门诊前台与服务人员的两个问话例子，引出解释目的、现场练习和理解当事人感受的训练思路。",
+      "study": "适配女性健康服务团队研究。可学比较告知目的与机械提问造成的体验差异。",
+      "evidence_limit": "案例不构成收集敏感数据的授权。训练名称、台词或讲者作品不搬用。",
+      "research_use": "仅学习观察",
+      "five_gates": {
+        "source": "通过。公开索引的 YouTube 标题与讲者或系列标识吻合，发布者作品页逐字稿可回查。",
+        "direction": "通过。有对应 Brain 方向及受众使用场景。",
+        "reliable_answer": "待补证。专业主张与相关统计未作独立核证。",
+        "original_production": "待补证。公开入口及原创概括已经保留，素材授权与制作另核。",
+        "ethics_and_risk": "仅研究用途通过。不登记私人细节、医疗建议或疗效承诺。"
+      }
+    }
+  ],
+  "artifacts": [
+    "澜心内容Brain/Content/研究资料/每日研究/2026-12-31/DR-20261231-01/snapshot.json"
+  ]
+}
